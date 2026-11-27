@@ -31,6 +31,8 @@ The published release passed **49 automated tests** across four suites:
 
 Additional focused checks covered the audio library's shuffled line bags, exact recording previews, mute behavior, fallback behavior, and voice-selection options. Shipped audio files were decoded successfully, and optimized artwork exports were visually inspected.
 
+Ten live HTTP checks also passed after publication: the served application matched the released source; installation metadata and service-worker headers were present; an actual MP3 was served; two clients created and joined a persistent room; public discovery worked; private hands stayed hidden; characters were unique; and started rooms disappeared from public discovery.
+
 ## Browser evidence and limits
 
 Earlier browser checks exercised two independent multiplayer sessions. The final browser pass was constrained by browser-automation infrastructure availability. Automated rule and API checks do not establish that every browser, speaker, touch device, or accessibility combination behaves identically.
