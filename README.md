@@ -1,36 +1,54 @@
 <p align="center"><img src="assets/logo.png" width="640" alt="ASSHOLE! — After Hours"></p>
 
-# ASSHOLE! — After Hours
+# A card table with a grudge
 
-A familiar kitchen-table card game, rebuilt as a lively browser party game. The challenge was to make President easy to learn, fun against computers, and simple to share with friends—while keeping every player's hand private.
+**ASSHOLE! — After Hours** turns President into a browser party game: quick to learn, full of comic rivals, and easy to share with friends. The goal was to preserve the kitchen-table rivalry while making turns, ranks and private hands work clearly on a screen.
 
-The result is a playable prototype with private invite rooms, public waiting tables, a cast of sixteen comic rivals, and a card table that can follow you offline.
+The result combines solo AI, invite rooms, public waiting tables and an installable offline solo mode with an original cast, illustrated decks and a substantial contextual audio library.
 
-**[Play the game](https://asshole-after-hours-freeman.freeman-ipumbu634390.chatgpt.site)** · [Design story](DESIGN.md) · [Architecture and validation](VALIDATION.md)
+**[Current published release](https://asshole-after-hours-freeman.freeman-ipumbu634390.chatgpt.site)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-## At the table
+> **Launch status:** the expanded build documented here is being prepared for `https://crowncackle.pages.dev`. That shorter address is a deployment target and has not yet been verified live. Crown & Cackle names the repository and hosting project; the game remains **ASSHOLE! — After Hours**.
 
-| Experience | What was built |
+<img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
+
+*Original environment artwork. The playable table, cards and controls are rendered separately.*
+
+## What you can play
+
+| At the table | Built behavior |
 | --- | --- |
-| Solo | Face 3–7 AI opponents. Their hidden styles vary between rounds; no difficulty picker is needed. |
-| Friends | Share a room link or code, or discover an open public lobby. AI fills spare seats. |
-| Two modes | **Open Table** keeps the rivalry going. **Crown Sprint** crowns the first player to reach 30 points at the end of a round. |
-| Four locations | The Card Club, Dusty Saloon, The Penthouse, and Cosmic Lounge. |
-| Round progression | A running leaderboard, trophies, automatic rank exchanges, and optional autoplay. |
-| Party atmosphere | Reactions, table chat, spoken roasts, comic rank accessories, Joker celebrations, and comeback moments. |
-| Installable | A progressive web app with offline solo play after its public files have been cached. Multiplayer requires a connection. |
+| Solo | 3–7 AI opponents, with private play styles shuffled between rounds. Their decisions use their own hand and public information. |
+| With friends | Invite by link or room code, join an open public lobby, or run the local server for a shared Wi-Fi/LAN game. AI fills empty seats. |
+| Two modes | Open Table continues the rivalry. Crown Sprint crowns a champion after a completed round reaches the score target. |
+| Progress | Interactive leaderboard with podium, sorting, player statistics, earned trophies, recorded roasts, rank exchanges and optional personal autoplay. |
+| Touch and desktop | A responsive card hand, visible turn/action prompts, focused dialogs, reduced motion and larger-text controls. |
+| Installable | A PWA with saved solo progress and offline solo play after caching completes. Hosted multiplayer requires a connection. |
 
-## The rules with a little attitude
+## The numbers behind the atmosphere
 
-Everyone receives a share of **54 cards**, including two distinct Jokers. Play singles or matching sets, keep the same card count, and beat the previous rank. Normal ranks run from 3 low to 2 high. Passing sits you out until the pile clears.
+| Library | Contents |
+| --- | --- |
+| Comic rivals | **32** distinct characters, assigned without duplicates at a table. |
+| Places to play | **12** illustrated worlds with matching furniture/material kits and interaction profiles. They share **8** licensed full instrumental recordings. |
+| Complete deck identities | **12** original generated face plates, rank fonts, physical frame geometries, custom suits and ace motifs. Each location change selects its matching deck; another can be chosen within the location. |
+| Painted card characters | **144** unique royal portraits across **12** illustrated collections; **24** theme-specific printed Jokers, plus **2** separate reveal heroes. Every playable deck still has two Joker cards. |
+| Spoken reactions | **456** pre-rendered lines in **5** natural voices: Themba, Heart, Bella, Michael and George. |
+| Comedy effects | **29** distinct creator-recorded CC0 effects, separate from original procedural feedback. |
 
-A **single Joker beats any set and clears the pile**. Its player leads again, unless they have finished. Jokers are played individually.
+The card identities now include actual pixel graphics, gothic comic print, surf screenprint, folk woodcut, jade carving, pearl, halftone street print and theatrical marquee geometry. Five use dark grounds with light ink; seven use lighter stocks. Ordinary and red rank ink both pass a calculated 4.5:1 contrast check against their intended stock colors. Tiny edition and maker copy was removed so the printed hierarchy centers on ranks, suits, pips and portraits.
 
-First out becomes President. Last place gives their **best two cards** to first next round; second last gives their **best one card** to second. The top players return the same number of their choosing. Jokers count as the best cards. Middle players keep their hands.
+## Simple rules, excellent reasons to be petty
+
+The deck has **54 cards**, including a black and a red Joker. Lead a single or matching set; the next play must match its count and beat its rank. Normal ranks run from 3 low to 2 high. Passing sits you out until the pile clears.
+
+A **single Joker beats any set and immediately clears the pile**. It can wipe out even a pair of twos. Its player leads again unless they have finished, and the reaction system knows what was actually beaten.
+
+First out becomes President. Next round, last place must give first their **best two cards**, and second last gives second their **best one card**. The top ranks return the same number of their choosing. Jokers count as the best cards; middle players do not trade.
 
 ## Meet the bad influences
 
-<img src="assets/rogues-gallery.jpg" width="760" alt="Sixteen distinct comic card-club characters: a crowned bulldog, scheming raccoon, crocodile dealer, panicking toaster, sleepy sloth, pufferfish queen, rooster, penguin, gorilla, tortoise grandmother, bat, cat, donkey, pickle, octopus, and pigeon.">
+<img src="assets/rogues-gallery.jpg" width="760" alt="Sixteen comic card-club rivals with distinct silhouettes, including a crowned bulldog, raccoon, crocodile, toaster, sloth, pufferfish, rooster, penguin, gorilla, tortoise, bat, cat, donkey, pickle, octopus and pigeon.">
 
 | | | | |
 | --- | --- | --- | --- |
@@ -39,18 +57,56 @@ First out becomes President. Last place gives their **best two cards** to first 
 | Baron Banana | Granny Grudge | Count Snackula | Queen Sass |
 | Disco Donkey | Big Dill | Doctor Drama | Lord Lastplace |
 
-Each character has a different silhouette and personality. Characters are assigned without repeats at a table and retain their identity between rounds. Their rank changes the costume and tone of their banter.
+<img src="assets/rogues-gallery-2.jpg" width="760" alt="Sixteen additional rivals: beaver, armadillo, chameleon, fox, rhinoceros, owl, woodpecker, walrus, tortilla chip, rabbit, zebra, hedgehog, goose, mouse, hippopotamus and hammerhead shark, illustrated in the same navy, burgundy and brass style.">
 
-## Sound with receipts
+| | | | |
+| --- | --- | --- | --- |
+| Chairman Chew | Count Cardula | Lord Buffering | Sir Shufflesworth |
+| Baron von Bonk | Duchess Debt | Professor Peck | Uncle Fold |
+| Don Nacho | Lady Luckless | Cheque Mate | Granny Gamble |
+| Mother Goosebump | Captain Crumbs | Dame Double Down | The Loan Shark |
 
-Thirteen actual CC0 comedy recordings—trombone, boing, record scratch, rimshot, crickets, applause, laughter, gasp, airhorn, slide whistle, bass drop, dramatic boom, and fanfare—join original procedural feedback. Their creator pages, licences, and edit notes are available in the [live audio credits](https://asshole-after-hours-freeman.freeman-ipumbu634390.chatgpt.site/assets/audio/credits.json).
+A second cohesive collection expands the roster to **32** original rivals. The first sixteen identities remain intact, and each table still assigns a different character to every seat.
 
-Short spoken lines use ordinary device speech voices. Contextual and rank-based lines use shuffled bags to avoid repeating before a category is exhausted. Sound, speech, and decorative motion have player controls.
+A rival keeps its identity between rounds. The crown, accessories and tone change with its current rank: smug at the top, rebellious at the bottom. The jokes target cards, tactics and table status.
 
-## Built, tested, still growing
+## Audio that follows the game
 
-The release passed **49 automated tests** spanning rules, card conservation, AI, rooms, storage, public discovery, and PWA behavior. Earlier browser checks included two independent multiplayer sessions. Final browser automation was limited by the available browser infrastructure; broad device, accessibility, and multiplayer load testing remain future work. See the [validation notes](VALIDATION.md) for the exact scope and limits.
+The recorded voice library covers passes, big plays, Jokers, wins, losses, comebacks, exchanges, idle moments and rank-specific banter. Selection uses shuffled bags and recent-history checks within each voice. Rank lines stay with the correct rank, and the pair-of-twos Joker joke requires that exact game context.
 
-This repository is a portfolio case study with selected artwork. Implementation source remains private. It is a prototype, with no player accounts or global ranking, and system-voice availability varies by device.
+These are original synthesized performances, not copied celebrity or meme recordings. Themba was produced with HeyGen; the other four voices were rendered locally with the [Apache-licensed Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M) and [MIT-licensed kokoro-onnx wrapper](https://github.com/thewh1teagle/kokoro-onnx). Gameplay downloads finished clips, with no neural model or external speech service required. There is no robotic browser speech fallback.
 
-*Published November 2026. Original brand and character artwork were developed with AI-assisted image generation and custom vector design. The reference games named in this case study are inspirations, not affiliations.*
+The **29 CC0 effects** have creator links, licence records, processing notes and hashes in the [effect credits](assets/audio-credits.json). Eight licensed full instrumental recordings provide the soundtrack. Music, effects, spoken banter and motion have separate controls; neither procedural music nor browser speech is used as a fallback.
+
+### Twelve places, eight recordings
+
+| Location | Full instrumental recording |
+| --- | --- |
+| The Card Club | [George Street Shuffle](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300035) |
+| Dusty Saloon | [Hyperfun](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400038) |
+| The Penthouse | [Lobby Time](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600054) |
+| Cosmic Lounge | [Space Jazz](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100030) |
+| Neon Arcade | [Carefree](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037) |
+| Haunted Hall | [Sneaky Snitch](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772) |
+| Sunset Beach | [Bossa Antigua](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069) |
+| Fireside Lodge | [Porch Blues](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100108) |
+
+The four added settings reuse existing recordings: **Jungle → Lodge**, **Deep Blue → Cosmic**, **Rooftop → Club**, and **Carnival → Saloon**. They do not represent four additional songs.
+
+All eight recordings are by **Kevin MacLeod (incompetech.com)** and licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The full recordings were retained, loudness-normalized, resampled and re-encoded for delivery; their composition, melody and playback rate were not changed. [Music credits](assets/music-credits.json) preserve each attribution, source, edit note and hash. The case study includes metadata only, without copies of the soundtrack binaries.
+
+Music MP3s are fetched when heard rather than included in the initial offline download. Complete tracks can be cached after playback, subject to browser storage; the core offline game, voice clips, art, effects and credits are precached separately.
+
+### The leaderboard has receipts
+
+A top-three podium follows the chosen points, wins or latest-finish sort. Tapping a rival opens actual table statistics and earned trophies. Thirty-six dealer verdicts are chosen consistently for the player and statistical category, while **Hear roast** plays an existing recording in their character voice. The commentary decorates the results; it does not invent scores.
+
+## A private implementation, a public design story
+
+The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
+
+The expanded build passed **94/94 automated tests** and deterministic simulation of **1,000 tables, 4,966 rounds and 485,053 moves**, with **zero failures**. Additional checks completed 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker room scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks. The combined verification took **14.54 seconds**.
+
+The [validation notes](VALIDATION.md) record the measurement, engine hash, scope and limits. Native Pages publishing and live verification remain **pending**. This remains a prototype: no accounts, no global ranking, and no claim of universal device or load testing.
+
+*November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*

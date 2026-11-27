@@ -1,0 +1,48 @@
+{
+  "startedAtUTC": "2026-11-27T23:42:08.167Z",
+  "measuredAtUTC": "2026-11-27T23:42:22.673Z",
+  "runtime": "v24.22.3",
+  "engineSha256": "f987108599986c120e1e03d309ccca05b6ef5d3002d426e146ac128a1d796710",
+  "baseline": {
+    "tests": 94,
+    "passed": 94,
+    "failed": 0
+  },
+  "engine": {
+    "tables": 1000,
+    "rounds": 4966,
+    "moves": 485053,
+    "plays": 206067,
+    "passes": 278986,
+    "jokers": 9932
+  },
+  "completedSprint30": {
+    "tables": 25,
+    "rounds": 167,
+    "moves": 15382,
+    "plays": 6772,
+    "passes": 8610,
+    "jokers": 334,
+    "championshipStopChecks": 25
+  },
+  "rooms": {
+    "scenarios": 100,
+    "rounds": 200,
+    "requests": 22296,
+    "privacyChecks": 21284
+  },
+  "elapsedSeconds": 14.54,
+  "passed": true,
+  "failures": [],
+  "launch": {
+    "target": "https://crowncackle.pages.dev",
+    "status": "pending",
+    "liveVerified": false
+  },
+  "limits": [
+    "This is a rules/API/storage simulation, not browser pixel, touch, screen-reader, real-device installation, network-load, or deployed-provider validation.",
+    "Room tests call the actual Worker fetch handler with Request/Response and actual in-memory SQLite using the D1 SQL adapter; no external HTTP server or deployed site was contacted.",
+    "Room time advances virtually between requests; Math.random is seeded per scenario. Cryptographic room/session credentials remain real and are omitted from this report.",
+    "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
+  ]
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "asset": "assets/card-face-arcade.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 64278,
+    "sha256": "b9f362b7ebc8ee63354e231629042c630cfa191b1146c11fdcf9c642e13c6514"
+  },
+  {
+    "asset": "assets/card-face-beach.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 199993,
+    "sha256": "b97fa7ff8eff6ab585704f78ccb4b94b6036e70b9484bac71981fc33f4d700f0"
+  },
+  {
+    "asset": "assets/card-face-carnival.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 211242,
+    "sha256": "bf0013b7ee219a7dc3b4a20e39094707d454d1ed1c9bbd89a5a88159fc3e775e"
+  },
+  {
+    "asset": "assets/card-face-club.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 200039,
+    "sha256": "71f97bec256cba796e44503f20e705d69bc37a9b51c8db4429b744c1baea9431"
+  },
+  {
+    "asset": "assets/card-face-cosmic.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 79879,
+    "sha256": "8f05195dc5b9823055f3c2ad52e908fd84b8f05bf29aed33f666f8948e9cd214"
+  },
+  {
+    "asset": "assets/card-face-haunted.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 155573,
+    "sha256": "054cfc4b4da256a8417fbb4a585269c44a45b6f1da9e1fc9ca25f51a1c8a7bc4"
+  },
+  {
+    "asset": "assets/card-face-jungle.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 128085,
+    "sha256": "452f73c2c84d283634e05121c3e1364f8bc1502b3681088fa33f00122d337228"
+  },
+  {
+    "asset": "assets/card-face-lodge.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 237224,
+    "sha256": "cc631133c92eafe6c360ca8ae47f4b803061afdfcf9a14dcc6ee4367dd1cfb16"
+  },
+  {
+    "asset": "assets/card-face-penthouse.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 47846,
+    "sha256": "33d98181781c6acf2b5a73a18420fd758b4d1e32fba9377b8f284bd46647d601"
+  },
+  {
+    "asset": "assets/card-face-rooftop.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 227944,
+    "sha256": "15dad61dd5818b6608060c90fb1cc95837f5f2bcf63e1f2cd111cbda3148658b"
+  },
+  {
+    "asset": "assets/card-face-saloon.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 203534,
+    "sha256": "5a1c9757db7c48837034199c3a7e5ca208c5acbba0fb53db0a086f70ddb06b0f"
+  },
+  {
+    "asset": "assets/card-face-underwater.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 139262,
+    "sha256": "64dca60457f6021179b6f80129fb15663f557783c9fa4b7d9314cf50fff3af9b"
+  },
+  {
+    "asset": "assets/rogue-courts-arcade.jpg",
+    "width": 910,
+    "height": 1600,
+    "bytes": 704290,
+    "sha256": "669bd4311de61ef66035f81720c277a7fdf23de8c4038f9edfb3f3dd0c3e25f4",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-beach.jpg",
+    "width": 910,
+    "height": 1600,
+    "bytes": 986358,
+    "sha256": "2e50587fe2f9c92f1a601337e1c7a9e9e2b992469d0a47240a9880461bc8d1b0",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-carnival.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 728120,
+    "sha256": "76247d1b77a26450af7f6abb4de924eb4584520741a874253f54df22475e9144",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-cosmic.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 703192,
+    "sha256": "351377948eed2f7cbfe998384bdd045a3001f9d69be4d76a50b68905d7f6169b",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-haunted.jpg",
+    "width": 910,
+    "height": 1600,
+    "bytes": 916804,
+    "sha256": "96d349e24eb60fcb1f027bff39d6005942fc1fb0caae8f9b420c11daaa8f3db5",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-jungle.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 768008,
+    "sha256": "6fb26da2a1bed45c7e62a0eefcf3e56c4a62a7a95c60fbd6b710227266b6efce",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-lodge.jpg",
+    "width": 910,
+    "height": 1600,
+    "bytes": 1051371,
+    "sha256": "e7064bf45ee7fcd3ee01305d0e0a2b875a92abd3b1b204ae75fa13f84671552e",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-painted.jpg",
+    "width": 887,
+    "height": 1774,
+    "bytes": 749253,
+    "sha256": "a7131e72ce1c73b30465cf11391889e83b557f517dd46b13b78d13c769d61d5d",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-penthouse.jpg",
+    "width": 910,
+    "height": 1600,
+    "bytes": 475605,
+    "sha256": "17ba4e6a3c12a1fbd19bc87ccc9273a3da7ef095240a62e1fd85068be82e03b8",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-rooftop.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 915548,
+    "sha256": "bf0fdec1dd5ba2ec9c043a4d98af8783a823c521602a783cc8210650414bc553",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-saloon.jpg",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 716182,
+    "sha256": "070d7b08a2be03beab55298f1b142c899f4b563d0591c974fac1e5aad00704de",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/rogue-courts-underwater.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 894256,
+    "sha256": "17c3eb1af19e6a3b813fbd8e1ee08dbf98ec012e3084c79c3ac0039716d8765d",
+    "grid": {
+      "columns": 3,
+      "rows": 4,
+      "portraits": 12,
+      "columnOrder": [
+        "Jack",
+        "Queen",
+        "King"
+      ],
+      "rowOrder": [
+        "spades",
+        "clubs",
+        "hearts",
+        "diamonds"
+      ]
+    }
+  },
+  {
+    "asset": "assets/joker-portrait-black.jpg",
+    "width": 768,
+    "height": 1152,
+    "bytes": 361994,
+    "sha256": "045a71c48e7f97c639feec17506772e4f496b69039436ab6a82761eae2912d54"
+  },
+  {
+    "asset": "assets/joker-portrait-red.jpg",
+    "width": 768,
+    "height": 1152,
+    "bytes": 427587,
+    "sha256": "bbd428ef166ec4f56d68cb9a6ba4b03353980e3bf19e7bc9b31d8cc08102daf2"
+  },
+  {
+    "asset": "assets/joker-worlds.jpg",
+    "width": 836,
+    "height": 1881,
+    "bytes": 1085443,
+    "sha256": "8c352aebb91e35ff0e1e2298f6705d78039e93122dd1b0179b08dee0fd34d39c",
+    "grid": {
+      "columns": 4,
+      "rows": 6,
+      "portraits": 24,
+      "themeOrder": [
+        "club",
+        "saloon",
+        "penthouse",
+        "cosmic",
+        "arcade",
+        "haunted",
+        "beach",
+        "lodge",
+        "jungle",
+        "underwater",
+        "rooftop",
+        "carnival"
+      ],
+      "pairOrder": [
+        "black",
+        "red"
+      ],
+      "indexRule": "themeIndex * 2 + colorIndex"
+    }
+  }
+]
