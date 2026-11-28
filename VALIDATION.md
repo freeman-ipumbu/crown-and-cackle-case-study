@@ -6,19 +6,19 @@ The live game is [crowncackle.pages.dev](https://crowncackle.pages.dev). Its imp
 
 | Record | Verified value |
 | --- | --- |
-| Published code commit | `658500b9673a8a3c4bdae0557bc5119ea4728493` |
-| Deployment completed UTC | `2026-11-28T15:34:52.154457Z` |
-| Build release | `044f8d58a6ff` |
-| Final live HTTP checks | **137/137 passed**, 0 failed; completed `2026-11-28T15:36:52.660Z` |
-| Full asset hash verification | **680/680 matched**, 78,342,056 bytes; completed `2026-11-28T15:36:13.420Z` |
+| Published code commit | `a3799a880e32f33e05c90260d4e6ab60649e1120` |
+| Deployment completed UTC | `2026-11-28T18:43:29.630551Z` |
+| Build release | `0b906f55a318` |
+| Final live HTTP checks | **137/137 passed**, 0 failed; completed `2026-11-28T18:44:34.090Z` |
+| Full asset hash verification | **686/686 matched**, 78,371,049 bytes; completed `2026-11-28T18:43:52.686Z` |
 
-Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Twelve test sessions left and all three test rooms expired, with no cleanup failures. The full asset audit matched 78,342,056 bytes in 15.794 seconds.
+Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Twelve test sessions left and all three test rooms expired, with no cleanup failures. The full asset audit matched 78,371,049 bytes in 11.691 seconds.
 
 Deployment identity, local simulation and live checks are separate evidence. A later documentation or packaging commit does not replace the published code identity above.
 
 ## Local tests and simulation
 
-The current suite passed **263/263 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 15:30:39.383 UTC** using Node.js 24.22.3 and took **35.449 seconds**.
+The current suite passed **293/293 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 18:42:18.412 UTC** using Node.js 24.22.3 and took **36.798 seconds**.
 
 | Run | Measured scope |
 | --- | --- |
@@ -48,7 +48,7 @@ Solo rules run locally. Hosted actions use authenticated room sessions and autho
 
 Pages serves public browser assets separately from a small API/music Worker. Cloudflare documents full 200 responses for Pages range requests. The [official behavior reference](https://developers.cloudflare.com/pages/configuration/serving-pages/) explains the need for a dedicated adapter, which supports valid single byte ranges even when the asset provider returns a full response: it streams the selected bytes, skips the prefix and cancels the source without accumulating the full recording. It handles `If-Range`, `HEAD` and unsatisfiable ranges; malformed/multipart ranges fall back to full responses.
 
-The local build has 680 public files totaling 78,342,056 bytes and an 123,339-byte Worker. The initial cache contains 671 files totaling 49,420,041 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
+The local build has 686 public files totaling 78,371,049 bytes and a 123,470-byte Worker. The initial cache contains 677 files totaling 49,448,772 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
 
 ## Cards, controls and audio
 
@@ -66,14 +66,18 @@ Observed local browser checks include 375-pixel phone and 812×375 landscape eff
 
 ## Online continuity and touch audit
 
-The release baseline passed 263 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
+The current release baseline passed 293 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
 
 An actual local browser round confirmed Stay at table → Return to table → results → next deal → waiting human receives cards. Reload restored a reserved seat, and expired/revoked recovery returned to setup. A newcomer’s personal recent-round recap excludes prior AI results while table score/rank continuity remains visible. At 375px and 320px, quick navigation and six reaction buttons met 44px touch targets with no horizontal overflow; detailed player stats opened in the scrolling leaderboard. These are browser viewport checks, not physical iOS/Android certification.
 
-Public HTTP checks passed 137/137, including three independent tables and private waiting views. All 680 public files matched exact bytes/hash. The nine crawler/image/share checks include the new 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
+Public HTTP checks passed 137/137, including three independent tables and private waiting views. All 686 public files matched exact bytes/hash. The nine crawler/image/share checks include the new 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
 
 ## Shared sound audience
 
 Private Preview and room Send use separate action paths. Unit and real-SQLite Worker tests cover the 49-ID catalog, unknown clip rejection, authenticated sends, global and individual cooldowns, concurrent-send conflict, unchanged cards/turn clocks, event expiry, pending-player names and cross-Worker event persistence. Client tests cover first/resume baselines, fresh-only queues, sender deduplication, muted/hidden recipients, foreground speech and stopping only owned shared playback.
 
 Actual browser checks used two independent local human sessions: Preview was labelled only on the current device, Send returned a server acknowledgement, the other client displayed the sender/clip, and a muted listener received a muted caption. Solo Send was disabled while Preview stayed available. At 375/320px, both actions fit without horizontal dialog overflow and met 44px touch targets. This verifies controls and delivery indicators; it is not a full listening review or physical-device certification.
+
+## Reachable touch controls
+
+The [touch navigation notes](TOUCH_NAVIGATION.md) explain the fixed bottom controls, visible menu actions and stable card interactions. [Measured browser evidence](assets/navigation-evidence.json) records 320×740, 375×812, 844×390 and 1280×900 viewport checks, including larger text, zero horizontal overflow and a single original Play/Pass control set. These are browser checks, not physical-device certification.

@@ -1,0 +1,126 @@
+{
+  "recordedAtUTC": "2026-11-28T18:42:52.380180+00:00",
+  "releaseHash": "0b906f55a318",
+  "publicAppSha256": "bbbc9d7c56735c84ab8b17120a50f568c5fa0657929095bcbd2e5921363a7332",
+  "method": "Actual CUA interactions and read-only rendered DOM geometry in a local browser, including a played solo card, keyboard hint, menu transitions and responsive resizing.",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 740,
+      "pageOverflowPx": 0,
+      "dockRectPx": {
+        "left": 8,
+        "right": 312,
+        "top": 620,
+        "bottom": 740,
+        "height": 120
+      },
+      "playButtonPx": [
+        124.95,
+        50
+      ],
+      "passButtonPx": [
+        80.6,
+        50
+      ],
+      "handTableMinPx": [
+        54,
+        44
+      ],
+      "firstCardAfterHandJump": {
+        "top": 282.64,
+        "bottom": 409.04,
+        "stickyPanelBottom": 270.55
+      },
+      "largerTextChecked": true,
+      "handColumns": 3
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "pageOverflowPx": 0,
+      "dockRectPx": {
+        "left": 8,
+        "right": 367,
+        "top": 692,
+        "bottom": 812,
+        "height": 120
+      },
+      "playButtonPx": [
+        150.77,
+        50
+      ],
+      "passButtonPx": [
+        97.27,
+        50
+      ],
+      "menuActionPx": [
+        299,
+        48
+      ],
+      "menuActionBorderPx": 1,
+      "menuActionTextAlign": "center",
+      "menuActionSurface": "Opaque theme surface",
+      "largerTextChecked": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "pageOverflowPx": 0,
+      "dockHeightPx": 108,
+      "playBottomPx": 384
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "pageOverflowPx": 0,
+      "dockHidden": true,
+      "originalActionBarInHumanZone": true
+    }
+  ],
+  "journeys": {
+    "onePlayAndPassControlSet": true,
+    "controlsVisibleFromTableAndHand": true,
+    "controlsVisibleDuringRivalTurn": true,
+    "handShortcutClearsStickyPanel": true,
+    "tableShortcutClearsHeader": true,
+    "selectedTwoCardsEnabledPlay": true,
+    "soloPlayReducedHandCount": true,
+    "focusedCardHRequestsHint": true,
+    "settingsHidesDockAndRestoresIt": true,
+    "settingsKeepsReservedScrollSpace": true,
+    "physicalPointerMenuCloseRestoredScrollPosition": true,
+    "quickMenuActionsHaveVisibleSurfacesAndCenteredLabels": true,
+    "noConsoleErrorsObserved": true
+  },
+  "limits": [
+    "Browser viewport checks; physical Android/iOS and installed-PWA checks were not performed.",
+    "Safe-area and software-keyboard transitions also have focused automated tests; no physical-device certification claimed."
+  ],
+  "passed": true,
+  "sourceCommit": "a3799a880e32f33e05c90260d4e6ab60649e1120",
+  "productionSpotCheck": {
+    "publishedFixedDockVerified": true,
+    "viewportPx": [
+      375,
+      812
+    ],
+    "onePlayAndPassSet": true,
+    "playAndPassBottomPx": 803,
+    "pageOverflowPx": 0,
+    "publishedMenuActionHeightPx": 48,
+    "publishedMenuLabelsCentered": true,
+    "settingsHidesAndRestoresDock": true,
+    "savedSoloHandPreserved": [
+      "6D",
+      "9C",
+      "9D",
+      "10H",
+      "QC"
+    ],
+    "noCardsPlayedDuringProductionCheck": true,
+    "menusClosed": true,
+    "viewportOverrideReset": true,
+    "qaTabClosed": true
+  }
+}

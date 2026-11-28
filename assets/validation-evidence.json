@@ -1,11 +1,11 @@
 {
-  "startedAtUTC": "2026-11-28T15:30:03.940Z",
-  "measuredAtUTC": "2026-11-28T15:30:39.383Z",
+  "startedAtUTC": "2026-11-28T18:41:41.619Z",
+  "measuredAtUTC": "2026-11-28T18:42:18.412Z",
   "runtime": "v24.22.3",
   "engineSha256": "0afd8d5edf02b7c58fdf728fed98ebb3f472ed4280c4e08ec889566bde7f6730",
   "baseline": {
-    "tests": 263,
-    "passed": 263,
+    "tests": 293,
+    "passed": 293,
     "failed": 0
   },
   "engine": {
@@ -526,17 +526,17 @@
     "database": "Actual node:sqlite in-memory databases, using the production D1 SQL adapter and schema migration",
     "virtualClockStepMs": 4000
   },
-  "elapsedSeconds": 35.449,
+  "elapsedSeconds": 36.798,
   "passed": true,
   "failures": [],
   "launch": {
     "url": "https://crowncackle.pages.dev",
     "status": "live",
     "updateVerification": "verified",
-    "deployedSourceCommit": "658500b9673a8a3c4bdae0557bc5119ea4728493",
-    "verifiedAtUTC": "2026-11-28T15:36:52.660Z",
+    "deployedSourceCommit": "a3799a880e32f33e05c90260d4e6ab60649e1120",
+    "verifiedAtUTC": "2026-11-28T18:44:34.090Z",
     "liveChecksPassed": 137,
-    "deployedAtUTC": "2026-11-28T15:34:52.154457Z",
+    "deployedAtUTC": "2026-11-28T18:43:29.630551Z",
     "liveVerified": true,
     "liveChecksFailed": 0,
     "requests": 134,
@@ -551,12 +551,12 @@
     }
   },
   "localBuild": {
-    "release": "044f8d58a6ff",
-    "publicFiles": 680,
-    "publicBytes": 78342056,
-    "workerBytes": 123339,
-    "precacheFiles": 671,
-    "precacheBytes": 49420041,
+    "release": "0b906f55a318",
+    "publicFiles": 686,
+    "publicBytes": 78371049,
+    "workerBytes": 123470,
+    "precacheFiles": 677,
+    "precacheBytes": 49448772,
     "deferredMusicTracks": 8
   },
   "audio": {
@@ -573,13 +573,13 @@
     "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
   ],
   "publicAssetVerification": {
-    "release": "044f8d58a6ff",
-    "finishedAtUTC": "2026-11-28T15:36:13.420Z",
-    "passedFiles": 680,
+    "release": "0b906f55a318",
+    "finishedAtUTC": "2026-11-28T18:43:52.686Z",
+    "passedFiles": 686,
     "failedFiles": 0,
-    "verifiedBytes": 78342056,
-    "elapsedSeconds": 15.794,
-    "manifestSha256": "7894c8221d79895d872cb1cfc690ea12f263e499f06750774bf509b9bfbe66ff",
+    "verifiedBytes": 78371049,
+    "elapsedSeconds": 11.691,
+    "manifestSha256": "c0dbfa9ce2e78310017e36b3b6c289d7ad3261c9ed5b691dbc28a435a6aa0168",
     "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements."
   },
   "browserObservations": {
@@ -796,6 +796,33 @@
         "Audio routing and overlap guards are tested; no listening quality claim.",
         "The final notification-position change is a CSS adjustment to keep messages above play controls."
       ]
+    },
+    "touchNavigation": {
+      "evidence": "assets/navigation-evidence.json",
+      "release": "0b906f55a318",
+      "viewports": [
+        [
+          320,
+          740
+        ],
+        [
+          375,
+          812
+        ],
+        [
+          844,
+          390
+        ],
+        [
+          1280,
+          900
+        ]
+      ],
+      "fixedBottomActions": true,
+      "menuActionsHaveVisibleSurfaces": true,
+      "singleOriginalControlSet": true,
+      "productionSpotCheck": true,
+      "physicalDeviceCertification": false
     }
   },
   "shareMetadataVerification": {

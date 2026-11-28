@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **137/137 HTTPS checks**, with all **680 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **137/137 HTTPS checks**, with all **686 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -16,7 +16,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 ## v2: keep the rivalry going
 
-**Live v2 — 99 HTTPS/API checks and all 680 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
+**Live v2 — 137 HTTPS/API checks and all 686 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
 
 [Read the v2 design and evidence](V2.md) · [Watch the 15-second teaser](assets/v2-teaser.mp4) · [View its poster](assets/v2-teaser-poster.png)
 
@@ -32,6 +32,8 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 | Installable | A PWA with saved solo progress and offline solo play after caching completes. Hosted multiplayer requires a connection. |
 
 On mobile, the hand uses four columns at 375px and three at 320px, flowing vertically while preserving the artwork. Move guidance explains the exact selection requirement, including the single-Joker exception. Clear selection and Escape let players reconsider before committing a play.
+
+The original Play, Pass and Hint controls move into a fixed bottom dock on layouts up to 1024px. Hand/Table shortcuts, quick reactions and visible menu buttons keep common actions within reach. [Touch navigation](TOUCH_NAVIGATION.md) describes the behavior, keyboard handling and browser-check limits.
 
 ## The numbers behind the atmosphere
 
@@ -119,11 +121,11 @@ Original launch artwork generated with the built-in image generation tool. [View
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **263/263 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,963 rounds and 455,985 moves**, plus **25 full Sprint championships across 163 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 21,145 requests and 20,133 private-hand checks**. This verification took **35.449 seconds**, completing on 28 November 2026 at 15:30:39.383 UTC.
+The current local suite passed **293/293 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,963 rounds and 455,985 moves**, plus **25 full Sprint championships across 163 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 21,145 requests and 20,133 private-hand checks**. This verification took **36.798 seconds**, completing on 28 November 2026 at 18:42:18.412 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **137/137 HTTPS checks**, including room privacy and music byte ranges; all **680 public files** matched their expected hashes and 78,342,056 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **137/137 HTTPS checks**, including room privacy and music byte ranges; all **686 public files** matched their expected hashes and 78,371,049 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
 
