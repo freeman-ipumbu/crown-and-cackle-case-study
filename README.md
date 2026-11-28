@@ -6,9 +6,9 @@
 
 The result combines solo AI, invite rooms, public waiting tables and an installable offline solo mode with an original cast, illustrated decks and a substantial contextual audio library.
 
-**[Current published release](https://asshole-after-hours-freeman.freeman-ipumbu634390.chatgpt.site)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
+**[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> **Launch status:** the expanded build documented here is being prepared for `https://crowncackle.pages.dev`. That shorter address is a deployment target and has not yet been verified live. Crown & Cackle names the repository and hosting project; the game remains **ASSHOLE! — After Hours**.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **651 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -34,7 +34,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 | Complete deck identities | **12** original generated face plates, rank fonts, physical frame geometries, custom suits and ace motifs. Each location change selects its matching deck; another can be chosen within the location. |
 | Painted card characters | **144** unique royal portraits across **12** illustrated collections; **24** theme-specific printed Jokers, plus **2** separate reveal heroes. Every playable deck still has two Joker cards. |
 | Spoken reactions | **456** pre-rendered lines in **5** natural voices: Themba, Heart, Bella, Michael and George. |
-| Comedy effects | **29** distinct creator-recorded CC0 effects, separate from original procedural feedback. |
+| Soundboard recordings | **49** actual recordings: **29** CC0 effects and **20** excerpts from Kevin MacLeod’s original music under CC BY 4.0. The 456 voice clips and eight full background tracks are separate. |
 
 The card identities now include actual pixel graphics, gothic comic print, surf screenprint, folk woodcut, jade carving, pearl, halftone street print and theatrical marquee geometry. Five use dark grounds with light ink; seven use lighter stocks. Ordinary and red rank ink both pass a calculated 4.5:1 contrast check against their intended stock colors. Tiny edition and maker copy was removed so the printed hierarchy centers on ranks, suits, pips and portraits.
 
@@ -42,7 +42,7 @@ The card identities now include actual pixel graphics, gothic comic print, surf 
 
 The deck has **54 cards**, including a black and a red Joker. Lead a single or matching set; the next play must match its count and beat its rank. Normal ranks run from 3 low to 2 high. Passing sits you out until the pile clears.
 
-A **single Joker beats any set and immediately clears the pile**. It can wipe out even a pair of twos. Its player leads again unless they have finished, and the reaction system knows what was actually beaten.
+A round is the whole dealt hand. Everyone passing or a Joker clearing the pile starts a new pile within that same round; the table states why the lead returns. A **single Joker beats any set and immediately clears the pile**. It can wipe out even a pair of twos. Its player leads again unless they have finished, and the reaction system knows what was actually beaten.
 
 First out becomes President. Next round, last place must give first their **best two cards**, and second last gives second their **best one card**. The top ranks return the same number of their choosing. Jokers count as the best cards; middle players do not trade.
 
@@ -76,7 +76,7 @@ The recorded voice library covers passes, big plays, Jokers, wins, losses, comeb
 
 These are original synthesized performances, not copied celebrity or meme recordings. Themba was produced with HeyGen; the other four voices were rendered locally with the [Apache-licensed Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M) and [MIT-licensed kokoro-onnx wrapper](https://github.com/thewh1teagle/kokoro-onnx). Gameplay downloads finished clips, with no neural model or external speech service required. There is no robotic browser speech fallback.
 
-The **29 CC0 effects** have creator links, licence records, processing notes and hashes in the [effect credits](assets/audio-credits.json). Eight licensed full instrumental recordings provide the soundtrack. Music, effects, spoken banter and motion have separate controls; neither procedural music nor browser speech is used as a fallback.
+The **49 soundboard recordings** have source links, licence records, processing notes and hashes in the [audio credits](assets/audio-credits.json): 29 CC0 effects plus 20 excerpts of Kevin MacLeod’s actual original recordings under CC BY 4.0. The excerpts add 17 newly sourced tracks and reuse three existing background recordings. Eight separate full instrumental recordings provide the soundtrack. Music, effects, spoken banter and motion have separate controls; neither procedural music nor browser speech is used as a fallback.
 
 ### Twelve places, eight recordings
 
@@ -105,8 +105,10 @@ A top-three podium follows the chosen points, wins or latest-finish sort. Tappin
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The expanded build passed **94/94 automated tests** and deterministic simulation of **1,000 tables, 4,966 rounds and 485,053 moves**, with **zero failures**. Additional checks completed 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker room scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks. The combined verification took **14.54 seconds**.
+The current local suite passed **113/113 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **15.806 seconds**, completing on 28 November 2026 at 00:41:01.737 UTC.
 
-The [validation notes](VALIDATION.md) record the measurement, engine hash, scope and limits. Native Pages publishing and live verification remain **pending**. This remains a prototype: no accounts, no global ranking, and no claim of universal device or load testing.
+Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
+
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **651 public files** matched their expected hashes and 72,117,268 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
