@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **658 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **660 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -113,14 +113,18 @@ Original launch artwork generated with the built-in image generation tool. [View
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **124/124 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **22.923 seconds**, completing on 28 November 2026 at 01:14:08.255 UTC.
+The current local suite passed **136/136 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **17.914 seconds**, completing on 28 November 2026 at 01:33:08.763 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **658 public files** matched their expected hashes and 74,754,036 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **660 public files** matched their expected hashes and 74,768,284 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
 
 ## Easy to bring friends
 
 A visible Share button provides the game link or table invite, copyable room codes and optional device sharing. Invite links open a direct Join table screen; saved players return to their own seat. The new wide artwork appears in public link metadata. A Digital Experience By [SolarSpin Technologies](https://www.solarspin-namibia.xyz/).
+
+## Table receipts and rematches
+
+Round-end awards recognize actual Joker plays, passes, four-card sets and last-to-first comebacks, including tied winners. A completed Crown Sprint can restart with the same friends, characters and invite link. The new match resets scores and ranks; authenticated room actions preserve each person’s session and hand privacy.

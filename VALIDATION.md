@@ -6,19 +6,19 @@ The live game is [crowncackle.pages.dev](https://crowncackle.pages.dev). Its imp
 
 | Record | Verified value |
 | --- | --- |
-| Published code commit | `45aa94b104c503211674fe33369155d8002554a6` |
-| Deployment completed UTC | `2026-11-28T01:16:44.4429Z` |
-| Build release | `838db1db2c79` |
-| Final live HTTP checks | **89/89 passed**, 0 failed; completed `2026-11-28T01:17:43.721Z` |
-| Full asset hash verification | **658/658 matched**, 74,754,036 bytes; completed `2026-11-28T01:17:39.870Z` |
+| Published code commit | `217257e8fd29bf4d7fdc4db5aa499d891d3f1713` |
+| Deployment completed UTC | `2026-11-28T01:35:16.506162Z` |
+| Build release | `a7fa3b5aa2b7` |
+| Final live HTTP checks | **89/89 passed**, 0 failed; completed `2026-11-28T01:37:16.682Z` |
+| Full asset hash verification | **660/660 matched**, 74,768,284 bytes; completed `2026-11-28T01:37:11.357Z` |
 
-Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Four test sessions left and both test rooms expired, with no cleanup failures. The full asset audit matched 74,754,036 bytes in 14.593 seconds.
+Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Four test sessions left and both test rooms expired, with no cleanup failures. The full asset audit matched 74,768,284 bytes in 13.504 seconds.
 
 Deployment identity, local simulation and live checks are separate evidence. A later documentation or packaging commit does not replace the published code identity above.
 
 ## Local tests and simulation
 
-The current suite passed **124/124 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 01:14:08.255 UTC** using Node.js 24.22.3 and took **22.923 seconds**.
+The current suite passed **136/136 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 01:33:08.763 UTC** using Node.js 24.22.3 and took **17.914 seconds**.
 
 | Run | Measured scope |
 | --- | --- |
@@ -29,7 +29,7 @@ The current suite passed **124/124 automated tests**, with **zero failures**. Th
 The simulation exercised this rules-engine SHA-256:
 
 ```text
-f987108599986c120e1e03d309ccca05b6ef5d3002d426e146ac128a1d796710
+8a4dcee856930681fe5a57c30364b47a199d06261080cb5405781d6841a23647
 ```
 
 [Machine-readable evidence](assets/validation-evidence.json) records counters, timing, limits and the separate deployment fields. Synthetic tests use seeded randomness and virtual room clocks. They do not inspect real players' rooms or establish browser rendering, provider behavior or multiplayer capacity.
@@ -40,7 +40,7 @@ Solo rules run locally. Hosted actions use authenticated room sessions and autho
 
 Pages serves public browser assets separately from a small API/music Worker. Cloudflare documents full 200 responses for Pages range requests. The [official behavior reference](https://developers.cloudflare.com/pages/configuration/serving-pages/) explains the need for a dedicated adapter, which supports valid single byte ranges even when the asset provider returns a full response: it streams the selected bytes, skips the prefix and cancels the source without accumulating the full recording. It handles `If-Range`, `HEAD` and unsatisfiable ranges; malformed/multipart ranges fall back to full responses.
 
-The local build has 658 public files totaling 74,754,036 bytes and an 83,545-byte Worker. The initial cache contains 649 files totaling 45,832,955 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
+The local build has 660 public files totaling 74,768,284 bytes and an 87,609-byte Worker. The initial cache contains 651 files totaling 45,847,121 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
 
 ## Cards, controls and audio
 
