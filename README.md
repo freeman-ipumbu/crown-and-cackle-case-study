@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **99/99 HTTPS checks**, with all **673 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **125/125 HTTPS checks**, with all **677 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -16,7 +16,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 ## v2: keep the rivalry going
 
-**Live v2 — 99 HTTPS/API checks and all 673 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
+**Live v2 — 99 HTTPS/API checks and all 677 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
 
 [Read the v2 design and evidence](V2.md) · [Watch the 15-second teaser](assets/v2-teaser.mp4) · [View its poster](assets/v2-teaser-poster.png)
 
@@ -119,11 +119,11 @@ Original launch artwork generated with the built-in image generation tool. [View
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **190/190 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus **25 full Sprint championships across 167 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 22,278 requests and 21,266 private-hand checks**. This verification took **24.813 seconds**, completing on 28 November 2026 at 11:57:28.903 UTC.
+The current local suite passed **238/238 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,963 rounds and 455,985 moves**, plus **25 full Sprint championships across 163 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 21,145 requests and 20,133 private-hand checks**. This verification took **63.108 seconds**, completing on 28 November 2026 at 15:01:07.137 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **99/99 HTTPS checks**, including room privacy and music byte ranges; all **673 public files** matched their expected hashes and 78,039,322 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **125/125 HTTPS checks**, including room privacy and music byte ranges; all **677 public files** matched their expected hashes and 78,316,638 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
 
@@ -140,3 +140,13 @@ When a seat has no legal play, the table automatically passes it even with Autop
 <!-- forced-pass-feature:end -->
 
 Round-end awards recognize actual Joker plays, passes, four-card sets and last-to-first comebacks, including tied winners. A completed Crown Sprint can restart with the same friends, characters and invite link. The new match resets scores and ranks; authenticated room actions preserve each person’s session and hand privacy.
+
+## Reconnecting friends
+
+Recent own seats survive a closed tab on the same browser. Return to table and round results bring players back to the same room. Twenty-second AI cover, five-minute away status, reclaimable reservations and acting-host handoff keep a connected table moving. The AI now plans its hand with public-information pressure and distinct play styles. [Connection policy and limits](ONLINE_PLAY.md).
+
+## A clearer WhatsApp preview
+
+<a href="assets/share-preview-online-v2.jpg"><img src="assets/share-preview-online-v2.jpg" width="900" alt="ASSHOLE! After Hours, a crowned laughing spade character, and Play free: solo or with friends."></a>
+
+The current link image is a 1200×630 JPEG of 233,884 bytes, generated from the game’s own brand references. New outbound shares include a public preview version; canonical metadata stays on the homepage. Previously sent previews can remain in WhatsApp’s cache.

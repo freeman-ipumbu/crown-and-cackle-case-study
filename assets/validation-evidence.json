@@ -1,49 +1,49 @@
 {
-  "startedAtUTC": "2026-11-28T11:57:04.097Z",
-  "measuredAtUTC": "2026-11-28T11:57:28.903Z",
+  "startedAtUTC": "2026-11-28T15:00:04.037Z",
+  "measuredAtUTC": "2026-11-28T15:01:07.137Z",
   "runtime": "v24.22.3",
-  "engineSha256": "3dad52ac2b0abf8e01b6e29715cf5bc34d6b1bedf10d1c36a2387fdcba46c04f",
+  "engineSha256": "0afd8d5edf02b7c58fdf728fed98ebb3f472ed4280c4e08ec889566bde7f6730",
   "baseline": {
-    "tests": 190,
-    "passed": 190,
+    "tests": 238,
+    "passed": 238,
     "failed": 0
   },
   "engine": {
     "tables": 1000,
-    "rounds": 4966,
-    "moves": 485053,
-    "plays": 206067,
-    "passes": 278986,
-    "jokers": 9932,
-    "quads": 297,
-    "comebackUnlocks": 227,
-    "maxMovesPerRound": 172,
-    "maxMovesPerTable": 712,
-    "competentAutoplayMoves": 80767,
-    "lockedPassChecks": 563927,
-    "rejectedPostRoundMoves": 4966,
-    "bestTwoTransfers": 3966,
-    "bestOneTransfers": 3966,
-    "jokerBestTransfers": 2733,
-    "championshipStopChecks": 150,
+    "rounds": 4963,
+    "moves": 455985,
+    "plays": 205441,
+    "passes": 250544,
+    "jokers": 9924,
+    "quads": 310,
+    "comebackUnlocks": 165,
+    "maxMovesPerRound": 175,
+    "maxMovesPerTable": 711,
+    "competentAutoplayMoves": 77683,
+    "lockedPassChecks": 527480,
+    "rejectedPostRoundMoves": 4963,
+    "bestTwoTransfers": 3963,
+    "bestOneTransfers": 3963,
+    "jokerBestTransfers": 2687,
+    "championshipStopChecks": 142,
     "jokersBeating": {
-      "0": 810,
-      "1": 3622,
-      "2": 4178,
-      "3": 1215,
-      "4": 107
+      "0": 1687,
+      "1": 4965,
+      "2": 2691,
+      "3": 545,
+      "4": 36
     },
     "profiles": {
-      "casual": 7413,
-      "wild": 7410,
-      "calculating": 7489,
-      "expert": 7416
+      "casual": 7346,
+      "wild": 7457,
+      "calculating": 7416,
+      "expert": 7485
     },
     "movesByProfile": {
-      "casual": 101248,
-      "wild": 103765,
-      "calculating": 100299,
-      "expert": 98974
+      "casual": 93914,
+      "wild": 94126,
+      "calculating": 95059,
+      "expert": 95203
     },
     "winsByCharacter": [
       {
@@ -54,173 +54,173 @@
       {
         "id": 1,
         "name": "Bluffalo Bill",
-        "wins": 165
+        "wins": 156
       },
       {
         "id": 2,
         "name": "Duke of Nope",
-        "wins": 162
+        "wins": 155
       },
       {
         "id": 3,
         "name": "Professor Panic",
-        "wins": 184
+        "wins": 165
       },
       {
         "id": 4,
         "name": "The Taxman",
-        "wins": 131
+        "wins": 160
       },
       {
         "id": 5,
         "name": "Madam Mayhem",
-        "wins": 164
+        "wins": 132
       },
       {
         "id": 6,
         "name": "Captain Cluck",
-        "wins": 169
+        "wins": 179
       },
       {
         "id": 7,
         "name": "Sir Ice-a-Lot",
-        "wins": 160
+        "wins": 179
       },
       {
         "id": 8,
         "name": "Baron Banana",
-        "wins": 178
+        "wins": 197
       },
       {
         "id": 9,
         "name": "Granny Grudge",
-        "wins": 148
+        "wins": 137
       },
       {
         "id": 10,
         "name": "Count Snackula",
-        "wins": 157
+        "wins": 140
       },
       {
         "id": 11,
         "name": "Queen Sass",
-        "wins": 180
+        "wins": 193
       },
       {
         "id": 12,
         "name": "Disco Donkey",
-        "wins": 155
+        "wins": 140
       },
       {
         "id": 13,
         "name": "Big Dill",
-        "wins": 175
+        "wins": 191
       },
       {
         "id": 14,
         "name": "Doctor Drama",
-        "wins": 166
+        "wins": 139
       },
       {
         "id": 15,
         "name": "Lord Lastplace",
-        "wins": 172
+        "wins": 156
       },
       {
         "id": 16,
         "name": "Chairman Chew",
         "description": "A pompous beaver chairman with brass pince-nez and an expensive cravat.",
-        "wins": 142
+        "wins": 137
       },
       {
         "id": 17,
         "name": "Count Cardula",
         "description": "An armored armadillo rogue hiding a sly grin beneath a velvet fez.",
-        "wins": 166
+        "wins": 152
       },
       {
         "id": 18,
         "name": "Lord Buffering",
         "description": "A bewildered chameleon whose eyes reach different conclusions.",
-        "wins": 135
+        "wins": 159
       },
       {
         "id": 19,
         "name": "Sir Shufflesworth",
         "description": "A fox magician-butler with immaculate gloves and questionable intentions.",
-        "wins": 152
+        "wins": 151
       },
       {
         "id": 20,
         "name": "Baron von Bonk",
         "description": "A stern rhinoceros baron in a tiny helmet and oversized regalia.",
-        "wins": 119
+        "wins": 125
       },
       {
         "id": 21,
         "name": "Duchess Debt",
         "description": "A scandalized owl duchess keeping a very close eye on the balance.",
-        "wins": 127
+        "wins": 133
       },
       {
         "id": 22,
         "name": "Professor Peck",
         "description": "An eccentric woodpecker scholar with wild ideas and a sharper beak.",
-        "wins": 152
+        "wins": 126
       },
       {
         "id": 23,
         "name": "Uncle Fold",
         "description": "A worried walrus in a tweed cap, forever considering one more pass.",
-        "wins": 146
+        "wins": 183
       },
       {
         "id": 24,
         "name": "Don Nacho",
         "description": "A crunchy tortilla-chip boss with a fedora and dangerously cheesy confidence.",
-        "wins": 153
+        "wins": 164
       },
       {
         "id": 25,
         "name": "Lady Luckless",
         "description": "An anxious rabbit socialite insisting that everything is absolutely fine.",
-        "wins": 140
+        "wins": 154
       },
       {
         "id": 26,
         "name": "Cheque Mate",
         "description": "A dapper zebra accountant who has already itemized your mistakes.",
-        "wins": 139
+        "wins": 151
       },
       {
         "id": 27,
         "name": "Granny Gamble",
         "description": "A prickly hedgehog grandmother with a cardigan and a competitive streak.",
-        "wins": 117
+        "wins": 127
       },
       {
         "id": 28,
         "name": "Mother Goosebump",
         "description": "A dramatic goose in a feather boa, personally offended by your cards.",
-        "wins": 186
+        "wins": 182
       },
       {
         "id": 29,
         "name": "Captain Crumbs",
         "description": "A tiny mouse captain with enormous courage and one emergency biscuit.",
-        "wins": 180
+        "wins": 153
       },
       {
         "id": 30,
         "name": "Dame Double Down",
         "description": "A laughing hippopotamus diva who treats every hand as an encore.",
-        "wins": 138
+        "wins": 157
       },
       {
         "id": 31,
         "name": "The Loan Shark",
         "description": "A calculating hammerhead moneylender with a watch chain and a toothy deal.",
-        "wins": 169
+        "wins": 151
       }
     ],
     "seedStart": 20261127,
@@ -239,66 +239,66 @@
   },
   "completedSprint30": {
     "tables": 25,
-    "rounds": 167,
-    "moves": 15382,
-    "plays": 6772,
-    "passes": 8610,
-    "jokers": 334,
-    "quads": 10,
-    "comebackUnlocks": 6,
-    "maxMovesPerRound": 145,
-    "maxMovesPerTable": 758,
-    "competentAutoplayMoves": 2794,
-    "lockedPassChecks": 16352,
-    "rejectedPostRoundMoves": 167,
-    "bestTwoTransfers": 142,
-    "bestOneTransfers": 142,
-    "jokerBestTransfers": 108,
+    "rounds": 163,
+    "moves": 14106,
+    "plays": 6642,
+    "passes": 7464,
+    "jokers": 326,
+    "quads": 15,
+    "comebackUnlocks": 3,
+    "maxMovesPerRound": 171,
+    "maxMovesPerTable": 683,
+    "competentAutoplayMoves": 2575,
+    "lockedPassChecks": 14807,
+    "rejectedPostRoundMoves": 163,
+    "bestTwoTransfers": 138,
+    "bestOneTransfers": 138,
+    "jokerBestTransfers": 91,
     "championshipStopChecks": 25,
     "jokersBeating": {
-      "0": 21,
-      "1": 103,
-      "2": 146,
-      "3": 61,
-      "4": 3
+      "0": 64,
+      "1": 137,
+      "2": 103,
+      "3": 20,
+      "4": 2
     },
     "profiles": {
-      "casual": 239,
-      "wild": 227,
-      "calculating": 239,
-      "expert": 235
+      "casual": 220,
+      "wild": 234,
+      "calculating": 215,
+      "expert": 252
     },
     "movesByProfile": {
-      "casual": 3122,
-      "wild": 3252,
-      "calculating": 3096,
-      "expert": 3118
+      "casual": 2731,
+      "wild": 2875,
+      "calculating": 2808,
+      "expert": 3117
     },
     "winsByCharacter": [
       {
         "id": 0,
         "name": "Sir Pass-a-Lot",
-        "wins": 9
+        "wins": 5
       },
       {
         "id": 1,
         "name": "Bluffalo Bill",
-        "wins": 7
+        "wins": 1
       },
       {
         "id": 2,
         "name": "Duke of Nope",
-        "wins": 3
+        "wins": 5
       },
       {
         "id": 3,
         "name": "Professor Panic",
-        "wins": 2
+        "wins": 4
       },
       {
         "id": 4,
         "name": "The Taxman",
-        "wins": 8
+        "wins": 10
       },
       {
         "id": 5,
@@ -308,22 +308,22 @@
       {
         "id": 6,
         "name": "Captain Cluck",
-        "wins": 4
+        "wins": 1
       },
       {
         "id": 7,
         "name": "Sir Ice-a-Lot",
-        "wins": 13
+        "wins": 20
       },
       {
         "id": 8,
         "name": "Baron Banana",
-        "wins": 5
+        "wins": 2
       },
       {
         "id": 9,
         "name": "Granny Grudge",
-        "wins": 5
+        "wins": 2
       },
       {
         "id": 10,
@@ -338,12 +338,12 @@
       {
         "id": 12,
         "name": "Disco Donkey",
-        "wins": 3
+        "wins": 8
       },
       {
         "id": 13,
         "name": "Big Dill",
-        "wins": 15
+        "wins": 5
       },
       {
         "id": 14,
@@ -353,19 +353,19 @@
       {
         "id": 15,
         "name": "Lord Lastplace",
-        "wins": 10
+        "wins": 14
       },
       {
         "id": 16,
         "name": "Chairman Chew",
         "description": "A pompous beaver chairman with brass pince-nez and an expensive cravat.",
-        "wins": 11
+        "wins": 8
       },
       {
         "id": 17,
         "name": "Count Cardula",
         "description": "An armored armadillo rogue hiding a sly grin beneath a velvet fez.",
-        "wins": 2
+        "wins": 3
       },
       {
         "id": 18,
@@ -377,31 +377,31 @@
         "id": 19,
         "name": "Sir Shufflesworth",
         "description": "A fox magician-butler with immaculate gloves and questionable intentions.",
-        "wins": 1
+        "wins": 4
       },
       {
         "id": 20,
         "name": "Baron von Bonk",
         "description": "A stern rhinoceros baron in a tiny helmet and oversized regalia.",
-        "wins": 5
+        "wins": 1
       },
       {
         "id": 21,
         "name": "Duchess Debt",
         "description": "A scandalized owl duchess keeping a very close eye on the balance.",
-        "wins": 4
+        "wins": 7
       },
       {
         "id": 22,
         "name": "Professor Peck",
         "description": "An eccentric woodpecker scholar with wild ideas and a sharper beak.",
-        "wins": 0
+        "wins": 3
       },
       {
         "id": 23,
         "name": "Uncle Fold",
         "description": "A worried walrus in a tweed cap, forever considering one more pass.",
-        "wins": 8
+        "wins": 4
       },
       {
         "id": 24,
@@ -413,25 +413,25 @@
         "id": 25,
         "name": "Lady Luckless",
         "description": "An anxious rabbit socialite insisting that everything is absolutely fine.",
-        "wins": 9
+        "wins": 8
       },
       {
         "id": 26,
         "name": "Cheque Mate",
         "description": "A dapper zebra accountant who has already itemized your mistakes.",
-        "wins": 10
+        "wins": 8
       },
       {
         "id": 27,
         "name": "Granny Gamble",
         "description": "A prickly hedgehog grandmother with a cardigan and a competitive streak.",
-        "wins": 5
+        "wins": 9
       },
       {
         "id": 28,
         "name": "Mother Goosebump",
         "description": "A dramatic goose in a feather boa, personally offended by your cards.",
-        "wins": 6
+        "wins": 10
       },
       {
         "id": 29,
@@ -449,7 +449,7 @@
         "id": 31,
         "name": "The Loan Shark",
         "description": "A calculating hammerhead moneylender with a watch chain and a toothy deal.",
-        "wins": 3
+        "wins": 2
       }
     ],
     "seedStart": 30361127,
@@ -459,31 +459,33 @@
   "rooms": {
     "scenarios": 100,
     "rounds": 200,
-    "requests": 22278,
-    "privacyChecks": 21266,
-    "conservedStateChecks": 19758,
+    "requests": 21145,
+    "privacyChecks": 20133,
+    "conservedStateChecks": 18540,
     "concurrentStartConflicts": 100,
     "unauthorizedChecks": 100,
     "forbiddenHostChecks": 100,
-    "lateJoinChecks": 100,
+    "lateJoinChecks": 20,
+    "waitingJoinChecks": 80,
+    "releasedWaitingReservations": 80,
     "fullLobbyChecks": 20,
     "discoveryChecks": 200,
-    "hostTransfers": 35,
+    "hostTransfers": 32,
     "explicitLeaves": 392,
     "autoplayPauseChecks": 100,
-    "forcedHumanPassChecks": 18,
+    "forcedHumanPassChecks": 11,
     "timedOutTurns": 0,
     "timedOutLeads": 0,
     "timedOutPasses": 0,
     "timedOutReturns": 0,
-    "automatedMoves": 9632,
-    "manualMoves": 10126,
-    "manualRankOneReturns": 51,
-    "manualRankTwoReturns": 57,
+    "automatedMoves": 8828,
+    "manualMoves": 9712,
+    "manualRankOneReturns": 48,
+    "manualRankTwoReturns": 59,
     "exchangeLeaves": 18,
     "bestTwoTransfers": 100,
     "bestOneTransfers": 100,
-    "jokerBestTransfers": 68,
+    "jokerBestTransfers": 60,
     "expiredAfterLastLeave": 100,
     "humanComposition": {
       "2 humans / 4 seats": 7,
@@ -513,46 +515,48 @@
       "8 humans / 8 seats": 2
     },
     "statuses": {
-      "200": 21466,
-      "201": 392,
+      "200": 20333,
+      "201": 472,
       "401": 100,
       "403": 100,
-      "409": 220
+      "409": 140
     },
     "seedStart": 40461127,
     "seedEnd": 40461226,
     "database": "Actual node:sqlite in-memory databases, using the production D1 SQL adapter and schema migration",
     "virtualClockStepMs": 4000
   },
-  "elapsedSeconds": 24.813,
+  "elapsedSeconds": 63.108,
   "passed": true,
   "failures": [],
   "launch": {
     "url": "https://crowncackle.pages.dev",
     "status": "live",
     "updateVerification": "verified",
-    "deployedSourceCommit": "d63a57528998916aaaa7d883c74d3054ef995eb9",
-    "verifiedAtUTC": "2026-11-28T12:22:17.219Z",
-    "liveChecksPassed": 99,
-    "deployedAtUTC": "2026-11-28T12:20:23.963197Z",
+    "deployedSourceCommit": "659269694d6db52b0a665399afa528408649858d",
+    "verifiedAtUTC": "2026-11-28T15:09:54.654Z",
+    "liveChecksPassed": 125,
+    "deployedAtUTC": "2026-11-28T15:03:21.863674Z",
     "liveVerified": true,
     "liveChecksFailed": 0,
-    "requests": 103,
+    "requests": 126,
     "cleanup": {
-      "sessionsLeft": 8,
+      "sessionsLeft": 12,
       "alreadyRevoked": 0,
-      "roomsConfirmedExpired": 2,
+      "roomsConfirmedExpired": 3,
       "failed": 0,
+      "roomsTracked": 3,
+      "sessionsTracked": 12,
       "complete": true
     }
   },
   "localBuild": {
-    "release": "15aa03912c71",
-    "publicFiles": 673,
-    "publicBytes": 78039322,
-    "workerBytes": 100388,
-    "precacheFiles": 664,
-    "precacheBytes": 49117613,
+    "release": "87f9d5073036",
+    "publicFiles": 677,
+    "publicBytes": 78316638,
+    "workerBytes": 116988,
+    "precacheFiles": 668,
+    "precacheBytes": 49394757,
     "deferredMusicTracks": 8
   },
   "audio": {
@@ -569,13 +573,13 @@
     "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
   ],
   "publicAssetVerification": {
-    "release": "15aa03912c71",
-    "finishedAtUTC": "2026-11-28T12:22:18.791Z",
-    "passedFiles": 673,
+    "release": "87f9d5073036",
+    "finishedAtUTC": "2026-11-28T15:09:19.424Z",
+    "passedFiles": 677,
     "failedFiles": 0,
-    "verifiedBytes": 78039322,
-    "elapsedSeconds": 42.413,
-    "manifestSha256": "70c85551d5a91c0b47ab4bfdbb54a16d5ad2f7589cc53e357d5ef40dc3db256e",
+    "verifiedBytes": 78316638,
+    "elapsedSeconds": 15.387,
+    "manifestSha256": "2605934f56f5b13ef9c0334b5f413acfc66d02632153acc280dff7345e9289c1",
     "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements."
   },
   "browserObservations": {
@@ -828,7 +832,7 @@
   },
   "forcedPassVerification": {
     "source": "Seeded real-SQLite Worker room simulation",
-    "autoplayOffHumanChecks": 18
+    "autoplayOffHumanChecks": 11
   },
   "v2": {
     "turnClockSeconds": 30,
@@ -845,5 +849,299 @@
     "cloudSync": false,
     "trailerSeconds": 40,
     "teaserSeconds": 15
+  },
+  "onlineUpdate": {
+    "sourceCommit": "659269694d6db52b0a665399afa528408649858d",
+    "policy": {
+      "aiCoverAfterSeconds": 20,
+      "awayAfterSeconds": 300,
+      "humanReservations": "Existing24-hour table expiry",
+      "nextDealHumanReservations": true
+    },
+    "browserAudit": {
+      "recordedAtUTC": "2026-11-28T15:09:31.353716Z",
+      "sourceCommit": "659269694d6db52b0a665399afa528408649858d",
+      "releaseHash": "87f9d5073036",
+      "publicAppSha256": "1ba854cb9817a5421d7b475994b985971597e07718a75acd892a59359a8d1e0c",
+      "method": "Actual CUA interaction in isolated local rooms and read-only DOM geometry; no hidden application state inspection.",
+      "viewports": [
+        {
+          "width": 375,
+          "height": 812,
+          "pageOverflowPx": 0,
+          "handOverflowPx": 0,
+          "navButtonSize": [
+            66.19,
+            44
+          ],
+          "quickReactionButtons": 6,
+          "quickReactionMinSize": [
+            55.16,
+            48
+          ],
+          "expandedStatsLabels": [
+            "Plays",
+            "Passes",
+            "Biggest set",
+            "Rounds",
+            "Wins",
+            "Best finish"
+          ],
+          "profileClipped": false
+        },
+        {
+          "width": 320,
+          "height": 740,
+          "pageOverflowPx": 0,
+          "navButtonSize": [
+            55.19,
+            55
+          ],
+          "quickReactionMinSize": [
+            46,
+            48
+          ],
+          "stickyPlayControls": true,
+          "actionsBottomPx": 732,
+          "statsColumns": 2,
+          "profileOverflowPx": 0
+        }
+      ],
+      "onlineJourneys": {
+        "unavailableSeatReturnsToSetup": true,
+        "waitingSeatResumesAutomaticallyAfterReload": true,
+        "stayAtTableThenReturnOpensExistingResults": true,
+        "nextDealPromotesWaitingHuman": true,
+        "sameRoomAndTableScorePreserved": true,
+        "newcomerPersonalRecapExcludesPriorAIResults": true,
+        "explicitLeaveClearsOwnSavedSeat": true,
+        "testTabsClosed": true
+      },
+      "retainedPreviousRelease": {
+        "releaseHash": "15aa03912c71",
+        "recordedAtUTC": "2026-11-28T01:55:37.325Z",
+        "note": "Earlier theme contrast and avatar/card layout observations retained as historical evidence, not newly rechecked device certification.",
+        "themes": [
+          {
+            "name": "Card Club",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              28,
+              43,
+              54
+            ],
+            "textRGB": [
+              245,
+              242,
+              233
+            ],
+            "contrast": 12.95,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Saloon",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              53,
+              39,
+              31
+            ],
+            "textRGB": [
+              245,
+              242,
+              233
+            ],
+            "contrast": 12.84,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Penthouse",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              32,
+              41,
+              50
+            ],
+            "textRGB": [
+              245,
+              242,
+              233
+            ],
+            "contrast": 13.17,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Cosmic",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              39,
+              45,
+              70
+            ],
+            "textRGB": [
+              245,
+              242,
+              233
+            ],
+            "contrast": 12.1,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Arcade",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              37,
+              45,
+              69
+            ],
+            "textRGB": [
+              249,
+              244,
+              234
+            ],
+            "contrast": 12.44,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Haunted",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              36,
+              50,
+              41
+            ],
+            "textRGB": [
+              244,
+              240,
+              223
+            ],
+            "contrast": 11.75,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Beach",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              34,
+              63,
+              70
+            ],
+            "textRGB": [
+              255,
+              248,
+              231
+            ],
+            "contrast": 10.62,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Lodge",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              51,
+              42,
+              34
+            ],
+            "textRGB": [
+              250,
+              240,
+              222
+            ],
+            "contrast": 12.43,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Jungle",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              28,
+              51,
+              41
+            ],
+            "textRGB": [
+              248,
+              244,
+              223
+            ],
+            "contrast": 12.22,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Deep Blue",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              23,
+              51,
+              71
+            ],
+            "textRGB": [
+              240,
+              250,
+              244
+            ],
+            "contrast": 12.3,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Rooftop",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              33,
+              55,
+              73
+            ],
+            "textRGB": [
+              255,
+              248,
+              233
+            ],
+            "contrast": 11.63,
+            "pageOverflowPx": 0
+          },
+          {
+            "name": "Carnival",
+            "opaquePanel": true,
+            "backgroundRGB": [
+              70,
+              37,
+              55
+            ],
+            "textRGB": [
+              255,
+              245,
+              228
+            ],
+            "contrast": 12.3,
+            "pageOverflowPx": 0
+          }
+        ],
+        "fourSeatPhonePortraitPx": 80,
+        "longNameCheck": {
+          "name": "Sir Shufflesworth",
+          "widthPx": 84,
+          "heightPx": 34,
+          "fontPx": 12,
+          "horizontalOverflowPx": 0
+        }
+      },
+      "limits": [
+        "Responsive browser viewports; no physical Android or iOS device execution.",
+        "No universal browser, accessibility or production-load guarantee.",
+        "Connection grace, race safety and five-minute policy are verified by focused MemoryStore/real-SQLite tests; the browser flow verifies normal return and next-deal promotion."
+      ],
+      "passed": true,
+      "productionSpotCheck": {
+        "publishedQuickReactionsPresent": true,
+        "freshHomepageShareURL": "https://crowncackle.pages.dev/?v=online-v2-20261128",
+        "savedSoloHandPreservedOnUpdate": true,
+        "noCardsPlayedDuringProductionCheck": true
+      }
+    },
+    "aiComparison": {
+      "games": 200,
+      "wins": 67,
+      "averageFinish": 2.395,
+      "limit": "Limited seeded comparison against previous policy; not a production win-rate estimate"
+    }
   }
 }
