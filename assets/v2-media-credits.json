@@ -1,0 +1,59 @@
+{
+  "title": "ASSHOLE! — After Hours v2 trailer credits",
+  "visuals": "Original game artwork and identity authorized by the owner; no third-party reuse licence granted.",
+  "music": [
+    {
+      "title": "Hyperfun",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400038",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Hyperfun\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "voices": [
+    {
+      "text": "Last round's joke just became this round's President.",
+      "id": "thembav1-line38",
+      "voiceName": "Themba"
+    },
+    {
+      "text": "You played two twos. The Joker said, cute story.",
+      "id": "kokoro-am_michael-line60",
+      "voiceName": "Michael",
+      "provider": "Kokoro-82M",
+      "license": "Apache-2.0 model; MIT inference wrapper",
+      "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987"
+    }
+  ],
+  "effects": [
+    {
+      "id": "recordScratch",
+      "title": "Record Scratch #6",
+      "author": "musicvision31",
+      "sourceUrl": "https://freesound.org/people/musicvision31/sounds/431779/",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "boom",
+      "title": "Bass Impact - Deep Hit - Rumble - Cinematic Boom v3 alt compressor",
+      "author": "_earthbound_",
+      "sourceUrl": "https://freesound.org/people/_earthbound_/sounds/856795/",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "victory",
+      "title": "Tada Fanfare A",
+      "author": "plasterbrain",
+      "sourceUrl": "https://freesound.org/people/plasterbrain/sounds/397355/",
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "fonts": "Outfit and Cinzel; SIL Open Font Licence1.1 copies retained in project.",
+  "changes": "Music excerpted/faded/ducked; effect excerpts gain-shaped; whole natural recorded phrases retained at1.0×; artwork uniformly resized/cropped for portrait layout; original production card pips/ranks and faces preserved.",
+  "attributionInVideo": true,
+  "listeningReview": "not_performed"
+}

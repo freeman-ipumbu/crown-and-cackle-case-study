@@ -1,11 +1,11 @@
 {
-  "startedAtUTC": "2026-11-28T01:49:14.595Z",
-  "measuredAtUTC": "2026-11-28T01:49:30.211Z",
+  "startedAtUTC": "2026-11-28T11:57:04.097Z",
+  "measuredAtUTC": "2026-11-28T11:57:28.903Z",
   "runtime": "v24.22.3",
-  "engineSha256": "859e1cb613f4699ed906bb5a13bac96a3e747ec087354815100104573ce558e0",
+  "engineSha256": "3dad52ac2b0abf8e01b6e29715cf5bc34d6b1bedf10d1c36a2387fdcba46c04f",
   "baseline": {
-    "tests": 143,
-    "passed": 143,
+    "tests": 190,
+    "passed": 190,
     "failed": 0
   },
   "engine": {
@@ -472,6 +472,10 @@
     "explicitLeaves": 392,
     "autoplayPauseChecks": 100,
     "forcedHumanPassChecks": 18,
+    "timedOutTurns": 0,
+    "timedOutLeads": 0,
+    "timedOutPasses": 0,
+    "timedOutReturns": 0,
     "automatedMoves": 9632,
     "manualMoves": 10126,
     "manualRankOneReturns": 51,
@@ -518,24 +522,24 @@
     "seedStart": 40461127,
     "seedEnd": 40461226,
     "database": "Actual node:sqlite in-memory databases, using the production D1 SQL adapter and schema migration",
-    "virtualClockStepMs": 2500
+    "virtualClockStepMs": 4000
   },
-  "elapsedSeconds": 15.647,
+  "elapsedSeconds": 24.813,
   "passed": true,
   "failures": [],
   "launch": {
     "url": "https://crowncackle.pages.dev",
     "status": "live",
     "updateVerification": "verified",
-    "deployedSourceCommit": "cab8c6fde16487aea662a55e13a5a8bbf3893cf8",
-    "verifiedAtUTC": "2026-11-28T01:56:01.860Z",
-    "liveChecksPassed": 89,
-    "deployedAtUTC": "2026-11-28T01:54:30.140193Z",
+    "deployedSourceCommit": "d63a57528998916aaaa7d883c74d3054ef995eb9",
+    "verifiedAtUTC": "2026-11-28T12:22:17.219Z",
+    "liveChecksPassed": 99,
+    "deployedAtUTC": "2026-11-28T12:20:23.963197Z",
     "liveVerified": true,
     "liveChecksFailed": 0,
-    "requests": 87,
+    "requests": 103,
     "cleanup": {
-      "sessionsLeft": 4,
+      "sessionsLeft": 8,
       "alreadyRevoked": 0,
       "roomsConfirmedExpired": 2,
       "failed": 0,
@@ -543,12 +547,12 @@
     }
   },
   "localBuild": {
-    "release": "20859f9d10d6",
-    "publicFiles": 662,
-    "publicBytes": 74782976,
-    "workerBytes": 88868,
-    "precacheFiles": 653,
-    "precacheBytes": 45861719,
+    "release": "15aa03912c71",
+    "publicFiles": 673,
+    "publicBytes": 78039322,
+    "workerBytes": 100388,
+    "precacheFiles": 664,
+    "precacheBytes": 49117613,
     "deferredMusicTracks": 8
   },
   "audio": {
@@ -565,13 +569,13 @@
     "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
   ],
   "publicAssetVerification": {
-    "release": "20859f9d10d6",
-    "finishedAtUTC": "2026-11-28T01:55:58.338Z",
-    "passedFiles": 662,
+    "release": "15aa03912c71",
+    "finishedAtUTC": "2026-11-28T12:22:18.791Z",
+    "passedFiles": 673,
     "failedFiles": 0,
-    "verifiedBytes": 74782976,
-    "elapsedSeconds": 15.459,
-    "manifestSha256": "9595155f7bff5f92ed34231249e09e792c59e3608e61ee1fb4de86006057c5f1",
+    "verifiedBytes": 78039322,
+    "elapsedSeconds": 42.413,
+    "manifestSha256": "70c85551d5a91c0b47ab4bfdbb54a16d5ad2f7589cc53e357d5ef40dc3db256e",
     "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements."
   },
   "browserObservations": {
@@ -665,8 +669,8 @@
         "startButtonOpenedSetup": true
       },
       "autoplay": {
-        "off": "OFF · You choose cards",
-        "on": "ON · AI plays for you",
+        "off": "OFF \u00b7 You choose cards",
+        "on": "ON \u00b7 AI plays for you",
         "disabled": "Start a table first",
         "oldDuplicateKnobSuppressed": true
       },
@@ -679,17 +683,114 @@
       },
       "forcedPass": {
         "actualSoloPlayObserved": true,
-        "notice": "No legal play · auto-passing…",
+        "notice": "No legal play \u00b7 auto-passing\u2026",
         "passButton": "Pass now",
         "autoplayRemainedOff": true,
         "cardsBefore": 2,
         "cardsAfter": 2,
         "turnAdvanced": true,
-        "followingHelp": "You passed. You’re back in when the pile clears."
+        "followingHelp": "You passed. You\u2019re back in when the pile clears."
       },
       "limits": [
         "Local browser observations at named viewports; no claim of physical-device installation or every browser.",
         "A visual check does not establish subjective audio quality."
+      ]
+    },
+    "v2": {
+      "checkedAtUTC": "2026-11-28T12:20:12.549Z",
+      "releaseHash": "15aa03912c71",
+      "publicAppSha256": "c08768e89b291e33eb9fce2f787f9622014862a66283188866c0e8eee2899bb8",
+      "sourceCommit": "d63a57528998916aaaa7d883c74d3054ef995eb9",
+      "method": "Actual CUA interactions with isolated local game, read-only DOM geometry and visible public controls.",
+      "passed": true,
+      "viewports": [
+        {
+          "width": 375,
+          "handCards": 14,
+          "pageOverflowPx": 0,
+          "handOverflowPx": 0,
+          "navButtonSize": [
+            84.25,
+            44
+          ],
+          "stickyPlayControls": true,
+          "actionsBottomPx": 804
+        },
+        {
+          "width": 320,
+          "handCards": 13,
+          "pageOverflowPx": 0,
+          "handOverflowPx": 0,
+          "navButtonSize": [
+            70.5,
+            44
+          ],
+          "stickyPlayControls": true,
+          "actionsBottomPx": 732
+        }
+      ],
+      "practice": {
+        "allFiveLessonsCompleted": true,
+        "realHigherPair": true,
+        "singleJokerBeatFourTwos": true,
+        "passSitOut": true,
+        "freshLead": true,
+        "exactTwoAndOneRankSwap": true,
+        "dialogWidthAt375": 351,
+        "horizontalOverflowPx": 0
+      },
+      "career": {
+        "actualCompletedRound": true,
+        "place": 3,
+        "seatCount": 4,
+        "points": 2,
+        "rounds": 1,
+        "plays": 8,
+        "passes": 6,
+        "jokers": 0,
+        "maxSet": 3,
+        "persistedAfterReload": true,
+        "duplicateRoundNotAdded": true,
+        "dialogWidthAt375": 351,
+        "horizontalOverflowPx": 0,
+        "backupDownloadUI": "Export logic is unit-tested; an attempted browser download-event capture did not complete. No successful browser download or import claim."
+      },
+      "flow": {
+        "handPlayObservedWithoutReturningToTable": true,
+        "latestAfterPlay": "V2 Night Shift played K\u2663.",
+        "cardsChanged14To13": true,
+        "factualRecentTurnsVisible": true,
+        "soundsAccessibleFromHandNavigation": true,
+        "largeAutoplaySliderHidden": true,
+        "deliberateSettingsActivationAndStopPillObserved": true
+      },
+      "invitations": {
+        "createJoinMyGameLinkFromShare": true,
+        "visibleRoomCode": true,
+        "copyJoinLinkControl": true,
+        "directLinkJoinedWithoutTypingCode": true,
+        "joinStartedBlockedBeforeSubmitting": true,
+        "temporarySessionsLeft": true
+      },
+      "timers": {
+        "actualMultiplayerCountdownObserved": true,
+        "visibleOtherPlayerLabel": "Bestie \u00b7 2s",
+        "timeoutReceipt": "Bestie ran out of time \u00b7 automatic pass.",
+        "soloUntimed": true
+      },
+      "editions": {
+        "fourOriginalPortraitsDisplayed": true,
+        "lockedBeforeEarning": true,
+        "eachPhonePortrait": [
+          136,
+          204
+        ],
+        "dialogOverflowPx": 0
+      },
+      "limits": [
+        "Local named-viewport observations; physical-device installation and universal compatibility are not established.",
+        "Audio routing and overlap guards are tested; no listening quality claim.",
+        "The final notification-position change is a CSS adjustment to keep messages above play controls."
       ]
     }
   },
@@ -728,5 +829,21 @@
   "forcedPassVerification": {
     "source": "Seeded real-SQLite Worker room simulation",
     "autoplayOffHumanChecks": 18
+  },
+  "v2": {
+    "turnClockSeconds": 30,
+    "returnClockSeconds": 45,
+    "twoHumansRequired": true,
+    "turnReceiptWindow": 40,
+    "ownCompletedResultWindow": 60,
+    "practiceLessons": 5,
+    "tableCupRounds": 5,
+    "dailyChallenges": 3,
+    "earnedJokerEditions": 4,
+    "deviceNameScopedCareers": true,
+    "registrationRequired": false,
+    "cloudSync": false,
+    "trailerSeconds": 40,
+    "teaserSeconds": 15
   }
 }

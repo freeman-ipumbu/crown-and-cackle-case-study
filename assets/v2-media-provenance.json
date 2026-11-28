@@ -1,0 +1,187 @@
+{
+  "title": "ASSHOLE! \u2014 After Hours v2 public media provenance",
+  "gameReleaseStatus": "v2 live; successful native Git production deployment,99 HTTPS/API checks and673 exact public asset hashes verified.",
+  "files": [
+    {
+      "file": "prestige-jokers.png",
+      "bytes": 3157347,
+      "sha256": "d7139f4e9c499f7b7dcdf9f55d5677f890c5c80137b7b64e8d8371eb3673acd3"
+    },
+    {
+      "file": "v2-teaser.mp4",
+      "bytes": 3848872,
+      "sha256": "ebc022441ec3ea0fbb8d3a190679b0f1afaa1a57ffce31236e851fb14565f806"
+    },
+    {
+      "file": "v2-teaser-poster.png",
+      "bytes": 1791029,
+      "sha256": "c6abd59b0c3fe788f6b728d51f6753a4b2ee60c6b5ada9f8aef8ae2a8188f820"
+    }
+  ],
+  "prestigeArt": {
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "grid": [
+      2,
+      2
+    ],
+    "cellDimensions": [
+      512,
+      768
+    ],
+    "promptCatalogue": "art-prompts.json#prestigeJokers",
+    "rights": "Original owner-authorized game artwork; no open reuse licence granted."
+  },
+  "teaser": {
+    "bytes": 3848872,
+    "sha256": "ebc022441ec3ea0fbb8d3a190679b0f1afaa1a57ffce31236e851fb14565f806",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "decodedFrames": 450,
+    "authoredDurationSeconds": 15.0,
+    "encodedIntegratedLUFS": -16.84,
+    "encodedTruePeakDbTP": -1.57,
+    "checks": {
+      "allStreamsDecoded": true,
+      "dimensions1080x1920": true,
+      "fps30": true,
+      "frameCount": true,
+      "authoredDuration": true,
+      "h264Video": true,
+      "aacStereo48kHz": true,
+      "SDR709": true,
+      "encodedAudioNoClipping": true
+    },
+    "passed": true,
+    "file": "v2-teaser.mp4"
+  },
+  "trailer": {
+    "durationSeconds": 40,
+    "description": "A separately retained40-second launch edit uses the same production-art/rules reenactment."
+  },
+  "gameplay": {
+    "source": "Real production rules-engine calls on a conserved54-card demonstration deal; not a recording of a real user room.",
+    "verifiedAtUTC": "2026-11-28T11:56:57.849Z",
+    "engineSha256": "3dad52ac2b0abf8e01b6e29715cf5bc34d6b1bedf10d1c36a2387fdcba46c04f",
+    "matchesCurrentEngine": true,
+    "beatenPairGoneAtSeconds": 12.6,
+    "pileWipedCaptionStartsAtSeconds": 15.7,
+    "cards": [
+      "7C + 7D",
+      "KC + KD",
+      "2C + 2D",
+      "one red Joker"
+    ],
+    "checks": {
+      "conserved54Cards": true,
+      "pairCountMatched": true,
+      "ranksIncrease": true,
+      "singleJokerBeatsPairTwos": true,
+      "jokerClearsAndLeadsAgain": true
+    },
+    "artDirectedReenactment": true,
+    "rawUIScreenRecording": false
+  },
+  "audio": {
+    "speechSpeed": 1,
+    "pitchChanges": false,
+    "recordedSpeech": [
+      {
+        "voice": "Michael / off-screen game commentary",
+        "text": "You played two twos. The Joker said, cute story.",
+        "duration": 4.37
+      },
+      {
+        "voice": "Themba / off-screen game commentary",
+        "text": "Last round\u2019s joke just became this round\u2019s President.",
+        "duration": 2.531
+      }
+    ],
+    "listeningReview": "not_performed"
+  },
+  "visualReview": {
+    "representativeSourceStates": 14,
+    "representativeEncodedStates": 16,
+    "phoneSizePreview": [
+      360,
+      640
+    ],
+    "textBoundsOutsideProvisionalSafeRegion": 0,
+    "safeAreaGuarantee": false,
+    "fullRealtimePlaybackReview": "not_performed",
+    "scope": "Actual representative frames and provisional platform-mask composition inspected; technical full decode verifies the complete files. No human full-motion or listening review claimed.",
+    "finiteCorrection": {
+      "beatenPairNoLongerDrawnAtSeconds": 12.6,
+      "pileWipedLabelAtSeconds": 15.7,
+      "mainEncodedFrameInspectedSeconds": 15.95,
+      "teaserEncodedFrameInspectedSeconds": 10.35,
+      "beatenTwosPresentAtThoseFrames": false,
+      "finalBrandV2Badge": true
+    }
+  },
+  "credits": {
+    "title": "ASSHOLE! \u2014 After Hours v2 trailer credits",
+    "visuals": "Original game artwork and identity authorized by the owner; no third-party reuse licence granted.",
+    "music": [
+      {
+        "title": "Hyperfun",
+        "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400038",
+        "author": "Kevin MacLeod (incompetech.com)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "\"Hyperfun\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "voices": [
+      {
+        "text": "Last round's joke just became this round's President.",
+        "id": "thembav1-line38",
+        "voiceName": "Themba"
+      },
+      {
+        "text": "You played two twos. The Joker said, cute story.",
+        "id": "kokoro-am_michael-line60",
+        "voiceName": "Michael",
+        "provider": "Kokoro-82M",
+        "license": "Apache-2.0 model; MIT inference wrapper",
+        "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987"
+      }
+    ],
+    "effects": [
+      {
+        "id": "recordScratch",
+        "title": "Record Scratch #6",
+        "author": "musicvision31",
+        "sourceUrl": "https://freesound.org/people/musicvision31/sounds/431779/",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "id": "boom",
+        "title": "Bass Impact - Deep Hit - Rumble - Cinematic Boom v3 alt compressor",
+        "author": "_earthbound_",
+        "sourceUrl": "https://freesound.org/people/_earthbound_/sounds/856795/",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "id": "victory",
+        "title": "Tada Fanfare A",
+        "author": "plasterbrain",
+        "sourceUrl": "https://freesound.org/people/plasterbrain/sounds/397355/",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "fonts": "Outfit and Cinzel; SIL Open Font Licence1.1 copies retained in project.",
+    "changes": "Music excerpted/faded/ducked; effect excerpts gain-shaped; whole natural recorded phrases retained at1.0\u00d7; artwork uniformly resized/cropped for portrait layout; original production card pips/ranks and faces preserved.",
+    "attributionInVideo": true,
+    "listeningReview": "not_performed"
+  },
+  "deployedCodeCommit": "d63a57528998916aaaa7d883c74d3054ef995eb9",
+  "publicRelease": "15aa03912c71"
+}

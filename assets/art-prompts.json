@@ -122,5 +122,27 @@
     "brief": "A four-column, six-row atlas of black/red Joker pairs for Club, Saloon, Penthouse, Cosmic, Arcade, Haunted, Beach, Lodge, Jungle, Underwater, Rooftop and Carnival, in that order.",
     "prompt": "Use case: stylized-concept. Asset type: production playing-card Joker portrait atlas. Create TWENTY-FOUR original comically powerful JOKER characters in an exact edge-to-edge grid of FOUR equal columns by SIX equal rows, each cell2:3portrait, overall canvas4:9portrait ideally1024×2304. Tight grid, no margins/gutters/separators, no text/letters/numbers/suits/logos, no card borders. Each cell has one expressive upper-body joker with its entire head safely inside its cell, quiet scene-colored background. The 24 designs must use the following different art media and anatomy by row/cell, not costume recolours. Row1col1=club BLACK engraved-ink mischievous raccoon jester on ivory, col2=club RED engraved laughing fox jester on ivory, col3=saloon BLACK gouache outlaw coyote trickster on warm parchment, col4=saloon RED dancing armadillo trickster on warm parchment. Row2col1=penthouse BLACK noir fashion photographed-sculpture black-cat jester on black, col2=penthouse RED noir grinning white ferret trickster on black, col3=cosmic BLACK luminous cel-shaded cyclops alien joker on navy, col4=cosmic RED luminous tentacled alien joker on navy. Row3col1=arcade BLACK true pixel-art robotic jester on indigo, col2=arcade RED true pixel-art jelly creature jester on indigo, col3=haunted BLACK gothic-ink grinning skeleton joker on charcoal, col4=haunted RED gothic-ink vampire bat joker on charcoal. Row4col1=beach BLACK coral/turquoise screenprint surfing octopus jester on cream, col2=beach RED screenprint smug pelican joker on cream, col3=lodge BLACK folk-woodcut smirking badger jester on warm ivory, col4=lodge RED folk-woodcut grinning moose joker on ivory. Row5col1=jungle BLACK layered-cut-paper playful monkey jester on jade, col2=jungle RED layered-cut-paper tree-frog jester on jade, col3=underwater BLACK luminous glass-mosaic anglerfish joker on deep teal, col4=underwater RED glass-mosaic crab jester on teal. Row6col1=rooftop BLACK bold halftone street-comic pigeon trickster on cream, col2=rooftop RED bold street-comic rat jester on cream, col3=carnival BLACK dimensional paper-theatre wind-up clown joker on plum, col4=carnival RED dimensional paper-theatre fox acrobat joker on plum. Exaggerated charismatic faces, trickster hats or theatrical joker accessories, high-quality originals, all24 entirely different silhouettes. Strong readable compositions even at thumbnail size. No human royal portraits.",
     "outputAsset": "assets/joker-worlds.jpg"
+  },
+  "prestigeJokers": {
+    "name": "Four earned prestige Joker editions",
+    "brief": "Four original reward portraits in a precise 2×2 atlas: gold oryx, red-orange phoenix, purple hyena and sand-colored jackal. Cosmetic rewards preserve the two Jokers’ existing rules.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "prompt": "Use case: stylized-concept. Asset type: unlockable prestige Joker portrait atlas for the existing outrageous ASSHOLE! — After Hours card game. Create ONE production sprite atlas containing exactly FOUR equal portrait panels in a precise 2-column by 2-row grid. Overall canvas portrait 4:6 so EACH cell is portrait 2:3. No gaps, no gutters, no separators, no margins: equal cells fill the canvas exactly. In each cell an entirely distinct hilarious regal anthropomorphic jester character, upper body and face fully visible with generous safe central framing, spectacular premium game illustration, sculptural 3D painted realism, rich tactile fabrics and cinematic lighting. Top left: a smug golden oryx jester with elaborate geometric horns, emerald velvet, warm gold, a tiny floating crown and a winning grin; First Crown identity. Top right: a manic red-orange phoenix jester with blazing feathers, mischievous smile, dramatic black-and-scarlet costume, hot-streak identity. Bottom left: a wide-eyed purple spotted hyena casino magician in indigo velvet, midnight blue stars, brass pocket watch, night-owl identity. Bottom right: a crafty sand-colored jackal desert emperor-jester, luminous turquoise gems, carved copper armor, dune gold and deep teal, Namib desert champion identity. Very different silhouettes, poses, character expressions and palettes in each cell. Each portrait has its own dark atmospheric background and fills its cell; keep all important anatomy away from cell edges. These will be cropped individually by CSS. Original characters, no existing branded characters. NO text, numbers, letters, ranks, suits, banners, signatures, card edges or watermarks.",
+    "outputAsset": "assets/prestige-jokers.png",
+    "layout": {
+      "columns": 2,
+      "rows": 2,
+      "cellAspectRatio": "2:3",
+      "order": [
+        "His Royal Horns",
+        "The Roast Phoenix",
+        "After Midnight",
+        "The Dune Don"
+      ]
+    }
   }
 }
