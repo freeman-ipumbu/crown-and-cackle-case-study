@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **137/137 HTTPS checks**, with all **686 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **137/137 HTTPS checks**, with all **1967 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -16,7 +16,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 ## v2: keep the rivalry going
 
-**Live v2 — 137 HTTPS/API checks and all 686 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
+**Live v2 — 137 HTTPS/API checks and all 1967 public asset hashes passed.** v2 adds five interactive practice lessons, a five-round Table Cup, device-saved career scores with JSON backups/CSV export, Namibia-time daily challenges and four earned cosmetic Joker editions. Slower, clearer turns, Recent turns and a live-pile band help players follow the action; direct invites and server-time room clocks keep shared tables moving.
 
 [Read the v2 design and evidence](V2.md) · [Watch the 15-second teaser](assets/v2-teaser.mp4) · [View its poster](assets/v2-teaser-poster.png)
 
@@ -43,8 +43,8 @@ The original Play, Pass and Hint controls move into a fixed bottom dock on layou
 | Places to play | **12** illustrated worlds with matching furniture/material kits and interaction profiles. They share **8** licensed full instrumental recordings. |
 | Complete deck identities | **12** original generated face plates, rank fonts, physical frame geometries, custom suits and ace motifs. Each location change selects its matching deck; another can be chosen within the location. |
 | Painted card characters | **144** unique royal portraits across **12** illustrated collections; **24** theme-specific printed Jokers, plus **2** separate reveal heroes. Every playable deck still has two Joker cards. |
-| Spoken reactions | **456** pre-rendered lines in **5** natural voices: Themba, Heart, Bella, Michael and George. |
-| Soundboard recordings | **49** actual recordings: **29** CC0 effects and **20** excerpts from Kevin MacLeod’s original music under CC BY 4.0. The 456 voice clips and eight full background tracks are separate. |
+| Spoken reactions | **1,736** pre-rendered lines in **13** voices, including Themba and eight new cast members. |
+| Soundboard recordings | **49** actual recordings: **29** CC0 effects and **20** excerpts from Kevin MacLeod’s original music under CC BY 4.0. The 1,736 voice clips and eight full background tracks are separate. |
 
 The card identities now include actual pixel graphics, gothic comic print, surf screenprint, folk woodcut, jade carving, pearl, halftone street print and theatrical marquee geometry. Five use dark grounds with light ink; seven use lighter stocks. Ordinary and red rank ink both pass a calculated 4.5:1 contrast check against their intended stock colors. Tiny edition and maker copy was removed so the printed hierarchy centers on ranks, suits, pips and portraits.
 
@@ -84,7 +84,7 @@ A rival keeps its identity between rounds. The crown, accessories and tone chang
 
 The recorded voice library covers passes, big plays, Jokers, wins, losses, comebacks, exchanges, idle moments and rank-specific banter. Selection uses shuffled bags and recent-history checks within each voice. Rank lines stay with the correct rank, and the pair-of-twos Joker joke requires that exact game context.
 
-These are original synthesized performances, not copied celebrity or meme recordings. Themba was produced with HeyGen; the other four voices were rendered locally with the [Apache-licensed Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M) and [MIT-licensed kokoro-onnx wrapper](https://github.com/thewh1teagle/kokoro-onnx). Gameplay downloads finished clips, with no neural model or external speech service required. There is no robotic browser speech fallback.
+These are original synthesized performances, not copied celebrity or meme recordings. Themba was produced with HeyGen; the twelve Kokoro voices were rendered locally with the [Apache-licensed Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M) and [MIT-licensed kokoro-onnx wrapper](https://github.com/thewh1teagle/kokoro-onnx). Gameplay downloads finished clips, with no neural model or external speech service required. There is no robotic browser speech fallback.
 
 The **49 soundboard recordings** have source links, licence records, processing notes and hashes in the [audio credits](assets/audio-credits.json): 29 CC0 effects plus 20 excerpts of Kevin MacLeod’s actual original recordings under CC BY 4.0. The excerpts add 17 newly sourced tracks and reuse three existing background recordings. Eight separate full instrumental recordings provide the soundtrack. Music, effects, spoken banter and motion have separate controls; neither procedural music nor browser speech is used as a fallback.
 
@@ -121,11 +121,11 @@ Original launch artwork generated with the built-in image generation tool. [View
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **293/293 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,963 rounds and 455,985 moves**, plus **25 full Sprint championships across 163 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 21,145 requests and 20,133 private-hand checks**. This verification took **36.798 seconds**, completing on 28 November 2026 at 18:42:18.412 UTC.
+The current local suite passed **323/323 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,963 rounds and 455,985 moves**, plus **25 full Sprint championships across 163 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 21,145 requests and 20,133 private-hand checks**. This verification took **1936.803 seconds**, completing on 28 November 2026 at 20:35:27.446 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **137/137 HTTPS checks**, including room privacy and music byte ranges; all **686 public files** matched their expected hashes and 78,371,049 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **137/137 HTTPS checks**, including room privacy and music byte ranges; all **1967 public files** matched their expected hashes and 130,945,739 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
 
@@ -156,3 +156,5 @@ The current link image is a 1200×630 JPEG of 233,884 bytes, generated from the 
 ## Clear sound sharing
 
 Every clip has a private **Preview / Only you** action and a distinct **Send to table** action. Sending shares an approved clip ID with connected players, respecting each recipient’s sound settings. Named receipts, a device-level incoming toggle, foreground-audio queuing and an eight-second shared cooldown keep the room understandable. Music, voice previews and automatic commentary remain local. [Who hears what](SOUND_SHARING.md).
+
+The [expanded comedy cast](VOICE_EXPANSION.md) adds 1,280 original spoken lines and eight voices. Played-line history survives a refresh; short rank pools yield fresh generic roasts, while one expiring speech request lets effects finish before a punchline. The original offline cast remains available and the expansion caches on demand.

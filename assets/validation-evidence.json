@@ -1,11 +1,11 @@
 {
-  "startedAtUTC": "2026-11-28T18:41:41.619Z",
-  "measuredAtUTC": "2026-11-28T18:42:18.412Z",
+  "startedAtUTC": "2026-11-28T20:03:10.663Z",
+  "measuredAtUTC": "2026-11-28T20:35:27.446Z",
   "runtime": "v24.22.3",
   "engineSha256": "0afd8d5edf02b7c58fdf728fed98ebb3f472ed4280c4e08ec889566bde7f6730",
   "baseline": {
-    "tests": 293,
-    "passed": 293,
+    "tests": 323,
+    "passed": 323,
     "failed": 0
   },
   "engine": {
@@ -526,17 +526,17 @@
     "database": "Actual node:sqlite in-memory databases, using the production D1 SQL adapter and schema migration",
     "virtualClockStepMs": 4000
   },
-  "elapsedSeconds": 36.798,
+  "elapsedSeconds": 1936.803,
   "passed": true,
   "failures": [],
   "launch": {
     "url": "https://crowncackle.pages.dev",
     "status": "live",
     "updateVerification": "verified",
-    "deployedSourceCommit": "a3799a880e32f33e05c90260d4e6ab60649e1120",
-    "verifiedAtUTC": "2026-11-28T18:44:34.090Z",
+    "deployedSourceCommit": "398fdc2892a1f44298bcb538ea6d66b4d894b339",
+    "verifiedAtUTC": "2026-11-28T20:46:05.442Z",
     "liveChecksPassed": 137,
-    "deployedAtUTC": "2026-11-28T18:43:29.630551Z",
+    "deployedAtUTC": "2026-11-28T20:44:49.712082Z",
     "liveVerified": true,
     "liveChecksFailed": 0,
     "requests": 134,
@@ -551,20 +551,24 @@
     }
   },
   "localBuild": {
-    "release": "0b906f55a318",
-    "publicFiles": 686,
-    "publicBytes": 78371049,
-    "workerBytes": 123470,
-    "precacheFiles": 677,
-    "precacheBytes": 49448772,
+    "release": "029d1fac0b3f",
+    "publicFiles": 1967,
+    "publicBytes": 130945739,
+    "workerBytes": 172052,
+    "precacheFiles": 678,
+    "precacheBytes": 53569465,
     "deferredMusicTracks": 8
   },
   "audio": {
     "soundboardRecordings": 49,
     "cc0Effects": 29,
     "originalMusicExcerpts": 20,
-    "naturalVoiceClips": 456,
-    "fullBackgroundTracks": 8
+    "naturalVoiceClips": 1736,
+    "fullBackgroundTracks": 8,
+    "naturalVoices": 13,
+    "newSpokenClips": 1280,
+    "newVoices": 8,
+    "voiceEvidence": "assets/voice-expansion-verification.json"
   },
   "limits": [
     "This is a rules/API/storage simulation, not browser pixel, touch, screen-reader, real-device installation, network-load, or deployed-provider validation.",
@@ -573,13 +577,13 @@
     "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
   ],
   "publicAssetVerification": {
-    "release": "0b906f55a318",
-    "finishedAtUTC": "2026-11-28T18:43:52.686Z",
-    "passedFiles": 686,
+    "release": "029d1fac0b3f",
+    "finishedAtUTC": "2026-11-28T20:47:00.613Z",
+    "passedFiles": 1967,
     "failedFiles": 0,
-    "verifiedBytes": 78371049,
-    "elapsedSeconds": 11.691,
-    "manifestSha256": "c0dbfa9ce2e78310017e36b3b6c289d7ad3261c9ed5b691dbc28a435a6aa0168",
+    "verifiedBytes": 130945739,
+    "elapsedSeconds": 109.243,
+    "manifestSha256": "5803565a18e6a05667163fde8baa493e7237b12d6268dbe6210243ac28d1bef2",
     "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements."
   },
   "browserObservations": {
@@ -823,6 +827,31 @@
       "singleOriginalControlSet": true,
       "productionSpotCheck": true,
       "physicalDeviceCertification": false
+    },
+    "voiceExpansion": {
+      "evidence": "assets/voice-expansion-verification.json",
+      "routingEvidence": "assets/voice-routing-verification.json",
+      "release": "029d1fac0b3f",
+      "voices": 13,
+      "clips": 1736,
+      "phoneViewports": [
+        [
+          375,
+          812
+        ],
+        [
+          320,
+          740
+        ]
+      ],
+      "previewNamesVerified": [
+        "Emma",
+        "Themba",
+        "Aoede"
+      ],
+      "liveCastCountVerified": true,
+      "savedSoloHandPreserved": true,
+      "noFullListeningClaim": true
     }
   },
   "shareMetadataVerification": {

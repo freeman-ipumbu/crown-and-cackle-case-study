@@ -6,19 +6,19 @@ The live game is [crowncackle.pages.dev](https://crowncackle.pages.dev). Its imp
 
 | Record | Verified value |
 | --- | --- |
-| Published code commit | `a3799a880e32f33e05c90260d4e6ab60649e1120` |
-| Deployment completed UTC | `2026-11-28T18:43:29.630551Z` |
-| Build release | `0b906f55a318` |
-| Final live HTTP checks | **137/137 passed**, 0 failed; completed `2026-11-28T18:44:34.090Z` |
-| Full asset hash verification | **686/686 matched**, 78,371,049 bytes; completed `2026-11-28T18:43:52.686Z` |
+| Published code commit | `398fdc2892a1f44298bcb538ea6d66b4d894b339` |
+| Deployment completed UTC | `2026-11-28T20:44:49.712082Z` |
+| Build release | `029d1fac0b3f` |
+| Final live HTTP checks | **137/137 passed**, 0 failed; completed `2026-11-28T20:46:05.442Z` |
+| Full asset hash verification | **1967/1967 matched**, 130,945,739 bytes; completed `2026-11-28T20:47:00.613Z` |
 
-Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Twelve test sessions left and all three test rooms expired, with no cleanup failures. The full asset audit matched 78,371,049 bytes in 11.691 seconds.
+Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Twelve test sessions left and all three test rooms expired, with no cleanup failures. The full asset audit matched 130,945,739 bytes in 109.243 seconds.
 
 Deployment identity, local simulation and live checks are separate evidence. A later documentation or packaging commit does not replace the published code identity above.
 
 ## Local tests and simulation
 
-The current suite passed **293/293 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 18:42:18.412 UTC** using Node.js 24.22.3 and took **36.798 seconds**.
+The current suite passed **323/323 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 20:35:27.446 UTC** using Node.js 24.22.3 and took **1936.803 seconds**.
 
 | Run | Measured scope |
 | --- | --- |
@@ -48,7 +48,7 @@ Solo rules run locally. Hosted actions use authenticated room sessions and autho
 
 Pages serves public browser assets separately from a small API/music Worker. Cloudflare documents full 200 responses for Pages range requests. The [official behavior reference](https://developers.cloudflare.com/pages/configuration/serving-pages/) explains the need for a dedicated adapter, which supports valid single byte ranges even when the asset provider returns a full response: it streams the selected bytes, skips the prefix and cancels the source without accumulating the full recording. It handles `If-Range`, `HEAD` and unsatisfiable ranges; malformed/multipart ranges fall back to full responses.
 
-The local build has 686 public files totaling 78,371,049 bytes and a 123,470-byte Worker. The initial cache contains 677 files totaling 49,448,772 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
+The local build has 1967 public files totaling 130,945,739 bytes and a 172,052-byte Worker. The initial cache contains 678 files totaling 53,569,465 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
 
 ## Cards, controls and audio
 
@@ -56,7 +56,7 @@ Deck checks exercise all **648 faces (54 cards × 12 identities)**, preserving r
 
 Custom menus keep labels centered under their controls and support keyboard navigation, typeahead, disabled options and focused dialogs. The Play shortcut ignores held-key repeats and focused buttons, links, fields or menu controls. The table states whether everyone passed or a Joker cleared the pile, so the next lead is distinct from a new dealt round.
 
-The soundboard has **49 actual recordings**: **29** creator-recorded CC0 effects and **20** excerpts from Kevin MacLeod's original recordings under CC BY 4.0. The excerpts add 17 newly sourced tracks and reuse three existing licensed background tracks; sources, exact cuts, processing and hashes are in the [audio credits](assets/audio-credits.json). Eight full background recordings have separate [music credits](assets/music-credits.json). The 456 natural voice clips remain separate; decoding and selection checks do not imply a complete human listening review.
+The soundboard has **49 actual recordings**: **29** creator-recorded CC0 effects and **20** excerpts from Kevin MacLeod's original recordings under CC BY 4.0. The excerpts add 17 newly sourced tracks and reuse three existing licensed background tracks; sources, exact cuts, processing and hashes are in the [audio credits](assets/audio-credits.json). Eight full background recordings have separate [music credits](assets/music-credits.json). The 1,736 natural voice clips remain separate; decoding and selection checks do not imply a complete human listening review.
 
 ## Practical limits
 
@@ -66,11 +66,11 @@ Observed local browser checks include 375-pixel phone and 812×375 landscape eff
 
 ## Online continuity and touch audit
 
-The current release baseline passed 293 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
+The current release baseline passed 323 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
 
 An actual local browser round confirmed Stay at table → Return to table → results → next deal → waiting human receives cards. Reload restored a reserved seat, and expired/revoked recovery returned to setup. A newcomer’s personal recent-round recap excludes prior AI results while table score/rank continuity remains visible. At 375px and 320px, quick navigation and six reaction buttons met 44px touch targets with no horizontal overflow; detailed player stats opened in the scrolling leaderboard. These are browser viewport checks, not physical iOS/Android certification.
 
-Public HTTP checks passed 137/137, including three independent tables and private waiting views. All 686 public files matched exact bytes/hash. The nine crawler/image/share checks include the new 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
+Public HTTP checks passed 137/137, including three independent tables and private waiting views. All 1967 public files matched exact bytes/hash. The nine crawler/image/share checks include the new 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
 
 ## Shared sound audience
 
@@ -81,3 +81,7 @@ Actual browser checks used two independent local human sessions: Preview was lab
 ## Reachable touch controls
 
 The [touch navigation notes](TOUCH_NAVIGATION.md) explain the fixed bottom controls, visible menu actions and stable card interactions. [Measured browser evidence](assets/navigation-evidence.json) records 320×740, 375×812, 844×390 and 1280×900 viewport checks, including larger text, zero horizontal overflow and a single original Play/Pass control set. These are browser checks, not physical-device certification.
+
+## Expanded comedy cast
+
+The [voice expansion](VOICE_EXPANSION.md) adds 1,280 distinct recordings, reaching 1,736 clips across thirteen voices. Every added MP3 passed [complete waveform decoding, source/final hashes and metadata checks](assets/voice-expansion-verification.json). Focused tests cover playback-only history commits, reload continuity, recent rank-pool exhaustion, context guards, fixed-voice preferences, one-slot expiry and effects-before-speech ordering. Technical verification does not establish a full subjective listening review.

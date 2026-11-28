@@ -1,0 +1,174 @@
+{
+  "title": "Recorded voice routing verification",
+  "startedAtUTC": "2026-11-28T20:43:48.488Z",
+  "seed": 20261129,
+  "passed": true,
+  "method": "Production PartyAudio and voice director with the real merged manifest. Native HTMLAudio, AudioContext and clocks are stubbed; play() resolves and the production commit path runs. No files were listened to or decoded in this routing run.",
+  "limits": [
+    "This checks selection, exact manifest file routing and playback bookkeeping, not audible quality, autoplay permissions, licensing provenance or browser/device behavior.",
+    "Synthetic event and role requests are valid contexts; this is not a full game simulation.",
+    "The main cast schedule mixes 40% automatic dealer/human routing with 60% fixed character routing, selected by seeded randomness. Cast reach is measured, not forced by enumerating voices."
+  ],
+  "source": {
+    "dist/voice-pack.mjs": "e1172f74e6ac2fc368d297f01351a6100cc64246ae37a3656564205fdadeeb11",
+    "dist/voice-director.mjs": "50bfe7c82d68e048647ef4e8cea105e669b80f1c8966102609941190085954ed",
+    "dist/soundboard.mjs": "1ad1c500da8a76c67307ad395fed4bc9947dd3fe587f160707b9a5e6bef2527e",
+    "dist/app.mjs": "35b11a7b017101b5ca94ceac35766c2784094e2c100b8cd52dc80315e51ab84d",
+    "dist/party-pulse.mjs": "0ae7d0af82e37b78e77dd696f2376950152089f9d0d9093282e0b3850fbb24bc"
+  },
+  "library": {
+    "recordings": 1736,
+    "voices": 13,
+    "uniqueNormalizedTexts": 1736
+  },
+  "main": {
+    "targetCommitted": 2000,
+    "attempts": 2000,
+    "committed": 2000,
+    "blockedFreshness": 0,
+    "autoRequests": 825,
+    "characterRequests": 1175,
+    "uniqueRecordings": 1162,
+    "uniqueTexts": 1162,
+    "immediateTextRepeats": 0,
+    "jokerTwosLeaks": 0,
+    "rankRoleMismatches": 0,
+    "exactManifestRoutes": 2000,
+    "reloadChecks": 1,
+    "maxVoiceCache": 24,
+    "requestsByCategory": {
+      "clear": 116,
+      "idle": 125,
+      "meme": 200,
+      "pass": 209,
+      "roast": 296,
+      "swap": 96,
+      "rank": 298,
+      "win": 111,
+      "bigPlay": 131,
+      "comeback": 92,
+      "joker": 86,
+      "lose": 120,
+      "jokerTwos": 120
+    },
+    "playedCategories": {
+      "clear": 116,
+      "idle": 125,
+      "meme": 137,
+      "pass": 209,
+      "roast": 359,
+      "swap": 96,
+      "rank": 298,
+      "win": 111,
+      "bigPlay": 131,
+      "comeback": 92,
+      "joker": 96,
+      "lose": 120,
+      "jokerTwos": 110
+    },
+    "voices": [
+      {
+        "name": "Themba",
+        "available": 40,
+        "plays": 133,
+        "uniqueRecordings": 38
+      },
+      {
+        "name": "Heart",
+        "available": 184,
+        "plays": 175,
+        "uniqueRecordings": 105
+      },
+      {
+        "name": "Bella",
+        "available": 184,
+        "plays": 173,
+        "uniqueRecordings": 95
+      },
+      {
+        "name": "Michael",
+        "available": 184,
+        "plays": 185,
+        "uniqueRecordings": 112
+      },
+      {
+        "name": "George",
+        "available": 184,
+        "plays": 191,
+        "uniqueRecordings": 111
+      },
+      {
+        "name": "Emma",
+        "available": 120,
+        "plays": 167,
+        "uniqueRecordings": 86
+      },
+      {
+        "name": "Nicole",
+        "available": 120,
+        "plays": 137,
+        "uniqueRecordings": 85
+      },
+      {
+        "name": "Fenrir",
+        "available": 120,
+        "plays": 144,
+        "uniqueRecordings": 90
+      },
+      {
+        "name": "Sarah",
+        "available": 120,
+        "plays": 138,
+        "uniqueRecordings": 93
+      },
+      {
+        "name": "Isabella",
+        "available": 120,
+        "plays": 142,
+        "uniqueRecordings": 87
+      },
+      {
+        "name": "Fable",
+        "available": 120,
+        "plays": 143,
+        "uniqueRecordings": 88
+      },
+      {
+        "name": "Puck",
+        "available": 120,
+        "plays": 134,
+        "uniqueRecordings": 83
+      },
+      {
+        "name": "Aoede",
+        "available": 120,
+        "plays": 138,
+        "uniqueRecordings": 89
+      }
+    ],
+    "voicesReached": 13
+  },
+  "probes": {
+    "invalidContextRejections": 7,
+    "smallRankPool": {
+      "voice": "Emma",
+      "rankLines": 2,
+      "rankSuppressedAfterTwoPlays": true,
+      "fallbackCategory": "roast",
+      "sameVoice": true
+    },
+    "unplayedSelectionsWithoutHistoryConsumption": 100
+  },
+  "bounds": {
+    "recentTexts": 80,
+    "recentVoiceIds": 40,
+    "activePools": 48,
+    "storedBytes": 47911,
+    "nativeVoiceCache": 24,
+    "timersAfterPlayback": 0
+  },
+  "failures": [],
+  "nativeStubPlayStarts": 2003,
+  "finishedAtUTC": "2026-11-28T20:43:59.081Z",
+  "methodNativePlayback": "Stubbed; no listening claim"
+}
