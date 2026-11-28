@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **660 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **662 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -113,11 +113,11 @@ Original launch artwork generated with the built-in image generation tool. [View
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **136/136 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **17.914 seconds**, completing on 28 November 2026 at 01:33:08.763 UTC.
+The current local suite passed **143/143 tests**, with **zero failures**. The seeded simulation completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus **25 full Sprint championships across 167 rounds**. A further **100 real-SQLite Worker room scenarios** completed **200 rounds, 22,278 requests and 21,266 private-hand checks**. This verification took **15.647 seconds**, completing on 28 November 2026 at 01:49:30.211 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **660 public files** matched their expected hashes and 74,768,284 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **662 public files** matched their expected hashes and 74,782,976 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
 
@@ -125,6 +125,12 @@ The [validation notes](VALIDATION.md) separate local tests from production evide
 
 A visible Share button provides the game link or table invite, copyable room codes and optional device sharing. Invite links open a direct Join table screen; saved players return to their own seat. The new wide artwork appears in public link metadata. A Digital Experience By [SolarSpin Technologies](https://www.solarspin-namibia.xyz/).
 
+A readable start panel, explicit Autoplay ON/OFF copy and larger portraits make the next action clearer. Portraits measure 70–80px on phones, 84px on tablets and 100px on desktop. The eight-seat layout was checked locally at 320, 375, 768 and 1280px with no nameplate overlap or page overflow. Across twelve room palettes, the opaque control panels measured at least 10.62:1 text contrast. A real solo game also displayed the forced-pass notice, advanced the turn and kept Autoplay off without discarding either remaining card.
+
 ## Table receipts and rematches
+
+<!-- forced-pass-feature:start -->
+When a seat has no legal play, the table automatically passes it even with Autoplay off. A legal play remains your decision; forced passes are announced at the table.
+<!-- forced-pass-feature:end -->
 
 Round-end awards recognize actual Joker plays, passes, four-card sets and last-to-first comebacks, including tied winners. A completed Crown Sprint can restart with the same friends, characters and invite link. The new match resets scores and ranks; authenticated room actions preserve each person’s session and hand privacy.

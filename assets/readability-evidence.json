@@ -1,0 +1,272 @@
+{
+  "recordedAtUTC": "2026-11-28T01:55:37.325Z",
+  "sourceCommit": "cab8c6fde16487aea662a55e13a5a8bbf3893cf8",
+  "releaseHash": "20859f9d10d6",
+  "publicAppSha256": "63633789ff0c630cf88c4475102b2b5c44e8abcb0724be0333f5cc549bc2e85a",
+  "method": "Observed local game UI through CUA; computed styles and DOM geometry read from actual rendered controls. No hidden application state or browser storage inspected.",
+  "viewports": [
+    {
+      "width": 320,
+      "portraitPx": 70,
+      "seats": 8,
+      "overlapCount": 0,
+      "pageOverflowPx": 0,
+      "handOverflowPx": 0
+    },
+    {
+      "width": 375,
+      "portraitPx": 70,
+      "seats": 8,
+      "overlapCount": 0,
+      "pageOverflowPx": 0,
+      "handOverflowPx": 0
+    },
+    {
+      "width": 768,
+      "portraitPx": 84,
+      "seats": 8,
+      "overlapCount": 0,
+      "pageOverflowPx": 0,
+      "handOverflowPx": 0
+    },
+    {
+      "width": 1280,
+      "portraitPx": 100,
+      "seats": 8,
+      "overlapCount": 0,
+      "pageOverflowPx": 0,
+      "handOverflowPx": 0
+    }
+  ],
+  "fourSeatPhonePortraitPx": 80,
+  "longNameCheck": {
+    "name": "Sir Shufflesworth",
+    "widthPx": 84,
+    "heightPx": 34,
+    "fontPx": 12,
+    "horizontalOverflowPx": 0
+  },
+  "themes": [
+    {
+      "name": "Card Club",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        28,
+        43,
+        54
+      ],
+      "textRGB": [
+        245,
+        242,
+        233
+      ],
+      "contrast": 12.95,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Saloon",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        53,
+        39,
+        31
+      ],
+      "textRGB": [
+        245,
+        242,
+        233
+      ],
+      "contrast": 12.84,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Penthouse",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        32,
+        41,
+        50
+      ],
+      "textRGB": [
+        245,
+        242,
+        233
+      ],
+      "contrast": 13.17,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Cosmic",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        39,
+        45,
+        70
+      ],
+      "textRGB": [
+        245,
+        242,
+        233
+      ],
+      "contrast": 12.1,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Arcade",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        37,
+        45,
+        69
+      ],
+      "textRGB": [
+        249,
+        244,
+        234
+      ],
+      "contrast": 12.44,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Haunted",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        36,
+        50,
+        41
+      ],
+      "textRGB": [
+        244,
+        240,
+        223
+      ],
+      "contrast": 11.75,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Beach",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        34,
+        63,
+        70
+      ],
+      "textRGB": [
+        255,
+        248,
+        231
+      ],
+      "contrast": 10.62,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Lodge",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        51,
+        42,
+        34
+      ],
+      "textRGB": [
+        250,
+        240,
+        222
+      ],
+      "contrast": 12.43,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Jungle",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        28,
+        51,
+        41
+      ],
+      "textRGB": [
+        248,
+        244,
+        223
+      ],
+      "contrast": 12.22,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Deep Blue",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        23,
+        51,
+        71
+      ],
+      "textRGB": [
+        240,
+        250,
+        244
+      ],
+      "contrast": 12.3,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Rooftop",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        33,
+        55,
+        73
+      ],
+      "textRGB": [
+        255,
+        248,
+        233
+      ],
+      "contrast": 11.63,
+      "pageOverflowPx": 0
+    },
+    {
+      "name": "Carnival",
+      "opaquePanel": true,
+      "backgroundRGB": [
+        70,
+        37,
+        55
+      ],
+      "textRGB": [
+        255,
+        245,
+        228
+      ],
+      "contrast": 12.3,
+      "pageOverflowPx": 0
+    }
+  ],
+  "emptyHand": {
+    "room": "Jungle",
+    "width": 375,
+    "message": "Your next great hand starts here.",
+    "opaquePanel": true,
+    "minHeightPx": 128,
+    "startButtonOpenedSetup": true
+  },
+  "autoplay": {
+    "off": "OFF · You choose cards",
+    "on": "ON · AI plays for you",
+    "disabled": "Start a table first",
+    "oldDuplicateKnobSuppressed": true
+  },
+  "forcedPass": {
+    "actualSoloPlayObserved": true,
+    "notice": "No legal play · auto-passing…",
+    "passButton": "Pass now",
+    "autoplayRemainedOff": true,
+    "cardsBefore": 2,
+    "cardsAfter": 2,
+    "turnAdvanced": true,
+    "followingHelp": "You passed. You’re back in when the pile clears."
+  },
+  "passed": true,
+  "limits": [
+    "Local browser observations at named viewports; no claim of physical-device installation or every browser.",
+    "A visual check does not establish subjective audio quality."
+  ]
+}

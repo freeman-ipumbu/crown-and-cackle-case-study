@@ -6,41 +6,49 @@ The live game is [crowncackle.pages.dev](https://crowncackle.pages.dev). Its imp
 
 | Record | Verified value |
 | --- | --- |
-| Published code commit | `217257e8fd29bf4d7fdc4db5aa499d891d3f1713` |
-| Deployment completed UTC | `2026-11-28T01:35:16.506162Z` |
-| Build release | `a7fa3b5aa2b7` |
-| Final live HTTP checks | **89/89 passed**, 0 failed; completed `2026-11-28T01:37:16.682Z` |
-| Full asset hash verification | **660/660 matched**, 74,768,284 bytes; completed `2026-11-28T01:37:11.357Z` |
+| Published code commit | `cab8c6fde16487aea662a55e13a5a8bbf3893cf8` |
+| Deployment completed UTC | `2026-11-28T01:54:30.140193Z` |
+| Build release | `20859f9d10d6` |
+| Final live HTTP checks | **89/89 passed**, 0 failed; completed `2026-11-28T01:56:01.860Z` |
+| Full asset hash verification | **662/662 matched**, 74,782,976 bytes; completed `2026-11-28T01:55:58.338Z` |
 
-Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Four test sessions left and both test rooms expired, with no cleanup failures. The full asset audit matched 74,768,284 bytes in 13.504 seconds.
+Live checks covered private/public joins, authorization, private hands, chat, reactions and autoplay; both MP3 range checks returned 206. Four test sessions left and both test rooms expired, with no cleanup failures. The full asset audit matched 74,782,976 bytes in 15.459 seconds.
 
 Deployment identity, local simulation and live checks are separate evidence. A later documentation or packaging commit does not replace the published code identity above.
 
 ## Local tests and simulation
 
-The current suite passed **136/136 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 01:33:08.763 UTC** using Node.js 24.22.3 and took **17.914 seconds**.
+The current suite passed **143/143 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 01:49:30.211 UTC** using Node.js 24.22.3 and took **15.647 seconds**.
 
 | Run | Measured scope |
 | --- | --- |
 | Main gameplay | **1,000 tables, 4,966 rounds, 485,053 moves** across 4–8 seats. |
 | Full Crown Sprint | **25** completed championships across **167** rounds, including stopping at the target. |
-| Worker and storage | **100** synthetic room scenarios, **200** rounds, **22,296** requests and **21,284** personalized private-hand checks against real SQLite through the D1 adapter. |
+| Worker and storage | **100** synthetic room scenarios, **200** rounds, **22,278** requests and **21,266** personalized private-hand checks against real SQLite through the D1 adapter. |
+
+<!-- simulation-counters:start -->
+The main gameplay run recorded **206,067 plays**, **278,986 passes** and **9,932 Jokers**, with **563,927 pass-lockout checks**. The Worker run checked card conservation **19,758 times**, covering **9,632 automated moves** and **10,126 manual moves**. It verified **18 forced human passes with Autoplay off**.
+<!-- simulation-counters:end -->
 
 The simulation exercised this rules-engine SHA-256:
 
 ```text
-8a4dcee856930681fe5a57c30364b47a199d06261080cb5405781d6841a23647
+859e1cb613f4699ed906bb5a13bac96a3e747ec087354815100104573ce558e0
 ```
 
 [Machine-readable evidence](assets/validation-evidence.json) records counters, timing, limits and the separate deployment fields. Synthetic tests use seeded randomness and virtual room clocks. They do not inspect real players' rooms or establish browser rendering, provider behavior or multiplayer capacity.
 
 ## Private hands and streamed delivery
 
+<!-- forced-pass-feature:start -->
+When a seat has no legal play, the table automatically passes it even with Autoplay off. A legal play remains your decision; forced passes are announced at the table.
+<!-- forced-pass-feature:end -->
+
 Solo rules run locally. Hosted actions use authenticated room sessions and authoritative validation. Personalized views omit opponents' card identities, and atomic version checks prevent concurrent actions from committing the same turn. Private/full/started/expired rooms are omitted from public lobby discovery.
 
 Pages serves public browser assets separately from a small API/music Worker. Cloudflare documents full 200 responses for Pages range requests. The [official behavior reference](https://developers.cloudflare.com/pages/configuration/serving-pages/) explains the need for a dedicated adapter, which supports valid single byte ranges even when the asset provider returns a full response: it streams the selected bytes, skips the prefix and cancels the source without accumulating the full recording. It handles `If-Range`, `HEAD` and unsatisfiable ranges; malformed/multipart ranges fall back to full responses.
 
-The local build has 660 public files totaling 74,768,284 bytes and an 87,609-byte Worker. The initial cache contains 651 files totaling 45,847,121 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
+The local build has 662 public files totaling 74,782,976 bytes and an 88,868-byte Worker. The initial cache contains 653 files totaling 45,861,719 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
 
 ## Cards, controls and audio
 
