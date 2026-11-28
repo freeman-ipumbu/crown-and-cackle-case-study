@@ -8,7 +8,7 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 
 **[Play now](https://crowncackle.pages.dev)** · [Design and artwork](DESIGN.md) · [Architecture and validation](VALIDATION.md)
 
-> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **651 public assets** verified.
+> Live on Cloudflare Pages. Crown & Cackle names the private repository and hosting project; the game remains **ASSHOLE! — After Hours**. The release passed **89/89 HTTPS checks**, with all **658 public assets** verified.
 
 <img src="assets/world-club.jpg" width="900" alt="Original Card Club environment: emerald velvet, Art Deco brass and warm lights frame a quiet center for the live table.">
 
@@ -22,8 +22,10 @@ The result combines solo AI, invite rooms, public waiting tables and an installa
 | With friends | Invite by link or room code, join an open public lobby, or run the local server for a shared Wi-Fi/LAN game. AI fills empty seats. |
 | Two modes | Open Table continues the rivalry. Crown Sprint crowns a champion after a completed round reaches the score target. |
 | Progress | Interactive leaderboard with podium, sorting, player statistics, earned trophies, recorded roasts, rank exchanges and optional personal autoplay. |
-| Touch and desktop | A responsive card hand, visible turn/action prompts, focused dialogs, reduced motion and larger-text controls. |
+| Touch and desktop | Full-hand portrait grids without sideways swiping, precise selection feedback, Clear/Escape, focused dialogs, reduced motion and larger text. |
 | Installable | A PWA with saved solo progress and offline solo play after caching completes. Hosted multiplayer requires a connection. |
+
+On mobile, the hand uses four columns at 375px and three at 320px, flowing vertically while preserving the artwork. Move guidance explains the exact selection requirement, including the single-Joker exception. Clear selection and Escape let players reconsider before committing a play.
 
 ## The numbers behind the atmosphere
 
@@ -99,16 +101,26 @@ Music MP3s are fetched when heard rather than included in the initial offline do
 
 ### The leaderboard has receipts
 
-A top-three podium follows the chosen points, wins or latest-finish sort. Tapping a rival opens actual table statistics and earned trophies. Thirty-six dealer verdicts are chosen consistently for the player and statistical category, while **Hear roast** plays an existing recording in their character voice. The commentary decorates the results; it does not invent scores.
+A top-three podium follows the chosen points, wins or latest-finish sort. Tapping a rival opens actual table statistics and earned trophies. Thirty-six dealer verdicts are chosen consistently for the player and statistical category, while **Hear roast** plays an existing recording in their character voice. The commentary decorates the results; it does not invent scores. Scores also shows the five latest completed rounds, with the actual winner, your finish and earned points drawn from recorded history.
+
+## One Joker. Zero Mercy.
+
+<a href="assets/linkedin-launch.png"><img src="assets/linkedin-launch.png" width="900" alt="Original ASSHOLE! — After Hours launch artwork: One Joker. Zero Mercy."></a>
+
+Original launch artwork generated with the built-in image generation tool. [View the full-size PNG](assets/linkedin-launch.png).
 
 ## A private implementation, a public design story
 
 The implementation repository remains private. This repository contains documentation, selected optimized artwork, original art prompts and sound provenance. It shares the work for a portfolio; it does not grant an open-source licence for the game or its artwork.
 
-The current local suite passed **113/113 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **15.806 seconds**, completing on 28 November 2026 at 00:41:01.737 UTC.
+The current local suite passed **124/124 tests**. The seeded run completed **1,000 tables, 4,966 rounds and 485,053 moves**, plus 25 full Sprint championships across 167 rounds and 100 real-SQLite Worker scenarios across 200 rounds, 22,296 requests and 21,284 private-hand checks, with **zero failures**. Verification took **22.923 seconds**, completing on 28 November 2026 at 01:14:08.255 UTC.
 
 Centered custom menus keep option text aligned to their controls and support keyboard navigation, typeahead and focused dialogs. Enter respects focused buttons and menu controls. The table explicitly explains a new lead after everyone passes or a Joker clears the pile. The streaming music adapter supports browser byte ranges without loading an entire track into Worker memory.
 
-The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **651 public files** matched their expected hashes and 72,117,268 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
+The [validation notes](VALIDATION.md) separate local tests from production evidence. The production release passed **89/89 HTTPS checks**, including room privacy and music byte ranges; all **658 public files** matched their expected hashes and 74,754,036 total bytes. Real-device installation, universal accessibility and measured multiplayer capacity are not claimed.
 
 *November 2026. Original identity and raster artwork were developed with AI-assisted image generation; card details and interface motion include custom vector and code-authored work. Named reference games are design influences, with no affiliation.*
+
+## Easy to bring friends
+
+A visible Share button provides the game link or table invite, copyable room codes and optional device sharing. Invite links open a direct Join table screen; saved players return to their own seat. The new wide artwork appears in public link metadata. A Digital Experience By [SolarSpin Technologies](https://www.solarspin-namibia.xyz/).

@@ -1,11 +1,11 @@
 {
-  "startedAtUTC": "2026-11-28T00:40:45.969Z",
-  "measuredAtUTC": "2026-11-28T00:41:01.737Z",
+  "startedAtUTC": "2026-11-28T01:13:45.420Z",
+  "measuredAtUTC": "2026-11-28T01:14:08.255Z",
   "runtime": "v24.22.3",
   "engineSha256": "f987108599986c120e1e03d309ccca05b6ef5d3002d426e146ac128a1d796710",
   "baseline": {
-    "tests": 113,
-    "passed": 113,
+    "tests": 124,
+    "passed": 124,
     "failed": 0
   },
   "engine": {
@@ -31,17 +31,17 @@
     "requests": 22296,
     "privacyChecks": 21284
   },
-  "elapsedSeconds": 15.806,
+  "elapsedSeconds": 22.923,
   "passed": true,
   "failures": [],
   "launch": {
     "url": "https://crowncackle.pages.dev",
     "status": "live",
     "updateVerification": "verified",
-    "deployedSourceCommit": "ba2a5bb9357be362ef5f7e89fa2d3eb133f6df89",
-    "verifiedAtUTC": "2026-11-28T00:43:30.322Z",
+    "deployedSourceCommit": "45aa94b104c503211674fe33369155d8002554a6",
+    "verifiedAtUTC": "2026-11-28T01:17:43.721Z",
     "liveChecksPassed": 89,
-    "deployedAtUTC": "2026-11-28T00:42:55.797362Z",
+    "deployedAtUTC": "2026-11-28T01:16:44.4429Z",
     "liveVerified": true,
     "liveChecksFailed": 0,
     "requests": 87,
@@ -54,12 +54,12 @@
     }
   },
   "localBuild": {
-    "release": "033ab5588794",
-    "publicFiles": 651,
-    "publicBytes": 72117268,
-    "workerBytes": 83404,
-    "precacheFiles": 642,
-    "precacheBytes": 43196447,
+    "release": "838db1db2c79",
+    "publicFiles": 658,
+    "publicBytes": 74754036,
+    "workerBytes": 83545,
+    "precacheFiles": 649,
+    "precacheBytes": 45832955,
     "deferredMusicTracks": 8
   },
   "audio": {
@@ -76,13 +76,13 @@
     "The test harness reads authoritative synthetic room records for assertions and move selection; it does not impersonate real users or inspect real rooms."
   ],
   "publicAssetVerification": {
-    "release": "033ab5588794",
-    "finishedAtUTC": "2026-11-28T00:43:26.537Z",
-    "passedFiles": 651,
+    "release": "838db1db2c79",
+    "finishedAtUTC": "2026-11-28T01:17:39.870Z",
+    "passedFiles": 658,
     "failedFiles": 0,
-    "verifiedBytes": 72117268,
-    "elapsedSeconds": 14.922,
-    "manifestSha256": "ea28da6e679987085040b778cc6e9303a80c2d07d7399a2fd7b3df0c4c8c43d9",
+    "verifiedBytes": 74754036,
+    "elapsedSeconds": 14.593,
+    "manifestSha256": "1cfc6af39c24f5bcd63b70059fed150e6c3420b9ad1f0867ef3471bc44eea90b",
     "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements."
   },
   "browserObservations": {
@@ -95,6 +95,40 @@
     "soundboardAll": 49,
     "manualPreviewState": "Playing",
     "loggedErrorsObserved": 0,
-    "limits": "Fresh production browser UI observations; no subjective listening audition or physical-device installation claim."
+    "limits": "Fresh production browser UI observations; no subjective listening audition or physical-device installation claim.",
+    "mobileFullHandCardCount": 14,
+    "mobileWidths": [
+      320,
+      375,
+      600,
+      768,
+      812,
+      1024
+    ],
+    "mobileColumns": [
+      3,
+      4,
+      4,
+      6,
+      4,
+      6
+    ],
+    "horizontalPageOrHandOverflow": false,
+    "actionsOverlayCards": false,
+    "minimumPhoneTabletActionHeight": 48,
+    "allTwelveThemesChecked": true,
+    "sharePanelLinkAndCodeCopy": true,
+    "invitePrimaryJoinAndSavedSeatReconnection": true,
+    "solarspinFooterURL": "https://www.solarspin-namibia.xyz/"
+  },
+  "shareMetadataVerification": {
+    "passed": true,
+    "checks": 9,
+    "url": "https://crowncackle.pages.dev/",
+    "imageDimensions": [
+      1734,
+      907
+    ],
+    "publicPreviewOnly": true
   }
 }
