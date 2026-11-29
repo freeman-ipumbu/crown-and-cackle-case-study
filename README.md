@@ -22,7 +22,7 @@ The original action controls now sit below a real mobile scroll viewport, so Rec
 
 The implemented [table safety controls](TABLE_SAFETY.md) include adult/conduct acceptance, player/message Report and Block, public table-name reporting without joining, a durable moderation queue and expiry cleanup. They require real operator review; they are not an automatic-moderation or Play-approval claim. Privacy and conduct pages are prepared with the update.
 
-The signed **Android preview 1.0.1 (version code 2)** opens the same game through a Trusted Web Activity. It has been installed on the paired HONOR Android 15 phone. The user confirmed a fresh load and a 40 ms vibration test after stale game code was refreshed; no additional native permission prompt was needed. This is a bounded device check, not a claim about every phone or haptic pattern. Google Play internal testing is active for selected testers as of 29 November 2026. The public Google Play launch is pending store setup and review. No source code, private signing key or moderation secret is published here.
+The signed **Android preview 1.0.1 (version code 2)** opens the same game through a Trusted Web Activity. It has been installed on the paired HONOR Android 15 phone. The user confirmed a fresh load and a 40 ms vibration test after stale game code was refreshed; no additional native permission prompt was needed. This is a bounded device check, not a claim about every phone or haptic pattern. Google Play internal testing is active for selected testers as of 29 November 2026. The public Google Play launch is pending required closed testing and Google’s review. No source code, private signing key or moderation secret is published here.
 
 ### The new launch films
 
