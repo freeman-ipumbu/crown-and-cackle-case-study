@@ -1,0 +1,52 @@
+{
+  "title": "Crown & Cackle final card layout check",
+  "checkedAtUTC": "2026-11-29T12:04:09.076232+00:00",
+  "method": "Actual CUA browser controls and DOM text/portrait bounds, real production renderer/CSS and locally served final art/fonts.",
+  "rankCheck": {
+    "editions": 21,
+    "faces": 1134,
+    "widthCSSPx": 60,
+    "rankTextOutsideCards": 0
+  },
+  "jokers": [
+    {
+      "widthCSSPx": 60,
+      "faces": 42,
+      "failures": 0,
+      "minimumPortraitToNameGapCSSPx": 2.7109375
+    },
+    {
+      "widthCSSPx": 77.25,
+      "faces": 42,
+      "failures": 0,
+      "minimumPortraitToNameGapCSSPx": 6.6171875
+    },
+    {
+      "widthCSSPx": 110,
+      "faces": 42,
+      "failures": 0,
+      "minimumPortraitToNameGapCSSPx": 10.6484375
+    }
+  ],
+  "ransomFinalFont": {
+    "family": "Pirata One",
+    "widthsCSSPx": [
+      60,
+      77.25,
+      110
+    ],
+    "facesPerWidth": 54,
+    "rankOverflows": 0,
+    "keptPenthouseFamily": "Bodoni Moda"
+  },
+  "contract": "All42 Jokers have one centered JOKER name, no redundant JKR indices, an intact portrait and loaded faceplate. All21 font families are distinct.",
+  "sourceHashes": {
+    "deck.mjs": "917f8af038e30f0b8d4452fef1146cf0c6e7cc33137fb86024d46cb3809fd8e7",
+    "deck-identities.css": "7130296ead0ad94dceb07d977bc6150c8a044f6e47e1b980913894309deccc36"
+  },
+  "limits": [
+    "Chromium desktop viewport checks, not a claim of every device/browser.",
+    "Earlier42-Joker pass found top-index collisions in Haunted/Moon/Tidal and was discarded after the source correction; final126 cases have no collisions."
+  ],
+  "passed": true
+}

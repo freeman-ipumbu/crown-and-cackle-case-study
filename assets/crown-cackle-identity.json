@@ -1,0 +1,24 @@
+{
+  "identity": "Crown & Cackle",
+  "createdAt": "2026-11-29",
+  "generation": "Built-in imagegen",
+  "export": "Native AppKit PNG size/format export; copied byte-for-byte to this case study",
+  "originality": "Original laughing crowned-card mascot and wordmark created for this game. No franchise or real-person likeness requested.",
+  "files": [
+    {
+      "file": "crown-cackle-wordmark-1024.png",
+      "width": 1024,
+      "height": 349,
+      "bytes": 605680,
+      "sha256": "a281f05cd4761b5802739b6117d2a9c5178f5f4b21a3e49c8892f038acd1369b"
+    },
+    {
+      "file": "crown-cackle-feature-1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "bytes": 825993,
+      "sha256": "11a70f4e79c2920ccb21be24b206d4beae027dda33d555c7e3f3b5703c253811"
+    }
+  ],
+  "scope": "Selected identity artwork. These are not app screenshots, deployment evidence or Play approval."
+}

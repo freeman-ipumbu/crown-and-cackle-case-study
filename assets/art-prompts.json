@@ -285,5 +285,515 @@
     ],
     "productionExport": "macOS sips: 1200×630 JPEG, quality78, 233884bytes",
     "sha256": "d296fda9b8239d5bfb612fcfdaae273cf287206d0d1b2b621846a5435db5a9d4"
+  },
+  {
+    "name": "Snack Attack — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-snack.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Snack Attack playing-card edition.\nStyle: Original rubber-hose cartoon food royalty, premium hand-inked 1930s-inspired animation drawing, big expressive eyes and mischievous grins, confident thick dark navy contours, extremely clear nonhuman silhouettes. Flat limited butter-yellow, coral, teal and dark navy inks with subtle printed-paper texture. Funny, warm and exuberant, designed to read at 40-pixel portrait width. No franchise likeness.\nPalette and background ground: #fff0c6 pale buttercream.\nPrimary request: Exactly 12 brand-new royal portraits in an EXACT 3-column by 4-row atlas. Overall canvas must have 1:2 width:height ratio (800×1600), with each cell 2:3 portrait ratio. The THREE columns are Jack, Queen, King; FOUR rows are Spades, Clubs, Hearts, Diamonds, but DO NOT print those ranks, words or suits. Row1: swaggering pickle Jack; glamorous strawberry Queen; gigantic smug hamburger King. Row2: noodle-carton scoundrel Jack; curled croissant Queen; strutting pizza-slice King. Row3: lanky hot-dog Jack; imperious soft-serve ice-cream Queen; broad avocado King. Row4: fiery chilli Jack; flamboyant pineapple Queen; crowned pancake-stack King. Each must have an unmistakably different silhouette, eyes and mouth, theatrical original royal costumes, varied expressions and props.\nComposition: Edge-to-edge rectangular grid with equal-size cells, zero gutters, zero outer margin, no card frames. One centered bust per cell, full head/crown visible within the central 84% cell width; face large and upper-body fills tile, clear around face, matching uniform #fff0c6 pale buttercream ground across all 12 cells. All characters face forward or slight three-quarter. No entire card rendered, no index labels, no typography, no numbers, no heart/spade/club/diamond marks, no small extra characters or miniature cards. This is art-only for a native renderer which supplies exact rank/suit printing.",
+    "sourceDimensions": [
+      1003,
+      1568
+    ],
+    "sourceSha256": "9d7806ea896c4d3cf01c7c34013567903bb3e664650c7638ece5810ee141fac7",
+    "sha256": "e4d0154c7dc3b2acf739b2dd1e7664a02d86283545ecdc07ba53c7a8a46fd807",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Snack Attack — two Joker portraits",
+    "outputAsset": "assets/joker-snack.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Snack Attack playing-card edition.\nStyle: Original rubber-hose cartoon food royalty, premium hand-inked 1930s-inspired animation drawing, big expressive eyes and mischievous grins, confident thick dark navy contours, extremely clear nonhuman silhouettes. Flat limited butter-yellow, coral, teal and dark navy inks with subtle printed-paper texture. Funny, warm and exuberant, designed to read at 40-pixel portrait width. No franchise likeness.\nPalette and background ground: #fff0c6 pale buttercream.\nPrimary request: Exactly TWO brand-new Joker portraits, a clean 2-column by 1-row atlas, overall 4:3 landscape canvas (800×600); each cell is 2:3 portrait ratio. Left: Black Joker, a cackling chocolate-doughnut trickster with navy gloves and a floppy striped jester cap. Right: Red Joker, an uproarious red-and-ivory popcorn-box jester with flying popcorn hair and coral gloves. Both original food characters, different silhouettes, no labels.\nComposition: zero gutters or outer margins, one centered close bust in each cell; full face and jester hat fit within central 84% cell width; original playful villain charm, large eyes and outrageous laughing expression. Grounds match #fff0c6 pale buttercream across both cells so art integrates with the printed card. No card frames, no letters, no words including Joker/JKR, no numbers, no suit marks, no existing characters or logos, no extra character heads.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "5d982fc95b6e62a79389c7f1ab751415543bddb825eef4e3de7e6b176f2ed430",
+    "sha256": "fdac098902891ff38b544ede19d429a5d7b9525f599c3fa2a376109a43eeea65",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Snack Attack — blank face plate",
+    "outputAsset": "assets/card-face-snack.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Snack Attack playing-card edition.\nStyle: Original rubber-hose cartoon food royalty, premium hand-inked 1930s-inspired animation drawing, big expressive eyes and mischievous grins, confident thick dark navy contours, extremely clear nonhuman silhouettes. Flat limited butter-yellow, coral, teal and dark navy inks with subtle printed-paper texture. Funny, warm and exuberant, designed to read at 40-pixel portrait width. No franchise likeness.\nPalette and background ground: #fff0c6 pale buttercream.\nPrimary request: A beautifully screenprinted buttery-yellow card face, shaped rounded surf-like shoulder corners, bold alternating coral/teal outer rail and playful rubber-hose curved linework. Rich, cheerful identity. Decoration only along outer 7% perimeter, no objects/symbols in the print field.\nComposition: ONE flat face-on empty portrait playing-card surface. Exact final ratio 550×790 (110:158). The surface fills the rectangular image edge-to-edge, no room scene, no perspective, no cast shadow outside the image. Leave center x25–75%/y22–82% and BOTH index gutters x3–24%/y5–24% and x76–97%/y76–95% completely quiet in the matching #fff0c6 pale buttercream stock tone. Artwork must be only the printed/material outer frame; all faces/ranks/suits will be drawn by code later. No character, no portrait box, no words, no letters, no numbers, no hearts, no spades, no clubs, no diamonds, no suit-like ornaments, no separate overlaid cards, no tiny unreadable decorative copy. Rich intentional materials and whole-deck identity, not a generic white card recolored.",
+    "sourceDimensions": [
+      1047,
+      1502
+    ],
+    "sourceSha256": "097e1caae08cd22b214395def4e2e1dc769d30e1f661b548a14caf68c2366c03",
+    "sha256": "833b3bf4b44d1cce3b1c2c03b89cd533fdbe7a06994ba122e25d8b377b96fe34",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Pixel Tyrants — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-pixel.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Pixel Tyrants playing-card edition.\nStyle: Authentic original limited-palette pixel art, deliberate square pixel clusters and hard stepped edges, not smooth art given a pixel filter. A highly readable 16-bit fantasy tyrant cast with massive distinct monster silhouettes and bright eyes. Palette charcoal navy, pale mint, dusty pink, violet and amber, maximum 16 colours, graphic pixel shading. No existing game character likeness. Characters should still read when viewed at 40-pixel portrait width.\nPalette and background ground: #101b29 deep charcoal navy.\nPrimary request: Exactly 12 brand-new royal portraits in an EXACT 3-column by 4-row atlas. Overall canvas must have 1:2 width:height ratio (800×1600), with each cell 2:3 portrait ratio. The THREE columns are Jack, Queen, King; FOUR rows are Spades, Clubs, Hearts, Diamonds, but DO NOT print those ranks, words or suits. Row1: grinning television-headed rogue Jack; regal moth-alien Queen; massive cracked stone-golem King. Row2: mushroom duelist Jack; jewel-beetle witch Queen; crowned turtle-fortress King. Row3: gelatinous astronaut Jack; thundercloud sprite Queen; long-snouted dragonfruit-beast King. Row4: cassette-headed imp Jack; crystal jellyfish Queen; square-jawed robot-lion King. Every character is different, nonhuman, expressive and royal. Large, carefully designed pixel eyes and bold silhouettes; no humans, no repeated robot faces.\nComposition: Edge-to-edge rectangular grid with equal-size cells, zero gutters, zero outer margin, no card frames. One centered bust per cell, full head/crown visible within the central 84% cell width; face large and upper-body fills tile, clear around face, matching uniform #101b29 deep charcoal navy ground across all 12 cells. All characters face forward or slight three-quarter. No entire card rendered, no index labels, no typography, no numbers, no heart/spade/club/diamond marks, no small extra characters or miniature cards. This is art-only for a native renderer which supplies exact rank/suit printing.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "ce8b478af06f892cf1bed75fc21c758fc42fef8df5a25abf7557cdf31a288ef1",
+    "sha256": "601ea0d3a171e9d4f4714160256e02bdef575af3fe6370b0052cb6dbcb2ea1c9",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Pixel Tyrants — two Joker portraits",
+    "outputAsset": "assets/joker-pixel.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Pixel Tyrants playing-card edition.\nStyle: Authentic original limited-palette pixel art, deliberate square pixel clusters and hard stepped edges, not smooth art given a pixel filter. A highly readable 16-bit fantasy tyrant cast with massive distinct monster silhouettes and bright eyes. Palette charcoal navy, pale mint, dusty pink, violet and amber, maximum 16 colours, graphic pixel shading. No existing game character likeness. Characters should still read when viewed at 40-pixel portrait width.\nPalette and background ground: #101b29 deep charcoal navy.\nPrimary request: Exactly TWO brand-new Joker portraits, a clean 2-column by 1-row atlas, overall 4:3 landscape canvas (800×600); each cell is 2:3 portrait ratio. Left: Black Joker, a wild grinning skull-shaped arcade sprite with one floppy navy-and-mint jester horn, short square body and pixel smoke tail. Right: Red Joker, a delighted crimson three-eyed glitch monster with a broad square jaw and stepped pink jester crest. Distinct original pixel characters, no labels.\nComposition: zero gutters or outer margins, one centered close bust in each cell; full face and jester hat fit within central 84% cell width; original playful villain charm, large eyes and outrageous laughing expression. Grounds match #101b29 deep charcoal navy across both cells so art integrates with the printed card. No card frames, no letters, no words including Joker/JKR, no numbers, no suit marks, no existing characters or logos, no extra character heads.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "b8cc2d0710d0c8d4aecc83b26df32d54ad23ecd2844bec9efd03bc1d820dd0a2",
+    "sha256": "05a729e18762a8d062cd52ebfc1b9f7117225d1e5844f722b9fd1880b6f570b8",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Pixel Tyrants — blank face plate",
+    "outputAsset": "assets/card-face-pixel.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Pixel Tyrants playing-card edition.\nStyle: Authentic original limited-palette pixel art, deliberate square pixel clusters and hard stepped edges, not smooth art given a pixel filter. A highly readable 16-bit fantasy tyrant cast with massive distinct monster silhouettes and bright eyes. Palette charcoal navy, pale mint, dusty pink, violet and amber, maximum 16 colours, graphic pixel shading. No existing game character likeness. Characters should still read when viewed at 40-pixel portrait width.\nPalette and background ground: #101b29 deep charcoal navy.\nPrimary request: A crisp deep-charcoal navy pixel-cartridge playing-card face, squared corners and stepped mint/pink outer circuit-like rail. Deliberately chunky pixel border geometry, not generic thin gold lines. No glare or smooth 3Drendering. Broad completely quiet dark print field, decoration confined to outer 7% perimeter.\nComposition: ONE flat face-on empty portrait playing-card surface. Exact final ratio 550×790 (110:158). The surface fills the rectangular image edge-to-edge, no room scene, no perspective, no cast shadow outside the image. Leave center x25–75%/y22–82% and BOTH index gutters x3–24%/y5–24% and x76–97%/y76–95% completely quiet in the matching #101b29 deep charcoal navy stock tone. Artwork must be only the printed/material outer frame; all faces/ranks/suits will be drawn by code later. No character, no portrait box, no words, no letters, no numbers, no hearts, no spades, no clubs, no diamonds, no suit-like ornaments, no separate overlaid cards, no tiny unreadable decorative copy. Rich intentional materials and whole-deck identity, not a generic white card recolored.",
+    "sourceDimensions": [
+      1047,
+      1503
+    ],
+    "sourceSha256": "0e479425235d4cdd8362fc0f1a5afaf9e8f67db6bf4fb9c7d0553c3140d9ec50",
+    "sha256": "6707de7c6cfb0e229fdb1250010b6d44a3e9a417ed7304350ef5eae7a1c12294",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Paper Riot — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-paper.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Paper Riot playing-card edition.\nStyle: Original cut-paper zine rebellion, bold hand-cut silhouettes assembled from textured colour paper, torn edges and visible shallow paper-layer shadows, editorial comic energy, mischievous expressive faces. Graphic navy, dusty teal, warm newsprint and strong scarlet, small mustard accents. Not photographic animals, not pixel art, not smooth 3D. Use large fearless paper shapes so faces read at 40-pixel portrait width. Absolutely no printed words or readable newspaper lettering.\nPalette and background ground: #f5eddb warm blank newsprint.\nPrimary request: Exactly 12 brand-new royal portraits in an EXACT 3-column by 4-row atlas. Overall canvas must have 1:2 width:height ratio (800×1600), with each cell 2:3 portrait ratio. The THREE columns are Jack, Queen, King; FOUR rows are Spades, Clubs, Hearts, Diamonds, but DO NOT print those ranks, words or suits. Row1: sly raccoon Jack; sharp-eyed crowned heron Queen; broad stubborn boar King. Row2: prickly cactus bandit Jack; strutting magpie Queen with huge paper collar; powerful patchwork gorilla King. Row3: punk jackal Jack; origami fox Queen; monocled moustached walrus King. Row4: paper-plane imp Jack; elegant peacock Queen; crumpled-paper dragon King. Different expressive faces and silhouettes in every cell, cut-paper costumes and crooked crowns, no human portraits, no repeated heads.\nComposition: Edge-to-edge rectangular grid with equal-size cells, zero gutters, zero outer margin, no card frames. One centered bust per cell, full head/crown visible within the central 84% cell width; face large and upper-body fills tile, clear around face, matching uniform #f5eddb warm blank newsprint ground across all 12 cells. All characters face forward or slight three-quarter. No entire card rendered, no index labels, no typography, no numbers, no heart/spade/club/diamond marks, no small extra characters or miniature cards. This is art-only for a native renderer which supplies exact rank/suit printing.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "5fbd1f2b8ef35d39df8504f9695a48267a3c026ed15447c418f59caac0f65537",
+    "sha256": "e45d98857eb00fcc783ce55c5649ccbe76d09454e1ad67ce187bf4df8ffede54",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Paper Riot — two Joker portraits",
+    "outputAsset": "assets/joker-paper.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Paper Riot playing-card edition.\nStyle: Original cut-paper zine rebellion, bold hand-cut silhouettes assembled from textured colour paper, torn edges and visible shallow paper-layer shadows, editorial comic energy, mischievous expressive faces. Graphic navy, dusty teal, warm newsprint and strong scarlet, small mustard accents. Not photographic animals, not pixel art, not smooth 3D. Use large fearless paper shapes so faces read at 40-pixel portrait width. Absolutely no printed words or readable newspaper lettering.\nPalette and background ground: #f5eddb warm blank newsprint.\nPrimary request: Exactly TWO brand-new Joker portraits, a clean 2-column by 1-row atlas, overall 4:3 landscape canvas (800×600); each cell is 2:3 portrait ratio. Left: Black Joker, a grinning torn-black-paper crow jester with folded navy wings and a dramatic hooked beak. Right: Red Joker, a scarlet folded-paper hyena clown with a huge laughing mouth, asymmetric paper collar and a floppy cut-paper jester crown. Different strong silhouettes, no labels.\nComposition: zero gutters or outer margins, one centered close bust in each cell; full face and jester hat fit within central 84% cell width; original playful villain charm, large eyes and outrageous laughing expression. Grounds match #f5eddb warm blank newsprint across both cells so art integrates with the printed card. No card frames, no letters, no words including Joker/JKR, no numbers, no suit marks, no existing characters or logos, no extra character heads.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "ff0e57d32c2a80fa8da76761f83b87b16346ecc259b0fdb5e4ee4b858d93c70b",
+    "sha256": "3fcba2d5c7b5337bf268c84fe5018961362650f481d0f91f1c092cbc59e2e2b9",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Paper Riot — blank face plate",
+    "outputAsset": "assets/card-face-paper.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept\nAsset type: original production illustration for Crown & Cackle's Paper Riot playing-card edition.\nStyle: Original cut-paper zine rebellion, bold hand-cut silhouettes assembled from textured colour paper, torn edges and visible shallow paper-layer shadows, editorial comic energy, mischievous expressive faces. Graphic navy, dusty teal, warm newsprint and strong scarlet, small mustard accents. Not photographic animals, not pixel art, not smooth 3D. Use large fearless paper shapes so faces read at 40-pixel portrait width. Absolutely no printed words or readable newspaper lettering.\nPalette and background ground: #f5eddb warm blank newsprint.\nPrimary request: A tactile warm blank-newsprint playing-card face with bold off-kilter cut-paper outer framing in navy, coral and muted teal; physically layered folded corners, irregular torn-paper edge geometry and restrained authentic paper fibre. Completely quiet blank center and rank gutters. Decoration only along outer 7% perimeter, no lettering or symbols.\nComposition: ONE flat face-on empty portrait playing-card surface. Exact final ratio 550×790 (110:158). The surface fills the rectangular image edge-to-edge, no room scene, no perspective, no cast shadow outside the image. Leave center x25–75%/y22–82% and BOTH index gutters x3–24%/y5–24% and x76–97%/y76–95% completely quiet in the matching #f5eddb warm blank newsprint stock tone. Artwork must be only the printed/material outer frame; all faces/ranks/suits will be drawn by code later. No character, no portrait box, no words, no letters, no numbers, no hearts, no spades, no clubs, no diamonds, no suit-like ornaments, no separate overlaid cards, no tiny unreadable decorative copy. Rich intentional materials and whole-deck identity, not a generic white card recolored.",
+    "sourceDimensions": [
+      1047,
+      1502
+    ],
+    "sourceSha256": "32fda7b4e55538e68c243ccfffe5b2f9c203a10621a0e8309f029fabd9e0d5e9",
+    "sha256": "cbb25d9eb9ee457fe0cfcc8dd0ff8036c0035b7b8172a91e603c609bc8928b11",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Emberwild — blank face plate",
+    "outputAsset": "assets/card-face-ember.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept. Asset: blank playing-card face plate portrait550:790. EMBERWILD: tactile charcoal timber, ember copper and ivory linocut/woodcut print, oversized expressive woodland creatures, chamfered slab geometry, quiet full-bleed DARK CHARCOAL #231d19 stock. Warm expressive engraved fur, confident bold shapes, humorous woodland royalty. No cream/pale panels. Wholeimage IS printstock, not photo of a card. Rich artistic frame ONLY in outer8–12% edge, central70% completely quiet empty SAME STOCK ground for later native pips. Upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% must remain emptyquietstock. Framefullyinside10%safemargin. Thick cut-timber chamfered edges, chiseled copper inlay, subtle grain, tiny ember flecks at extreme corners, no fire acrossprintfield. No characters, text, letters, numbers, suitlike shapes, pips, stars or decorative isolatedglyphs. Dominant printfield darkcharcoal #231d19.",
+    "sourceDimensions": [
+      1047,
+      1502
+    ],
+    "sourceSha256": "98d7ac037e175f9f840c4ccbd3a829d52ca35b8b43e2d872c95260c4168c32d3",
+    "sha256": "0c815810bece918b69166a7106875f7738cd9f79af5a40cba1b17f07b0a5b9c1",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Emberwild — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-ember.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT3columns×4rows equal portraitpanels, no gutters, overall1:2ratio, eachcell2:3. EMBERWILD: tactile charcoal timber, ember copper and ivory linocut/woodcut print, oversized expressive woodland creatures, chamfered slab geometry, quiet full-bleed DARK CHARCOAL #231d19 stock. Warm expressive engraved fur, confident bold shapes, humorous woodland royalty. No cream/pale panels. Twelve ORIGINAL highly distinct nonhuman royal portraits, large head/shoulders, fullhead insidepanel safeedge. Columnorder Jack/Queen/King, rows fixed4. Row1 sly pine-marten scoutJack, majestic fiery elkQueen, enormous grizzly lumberKing. Row2 woodpecker axeJack, owl matriarchQueen, shaggy badgerKing. Row3 fox jesterJack, lynx runeQueen, wildboar grumblingKing. Row4 hare flamekeeperJack, wolf wildernessQueen, bison grandKing. Eachcell entirely matching quiet charcoalwood #231d19 ground, no portraitframes, no pasted rectangles, no cream. Strong distinct silhouettes, different props/garments, funnyfaces readable40px. No letters, numbers, words, suit symbols or cellborders.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "3f1a9b3d8339d5b166ea1f295e9f5011a542634d16216871c6c409eb1ff3f4d4",
+    "sha256": "43d157fb780d7d4743f693f1596660c47c8ae1da1dc89e7bc8110e94071e38f6",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Emberwild — two Joker portraits",
+    "outputAsset": "assets/joker-ember.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: exact2columns×1row portraitpanels, overall4:3ratio(eachhalf2:3), no gutters. EMBERWILD: tactile charcoal timber, ember copper and ivory linocut/woodcut print, oversized expressive woodland creatures, chamfered slab geometry, quiet full-bleed DARK CHARCOAL #231d19 stock. Warm expressive engraved fur, confident bold shapes, humorous woodland royalty. No cream/pale panels. Two ORIGINAL outrageous distinct Joker creatures: LEFT cackling copper-red squirrel firejester with oversized pinecone scepter; RIGHT smug charcoal raven trickster wearing ember-orange ruff and twig jesterhorns. Both unusual expressive humorous woodland creatures, no extra animals. Eachlargefullhead/shoulders whollywithinitsownhalf, fullbleedmatching stockgrounds, no cellborders/frames. No letters, words, numbers, playingcard or suit symbols. Faces largeandfunny, premiumcardart.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "52bbe8a14fb113fd55629e1b11b13496b311f867955fbfa26ddc9fc3cb827a68",
+    "sha256": "f8329da2c1b9af97ab8d3909efd4b046cb1a4e2c14e46eef9e3bfd2235728d32",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Abyssal Court — blank face plate",
+    "outputAsset": "assets/card-face-abyss.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept. Asset: blank playing-card face plate portrait550:790. ABYSSAL COURT: luminous bizarre deep-sea creatures rendered as bioluminescent sculptural glass and inky stylized3D, icy cyan and rose light, deep MIDNIGHT BLUE #081f32 full-bleed stock. Scalloped spear-arched deep-ocean geometry, ethereal light and highly expressive comic creatures, no familiar gold crowns or mosaics, no white/cream panels. Wholeimage IS printstock, not photo of a card. Rich artistic frame ONLY in outer8–12% edge, central70% completely quiet empty SAME STOCK ground for later native pips. Upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% must remain emptyquietstock. Framefullyinside10%safemargin. Spear-arched luminous cyan glassrim, scalloped pearlglass edges, tiny pinkbioluminescent edgefilaments, no tentacles crossingprintfield. No characters, text, letters, numbers, suitlike shapes, pips, stars or decorative isolatedglyphs. Dominant printfield midnightblue #081f32.",
+    "sourceDimensions": [
+      1047,
+      1502
+    ],
+    "sourceSha256": "0cc92ea795b13433645e50f3902d597422319078e40b5da0f5c090277499aad8",
+    "sha256": "bb25de9490156feda7ccea09a8a72ed076571e7aa1cc99e8c24c2b8d2d37abf3",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Abyssal Court — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-abyss.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT3columns×4rows equal portraitpanels, no gutters, overall1:2ratio, eachcell2:3. ABYSSAL COURT: luminous bizarre deep-sea creatures rendered as bioluminescent sculptural glass and inky stylized3D, icy cyan and rose light, deep MIDNIGHT BLUE #081f32 full-bleed stock. Scalloped spear-arched deep-ocean geometry, ethereal light and highly expressive comic creatures, no familiar gold crowns or mosaics, no white/cream panels. Twelve ORIGINAL highly distinct nonhuman royal portraits, large head/shoulders, fullhead insidepanel safeedge. Columnorder Jack/Queen/King, rows fixed4. Row1 lanternfish scoutJack, ribbon-eel divaQueen, colossal gulper-eel King. Row2 translucent glass-squid Jack, dumbo-octopus regalQueen, armored horseshoe-crabKing. Row3 goblinshark grinningJack, jellyfish veilQueen, giantisopod King. Row4 ghostpipefish Jack, vampire-squid Queen, anglerfish lanternKing. Eachcell entirely matching quiet midnightblue #081f32 ground, no portraitframes, no pasted rectangles, no cream. Strong distinct silhouettes, different props/garments, funnyfaces readable40px. No letters, numbers, words, suit symbols or cellborders.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "11c1d7fd7efffcf26218c9e989ce2be4f30ed132e922336a64887518179faa61",
+    "sha256": "8ff66b4aae22232785dead2714e985fcb63ba22bcd2d4e5a5ac6f1415655f0f5",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Abyssal Court — two Joker portraits",
+    "outputAsset": "assets/joker-abyss.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: exact2columns×1row portraitpanels, overall4:3ratio(eachhalf2:3), no gutters. ABYSSAL COURT: luminous bizarre deep-sea creatures rendered as bioluminescent sculptural glass and inky stylized3D, icy cyan and rose light, deep MIDNIGHT BLUE #081f32 full-bleed stock. Scalloped spear-arched deep-ocean geometry, ethereal light and highly expressive comic creatures, no familiar gold crowns or mosaics, no white/cream panels. Two ORIGINAL outrageous distinct Joker creatures: LEFT electric-cyan grinning dragonfish jester with curling luminous antennae; RIGHT rose-magenta flamboyant nudibranch jester with translucent frillcape. Radically different deep-sea silhouettes, joyful absurd expressions. Eachlargefullhead/shoulders whollywithinitsownhalf, fullbleedmatching stockgrounds, no cellborders/frames. No letters, words, numbers, playingcard or suit symbols. Faces largeandfunny, premiumcardart.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "302b0feb98c3aebc4d75f620ccd86229198da4eeb47c9f3139ab7c4613b59a0f",
+    "sha256": "6b1f8417ecfedee23f3673cbf5c33664fb3a10b72a04e968842430039eef356e",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Moonlit Menagerie — blank face plate",
+    "outputAsset": "assets/card-face-moon.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: precise-object-edit.\nEdit target: supplied MoonlitMenagerie blank numeric playingcard face.\nRemove EVERY animal/character/face from this image: topowl, leftfox, righthare, lowerleftbird, rightstag and bottomcat. Remove hats/bodies and any facialparts.\nReplace those figurative areas with abstract SILVER-IVORY carved flowingbranches and thinwoodcutwind-lines confinedto outer5–7% perimeter. Preserve midnightindigo #161b31 printstock and celestial woodcut texture. NO ANIMALS OR PEOPLE ANYWHERE, not even engraved or decorative tinyfigures. This is an EMPTY NUMERICCARD TEMPLATE for nativepips.\nCentral75% and indexgutters upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% are completelyempty same DARK INDIGO #161b31. No words, letters, numbers, stars, moons, suits, medallions or isolatedglyphs anywhere. Only a thin connected ornamentalbranch frame aroundveryedge.\nKeep flatfrontonportrait110:158 shape, no tilted cardphoto.",
+    "sourceDimensions": [
+      1047,
+      1502
+    ],
+    "sourceSha256": "6ca006ada77ab20265557b8f17f4979e36ece20cf7dd1c0e4c221908f047e54f",
+    "sha256": "3fc0f0460cb150542815295acab1b0be8fff9d1fe50683610ed1dbcdf4f8315b",
+    "export": "Uniform size export; frame crop limited to source aspect rounding",
+    "generationHistory": [
+      {
+        "mode": "Built-in imagegen",
+        "prompt": "Use case: stylized-concept. Asset: ONE blank cardface fullbleed portrait550:790. MOONLIT MENAGERIE: celestial woodcut witch-animal royalty, sophisticated midnightindigo #161b31 stock with silveryivory #f1e9c9 and pale blush ink, visible carvedwood grain, boldgraphicshapes, expressive original animals, mystical comicwarmth, no humans or generic goldroyals. Allgrounds uniform darkindigo, no pale rectangles. Deep-indigo flat cardstock with crescent-arched cutwood outerrail, silver branch cuts and sweeping carvedwind around extreme perimeter ONLY. Empty central and cornerindex fields remain midnightindigo #161b31. No isolated moon/star/suit glyphs inprintfield. ImageIS printedfaceflatstraighton, notphoto/3Dperspective of card. Central70% completely quietempty for exactnativepips. Upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% fullyquiet SAMEstockground. Nocharacters/portraitboxes, noletters/words/numbers/pips/suits or anyisolatedglyphs. Richcreativeidentity but strictreadability.",
+        "status": "Rejected: figurative animals appeared on a blank numeric template."
+      },
+      {
+        "mode": "Built-in imagegen edit",
+        "prompt": "Use case: precise-object-edit.\nEdit target: supplied MoonlitMenagerie blank numeric playingcard face.\nRemove EVERY animal/character/face from this image: topowl, leftfox, righthare, lowerleftbird, rightstag and bottomcat. Remove hats/bodies and any facialparts.\nReplace those figurative areas with abstract SILVER-IVORY carved flowingbranches and thinwoodcutwind-lines confinedto outer5–7% perimeter. Preserve midnightindigo #161b31 printstock and celestial woodcut texture. NO ANIMALS OR PEOPLE ANYWHERE, not even engraved or decorative tinyfigures. This is an EMPTY NUMERICCARD TEMPLATE for nativepips.\nCentral75% and indexgutters upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% are completelyempty same DARK INDIGO #161b31. No words, letters, numbers, stars, moons, suits, medallions or isolatedglyphs anywhere. Only a thin connected ornamentalbranch frame aroundveryedge.\nKeep flatfrontonportrait110:158 shape, no tilted cardphoto.",
+        "status": "Final: figures removed; quiet native-pip printfield."
+      }
+    ]
+  },
+  {
+    "name": "Moonlit Menagerie — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-moon.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT3columns×4rows portraitatlas, 12equalpanels, nogutters, overallratio1:2, eachcell2:3. MOONLIT MENAGERIE: celestial woodcut witch-animal royalty, sophisticated midnightindigo #161b31 stock with silveryivory #f1e9c9 and pale blush ink, visible carvedwood grain, boldgraphicshapes, expressive original animals, mystical comicwarmth, no humans or generic goldroyals. Allgrounds uniform darkindigo, no pale rectangles. ColumnorderJack/Queen/King and4rows. Row1 witchy stoat apprenticeJack, long-eared bat oracleQueen, ancient hornedram King. Row2 nightjar tricksterJack, blackwidow silkQueen, white wolf moonKing. Row3 dormouse astronomerJack, luna-moth veilQueen, velvet stagKing. Row4 beetle talismanJack, snowhare enchantressQueen, bearded mountain-goat King. Twelveuniqueverydifferent nonhumanheads/silhouettes, funnyclearfaces fillingtile, fullhead/crown insideeachcell central84%width withsafemargins. Edge-to-edgeMATCHINGstockgrounds fromstyle, nointernalframes or paleoverlays. Nocellborders, typography, ranks, suits, numbers, letters or tinyextracharacters.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "b8ea26b28bc3709856a76a3665f21e3b24388f177a58cdfd9cb82e6be9a78b84",
+    "sha256": "9ec0680ff2c9a3b0025e5e158caf92d70f9acdf7c87241994522519fba91c4da",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Moonlit Menagerie — two Joker portraits",
+    "outputAsset": "assets/joker-moon.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT2columns×1row equalportraitpanels, overallratio4:3 (eachcell2:3). MOONLIT MENAGERIE: celestial woodcut witch-animal royalty, sophisticated midnightindigo #161b31 stock with silveryivory #f1e9c9 and pale blush ink, visible carvedwood grain, boldgraphicshapes, expressive original animals, mystical comicwarmth, no humans or generic goldroyals. Allgrounds uniform darkindigo, no pale rectangles. Two originalhilarious Jokercreatures: LEFT silver-ivory screechowl moonjester with vast scalloped ruff and crooked twigcap; RIGHT blush-ink opossum laughing witchjester with curledtail and cometlike scarf. Radicallydifferentlargeheads, no moon/star/suitglyphs. Centerfullheads/shoulders withsafeheadroom, matchingstockbackground eachhalf toedges, nogutters orcardframes. Loudlyexpressivefun andstrongsilhouettes, noletters/words/numbers/rank/suits. No duplicatedcharacters.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "8129c12233b703b5a44596f8443174185ef6b53c861eeb87f56e4ce4896bc369",
+    "sha256": "77ac69961e9912fae7857b25b147417c512c6153a47001ed802cf33e06b1d555",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Royal Ransom — blank face plate",
+    "outputAsset": "assets/card-face-ransom.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: precise-object-edit.\nEdit target: the supplied RoyalRansom blank playingcard faceplate.\nRemove BOTH engraved animal/royal portraits completely: top-right and bottom-left. Remove any creature, face, crown, body, jewelry and figurativeperson/animal imagery.\nReplace those areas with the SAME palegreenstock #e6e8c6 and delicate ABSTRACT guilloche-line decoration confinedto extreme outer5–7% edge. Keep the overall engraved-banknote material and darkgreen/crimson linework. This image is an EMPTY NUMERICCARD TEMPLATE, so absolutely NO portraits, figures, faces, animals, words, letters, numbers, currency, medallions, pips or suitlikeglyphs anywhere.\nLeave entire center70% and indexgutters at upperleftx3–24%y5–22% and lowerrightx76–97%y78–95% clean solidpalegreen. Preservefullportrait110:158shape, flatfronton. All decorative lines remain onlyextremeperimeter.",
+    "sourceDimensions": [
+      1046,
+      1503
+    ],
+    "sourceSha256": "7ded787681d98d221174de05ed331701b4da4af6f2973e2fdb12854d54093007",
+    "sha256": "a71d316007677a92aa3408bcba654e2327081077574f9649970f5339a7cb271c",
+    "export": "Uniform size export; frame crop limited to source aspect rounding",
+    "generationHistory": [
+      {
+        "mode": "Built-in imagegen",
+        "prompt": "Use case: stylized-concept. Asset: ONE blank cardface fullbleed portrait550:790. ROYAL RANSOM: intricate original engraved banknote illustration, pale greenstock #e6e8c6, crisp darkforestgreen #133d35 and crimson #8e2e39 intaglio ink, tactile linework, eccentric crooked financial royalty. No real banknote layout, currency values, text or actual currency imagery. Fine engraved fur and flamboyant fictional tailoredcostumes, large funnyfaces readableat40px. An asymmetrical original engraved guilloche bank-vault rail, clipped corner geometry, fine intaglio hatching ONLY outer6–8% perimeter. Central and rankfields remain solid pale greenstock #e6e8c6. No medallions or denomination symbols. ImageIS printedfaceflatstraighton, notphoto/3Dperspective of card. Central70% completely quietempty for exactnativepips. Upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% fullyquiet SAMEstockground. Nocharacters/portraitboxes, noletters/words/numbers/pips/suits or anyisolatedglyphs. Richcreativeidentity but strictreadability.",
+        "status": "Rejected: figurative portraits appeared on a blank numeric template."
+      },
+      {
+        "mode": "Built-in imagegen edit",
+        "prompt": "Use case: precise-object-edit.\nEdit target: the supplied RoyalRansom blank playingcard faceplate.\nRemove BOTH engraved animal/royal portraits completely: top-right and bottom-left. Remove any creature, face, crown, body, jewelry and figurativeperson/animal imagery.\nReplace those areas with the SAME palegreenstock #e6e8c6 and delicate ABSTRACT guilloche-line decoration confinedto extreme outer5–7% edge. Keep the overall engraved-banknote material and darkgreen/crimson linework. This image is an EMPTY NUMERICCARD TEMPLATE, so absolutely NO portraits, figures, faces, animals, words, letters, numbers, currency, medallions, pips or suitlikeglyphs anywhere.\nLeave entire center70% and indexgutters at upperleftx3–24%y5–22% and lowerrightx76–97%y78–95% clean solidpalegreen. Preservefullportrait110:158shape, flatfronton. All decorative lines remain onlyextremeperimeter.",
+        "status": "Final: all figures removed; quiet numeric printfield."
+      }
+    ]
+  },
+  {
+    "name": "Royal Ransom — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-ransom.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT3columns×4rows portraitatlas, 12equalpanels, nogutters, overallratio1:2, eachcell2:3. ROYAL RANSOM: intricate original engraved banknote illustration, pale greenstock #e6e8c6, crisp darkforestgreen #133d35 and crimson #8e2e39 intaglio ink, tactile linework, eccentric crooked financial royalty. No real banknote layout, currency values, text or actual currency imagery. Fine engraved fur and flamboyant fictional tailoredcostumes, large funnyfaces readableat40px. ColumnorderJack/Queen/King and4rows. Row1 sly mongoose bondtraderJack, flamboyant crane heiressQueen, ponderous hippo tycoonKing. Row2 masked ferret courierJack, imperious scorpionQueen, hornbill bankerKing. Row3 cockroach dandyJack, haughty gazelleQueen, bulldog debtorKing. Row4 lemur safecrackerJack, cobra countessQueen, giantpangolin magnateKing. Twelveuniqueverydifferent nonhumanheads/silhouettes, funnyclearfaces fillingtile, fullhead/crown insideeachcell central84%width withsafemargins. Edge-to-edgeMATCHINGstockgrounds fromstyle, nointernalframes or paleoverlays. Nocellborders, typography, ranks, suits, numbers, letters or tinyextracharacters.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "1d0453709763ff7530f3c12d13518e6f98848f17c9e1584e6ed476ed028c9787",
+    "sha256": "7803a2c9470455264918aaddeb5b82c1a18684effb7397641c84f5791986a6b0",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Royal Ransom — two Joker portraits",
+    "outputAsset": "assets/joker-ransom.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT2columns×1row equalportraitpanels, overallratio4:3 (eachcell2:3). ROYAL RANSOM: intricate original engraved banknote illustration, pale greenstock #e6e8c6, crisp darkforestgreen #133d35 and crimson #8e2e39 intaglio ink, tactile linework, eccentric crooked financial royalty. No real banknote layout, currency values, text or actual currency imagery. Fine engraved fur and flamboyant fictional tailoredcostumes, large funnyfaces readableat40px. Two originalhilarious Jokercreatures: LEFT grinning navy-ink weasel counterfeit-jester in exaggerated stripedcollar and crookedtopper; RIGHT crimson-ink goldfish fraud-prince jester in oversized spectacles with huge flowing fins. No currency objects/values. Centerfullheads/shoulders withsafeheadroom, matchingstockbackground eachhalf toedges, nogutters orcardframes. Loudlyexpressivefun andstrongsilhouettes, noletters/words/numbers/rank/suits. No duplicatedcharacters.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "ad75dcd24624e9b00b7e766f50c29e9ef41ccaa8abc34c9676f49ce7a32bf88a",
+    "sha256": "19addfa056910fe92e7242cb31ce8b7037f4d9810c6f2596ba8751e78b93da78",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Toybox Coup — blank face plate",
+    "outputAsset": "assets/card-face-toy.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept. Asset: ONE blank cardface fullbleed portrait550:790. TOYBOX COUP: tactile original3D vinyl-toy comicroyalty, giant expressive eyes and outrageousgrins, chunky charming toyshapes, soft brightprimary colours accentedlavender, highquality softstudio lighting, carefullycrafted mouldedplastic/felt materials. Fullbleed uniform pale lavenderstock #deddf7. No existingfranchise likenesses, no humanroyaltemplate, no realistic fur. Toylike sculpted lavender plastic plate with stepped roundedbuildingblock outerrim, large mouldedseams, purple/berry cornercap accents and softly raisedrails ONLY at outer7% perimeter. Empty central field and rankgutters remain smooth pale lavender #deddf7. No dots/buttons/studs insideprintfield, no suitlike shapes. ImageIS printedfaceflatstraighton, notphoto/3Dperspective of card. Central70% completely quietempty for exactnativepips. Upperleftx3–24% y5–22% and lowerrightx76–97% y78–95% fullyquiet SAMEstockground. Nocharacters/portraitboxes, noletters/words/numbers/pips/suits or anyisolatedglyphs. Richcreativeidentity but strictreadability.",
+    "sourceDimensions": [
+      1047,
+      1503
+    ],
+    "sourceSha256": "7220cd000f2047a6184c15cc72d494ed6b6b9d8e9d65fded684220989ab6932d",
+    "sha256": "4daf1f04255d97b2dec84e7c360afbc241aeba19b00b614ca0ac0633044eb0ca",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Toybox Coup — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-toy.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT3columns×4rows portraitatlas, 12equalpanels, nogutters, overallratio1:2, eachcell2:3. TOYBOX COUP: tactile original3D vinyl-toy comicroyalty, giant expressive eyes and outrageousgrins, chunky charming toyshapes, soft brightprimary colours accentedlavender, highquality softstudio lighting, carefullycrafted mouldedplastic/felt materials. Fullbleed uniform pale lavenderstock #deddf7. No existingfranchise likenesses, no humanroyaltemplate, no realistic fur. ColumnorderJack/Queen/King and4rows. Row1 wind-up tin robotJack, plush rainbow-snail Queen, grumpy rubberdinosaur King. Row2 sockpuppet dragonJack, ballerina-spinningtop Queen, wooden crocodileKing. Row3 springneck alienJack, velvet monsterQueen, barrel-bodied toywhale King. Row4 floppy-eared mechanicalrabbit Jack, smiling feltbeetleQueen, huge cuddly squaregolem King. Twelveuniqueverydifferent nonhumanheads/silhouettes, funnyclearfaces fillingtile, fullhead/crown insideeachcell central84%width withsafemargins. Edge-to-edgeMATCHINGstockgrounds fromstyle, nointernalframes or paleoverlays. Nocellborders, typography, ranks, suits, numbers, letters or tinyextracharacters.",
+    "sourceDimensions": [
+      887,
+      1774
+    ],
+    "sourceSha256": "f9e90c5afc9f79e284257fc0ca99a14774ce877992c344bd6070f9f02d4b294b",
+    "sha256": "54b1c78fa0f1daa77fbce18c605ac0d290569a833f75c353a7cbe7fe9b284934",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Toybox Coup — two Joker portraits",
+    "outputAsset": "assets/joker-toy.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: EXACT2columns×1row equalportraitpanels, overallratio4:3 (eachcell2:3). TOYBOX COUP: tactile original3D vinyl-toy comicroyalty, giant expressive eyes and outrageousgrins, chunky charming toyshapes, soft brightprimary colours accentedlavender, highquality softstudio lighting, carefullycrafted mouldedplastic/felt materials. Fullbleed uniform pale lavenderstock #deddf7. No existingfranchise likenesses, no humanroyaltemplate, no realistic fur. Two originalhilarious Jokercreatures: LEFT cobaltblue wind-up jackinthebox monster with enormous floppyjesterhorns and rubberytoothgrin; RIGHT berry-red squeaky duck-dragon jester with feltcollar and bouncingcrest. Different originaltoys notreferences toexistingcharacters. Centerfullheads/shoulders withsafeheadroom, matchingstockbackground eachhalf toedges, nogutters orcardframes. Loudlyexpressivefun andstrongsilhouettes, noletters/words/numbers/rank/suits. No duplicatedcharacters.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "fe6c9f4fa7a7985db07dd74e7423105dc6df4b6e49d1831de640e9c36a8c55ec",
+    "sha256": "56c5bf331441eafe2767d15dd02ddf6cc860ff01980a92c44331ad7cd2c56735",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Tidal Trouble — blank face plate",
+    "outputAsset": "assets/card-face-tidal.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      550,
+      790
+    ],
+    "prompt": "Use case: stylized-concept. Asset: blank full playing-card face plate, portrait ratio550:790. TIDAL TROUBLE: exuberant bold turquoise/coral screenprint illustration, strong playful sea-animal character art, curved surfboard rails, navy/coral ink and quiet PALE SEAFOAM #e0f6e7 stock. Premium expressive card-game art. Not cream parchment. No letters, words, numbers, suit icons, borders around individual portraits or duplicate characters. Full-bleed pale seafoam printed card stock with a bold original rounded surfboard-shaped outer frame: layered curving turquoise and coral wave rails, shell-like abstract relief only near outeredge, no suitlike shapes. Central70% empty clean PALE SEAFOAM field for later exact numeric pips; upperleft x3–24%,y5–22% and lowerright x76–97%,y78–95% are quiet SAME seafoam stock. Frame inside10%safe margin, no painted card within a card. The wholeimage IS the cardface, not photo of card. No characters on this blankplate.",
+    "sourceDimensions": [
+      1047,
+      1501
+    ],
+    "sourceSha256": "6a8462d64f0fb883ec3b4d958ce1ba38b6671ef46c914741543a14f1bcce1f32",
+    "sha256": "cfadc3449911cff55216ea40a2060ff93e2fac68a438ba6f888467fb626399d6",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
+  },
+  {
+    "name": "Tidal Trouble — twelve royal portraits",
+    "outputAsset": "assets/rogue-courts-tidal.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      1600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: exact3columns×4rows portrait atlas, 12 equal panels no gutters, overallratio1:2, eachcellportrait2:3. TIDAL TROUBLE: exuberant bold turquoise/coral screenprint illustration, strong playful sea-animal character art, curved surfboard rails, navy/coral ink and quiet PALE SEAFOAM #e0f6e7 stock. Premium expressive card-game art. Not cream parchment. No letters, words, numbers, suit icons, borders around individual portraits or duplicate characters. Each cell fullbleed matching pale seafoam #e0f6e7 background, no white rectangles, large expressive head/shoulders and safely visiblewholehead/crown, silhouette readableat40px. Column roles youthful Jack, bold Queen, ridiculous King. Row1 swordfish surferJack, octopus punkQueen, walrus beachbaronKing. Row2 pelican lifeguardJack, seahorse diveQueen, hammerhead hulkingKing. Row3 pufferfish lifeguardJack, pinkcrab divaQueen, turtle mayorKing. Row4 flyingfish daredevilJack, morayeel glamorousQueen, seal smugKing. ALL12 unique SEAANIMALS nothuman templates. Coral/turquoise screenprint, thickdarknavylines, expressive funnyfaces, costumes distinctsurffashion. No bakedletters/numbers/suits, no cellframes/gutters.",
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceSha256": "b98e2173bc1f9416f22b401b29398cfd75af4df792ae77798f349feb79cdb7ae",
+    "sha256": "64f38b92e83bb04521a89d27531c5553e1c7901688c092b023fea545dfe6b006",
+    "export": "Native 3x4 cell assembly; one-pixel grid-separator trim; aspect-preserving containment with stock-matched vertical padding; no head crop or stretch"
+  },
+  {
+    "name": "Tidal Trouble — two Joker portraits",
+    "outputAsset": "assets/joker-tidal.jpg",
+    "brief": "Original complete playing-card edition artwork. Native code supplies exact rank, suit and numeric pip printing.",
+    "mode": "Built-in imagegen",
+    "dimensions": [
+      800,
+      600
+    ],
+    "prompt": "Use case: stylized-concept. Asset: exactly2columns×1row equal portraitpanels sidebyside, overall4:3ratio(eachcell2:3). TIDAL TROUBLE: exuberant bold turquoise/coral screenprint illustration, strong playful sea-animal character art, curved surfboard rails, navy/coral ink and quiet PALE SEAFOAM #e0f6e7 stock. Premium expressive card-game art. Not cream parchment. No letters, words, numbers, suit icons, borders around individual portraits or duplicate characters. Two outrageous original Joker characters largefullhead/shoulders, matching PALESEAFOAM backgrounds fromedge toedge, no cellborders. LEFT mischievous cobalt-blue manta-ray surfjester in asymmetrical boardshorts, juggling blank surfwax blocks, huge toothygrin, curvedjesterfinhat. RIGHT hilariously smug coral-red coconutcrab surfjester with driftwood mohawk and sunglasses perched up, elaboratecurvingclaws. Differentanimal silhouettes, boldhighcontrast screenprint. No letters/numbers/text/suits/cardpanels. Frame subjectfullyinside eachhalf.",
+    "sourceDimensions": [
+      1448,
+      1086
+    ],
+    "sourceSha256": "7304661b6b62cfad6c4a6c3184096e945090befb3b286e3c634c00422846f37e",
+    "sha256": "d7bfd6bb5ec4c42728f15b4806210a3eb0056fd6ae9e823482c13aeabc811267",
+    "export": "Uniform size export; frame crop limited to source aspect rounding"
   }
 ]

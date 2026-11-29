@@ -1,0 +1,97 @@
+{
+  "title": "Crown & Cackle \u2014 final release evidence, 29 November 2026",
+  "url": "https://crowncackle.pages.dev/",
+  "publishedCodeCommit": "eab0fef3634bfca1dcbe9039500f7f3a90913bbc",
+  "releaseHash": "ba41f92c95ba",
+  "deployment": {
+    "provider": "Cloudflare Pages",
+    "environment": "production",
+    "productionBranch": "main",
+    "trigger": "github:push",
+    "status": "success",
+    "completedAtUTC": "2026-11-29T12:08:34.100449Z"
+  },
+  "localTests": {
+    "passed": 395,
+    "failed": 0,
+    "focusedDeckPassed": 11,
+    "focusedDeckFailed": 0
+  },
+  "http": {
+    "passed": 144,
+    "failed": 0,
+    "startedAtUTC": "2026-11-29T12:09:15.714Z",
+    "completedAtUTC": "2026-11-29T12:10:11.280Z"
+  },
+  "sharing": {
+    "passed": 9,
+    "failed": 0,
+    "completedAtUTC": "2026-11-29T12:09:16.980Z"
+  },
+  "publicAssets": {
+    "matched": 2038,
+    "expected": 2038,
+    "verifiedBytes": 163739314,
+    "hashFailures": 0,
+    "byteLengthFailures": 0,
+    "method": "GET",
+    "bodyMeasurement": "Bytes and SHA-256 are measured on complete decompressed response bodies returned by the standard Fetch API; these are not compressed wire-byte measurements.",
+    "elapsedSeconds": 39.099,
+    "completedAtUTC": "2026-11-29T12:09:54.823Z"
+  },
+  "publicDownloads": [
+    {
+      "url": "https://crowncackle.pages.dev/assets/launch/crown-cackle-trailer-whatsapp.mp4",
+      "httpStatus": 200,
+      "bytes": 6137960,
+      "sha256": "5b50f9f822cc4d52c5cc2cbafaa8be1c29289baeedfe871f0219ed23c17d9d96",
+      "contentType": "video/mp4"
+    },
+    {
+      "url": "https://crowncackle.pages.dev/assets/launch/crown-cackle-trailer-landscape.mp4",
+      "httpStatus": 200,
+      "bytes": 8842927,
+      "sha256": "a9f0cc39458b7ba483041b150f49137c8aa3f0d59053f9bfa011e95c6c3f4c62",
+      "contentType": "video/mp4"
+    },
+    {
+      "url": "https://crowncackle.pages.dev/assets/launch/crown-cackle-launch-poster.jpg",
+      "httpStatus": 200,
+      "bytes": 600229,
+      "sha256": "4079acab895c2ee1870a554c6e4b340ad6d30010b0843768a151215e7ccd7211",
+      "contentType": "image/jpeg"
+    },
+    {
+      "url": "https://crowncackle.pages.dev/assets/releases/crown-cackle-android-1.0.1.apk",
+      "httpStatus": 200,
+      "bytes": 4346011,
+      "sha256": "183ab1d1b8e1b4aa6a257eb6ef57c2114aa0165809bf1674731c4fce04890cd5",
+      "contentType": "application/vnd.android.package-archive"
+    }
+  ],
+  "cleanup": {
+    "sessionsLeft": 12,
+    "roomsConfirmedExpired": 3,
+    "failed": 0,
+    "complete": true
+  },
+  "browserGeometry": {
+    "rankCheck": {
+      "editions": 21,
+      "faces": 1134,
+      "widthCSSPx": 60,
+      "rankTextOutsideCards": 0
+    },
+    "jokerCases": 126,
+    "jokerFailures": 0,
+    "ransomRankCases": 162,
+    "ransomRankOverflows": 0,
+    "details": "card-layout-check.json"
+  },
+  "limits": [
+    "Actual release checks do not establish multiplayer capacity or universal browser/device support.",
+    "Physical haptics confirmation covers the user-confirmed 40 ms test only; normal pulse strengths were not physically measured.",
+    "Android 1.0.1 (version code 2) is a signed preview; Google Play app registration, submission and approval have not occurred."
+  ],
+  "sanitization": "Strict aggregate only: no room codes, tokens, private hands, raw API responses, provider credentials, account/database bindings or local filesystem paths."
+}

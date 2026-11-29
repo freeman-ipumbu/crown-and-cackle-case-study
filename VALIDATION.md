@@ -2,7 +2,21 @@
 
 The live game is [crowncackle.pages.dev](https://crowncackle.pages.dev). Its implementation repository is private; this case study shares the design, selected artwork and sanitized evidence.
 
-## Production release
+## Final production release — 29 November 2026
+
+| Record | Verified value |
+| --- | --- |
+| Published code commit | `eab0fef3634bfca1dcbe9039500f7f3a90913bbc` |
+| Release | `ba41f92c95ba` |
+| Native Git deployment | `main`, `github:push`, success at `2026-11-29T12:08:34.100449Z` |
+| Local automated tests | **395/395 passed**, including **11/11 focused deck checks** |
+| Live HTTP checks | **144/144 passed**, 0 failed; completed `2026-11-29T12:10:11.280Z` |
+| Public sharing checks | **9/9 passed** |
+| Full public-asset audit | **2,038/2,038 matched**, **163,739,314 bytes**, 0 hash or length failures |
+
+The [sanitized final receipt](assets/release-2026-11-29.json) separates deployment, local tests, browser geometry and actual HTTPS checks. The asset audit fetched complete bodies and verified decompressed bytes/SHA-256 in 39.099 seconds. Both launch MP4s, the poster and Android preview APK returned HTTP 200 with their expected hashes. All twelve test sessions left and all three test rooms were confirmed expired, with zero cleanup failures. This is release verification, not a capacity or universal-device claim.
+
+## Earlier production release — 28 November 2026
 
 | Record | Verified value |
 | --- | --- |
@@ -16,9 +30,9 @@ Live checks covered private/public joins, authorization, private hands, chat, re
 
 Deployment identity, local simulation and live checks are separate evidence. A later documentation or packaging commit does not replace the published code identity above.
 
-## Local tests and simulation
+## Local tests and simulation — 28 November baseline
 
-The current suite passed **323/323 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 20:35:27.446 UTC** using Node.js 24.22.3 and took **1936.803 seconds**.
+The 28 November suite passed **323/323 automated tests**, with **zero failures**. The seeded run finished on **28 November 2026 at 20:35:27.446 UTC** using Node.js 24.22.3 and took **1936.803 seconds**.
 
 | Run | Measured scope |
 | --- | --- |
@@ -48,11 +62,13 @@ Solo rules run locally. Hosted actions use authenticated room sessions and autho
 
 Pages serves public browser assets separately from a small API/music Worker. Cloudflare documents full 200 responses for Pages range requests. The [official behavior reference](https://developers.cloudflare.com/pages/configuration/serving-pages/) explains the need for a dedicated adapter, which supports valid single byte ranges even when the asset provider returns a full response: it streams the selected bytes, skips the prefix and cancels the source without accumulating the full recording. It handles `If-Range`, `HEAD` and unsatisfiable ranges; malformed/multipart ranges fall back to full responses.
 
-The local build has 1967 public files totaling 130,945,739 bytes and a 172,052-byte Worker. The initial cache contains 678 files totaling 53,569,465 bytes; eight full soundtrack MP3s are deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
+The 28 November build had 1967 public files totaling 130,945,739 bytes and a 172,052-byte Worker. Its initial cache contained 678 files totaling 53,569,465 bytes; eight full soundtrack MP3s were deferred. Partial 206 responses pass through without being stored in CacheStorage. Complete tracks may be cached after playback; browser storage can be evicted. Offline solo does not depend on music.
 
 ## Cards, controls and audio
 
-Deck checks exercise all **648 faces (54 cards × 12 identities)**, preserving ranks, real visible pip counts, atlas orientation, separate illustrated identities, accessible actions and minimal face layers. All 12 court collections, 24 themed Joker cells, 12 generated plates and official font/OFL files are present. Native indices remain transparent; no duplicate frame, foil sheet or portrait border is added.
+The expanded 29 November suite passed **395/395 automated tests**, including **11/11 focused deck checks** exercising all **1,134 faces (54 cards × 21 identities)**. They preserve ranks, real visible pip counts, atlas orientation, separate illustrated identities, accessible actions and minimal face layers. All 21 court collections, 42 themed Joker portraits, 21 generated plates and official font/OFL records are present. Native indices remain transparent; no duplicate frame, foil sheet or portrait border is added. The final production verification for this expanded build is recorded above.
+
+The final [browser card-layout receipt](assets/card-layout-check.json), recorded on 29 November at 12:04:09 UTC, uses the real production renderer, CSS, generated art and loaded fonts. Chromium checked all **1,134 card faces at 60px width** with **zero rank-text overflows**. The **42 printed Jokers at 60, 77.25 and 110px widths** produced **126 cases with zero index/portrait/name collisions**; their smallest portrait-to-name gap was 2.71px. Royal Ransom's final **Pirata One** font passed **54 faces × three widths = 162 rank cases**, with zero overflow; Penthouse retained Bodoni Moda. These measured layouts do not establish every physical device or browser.
 
 Custom menus keep labels centered under their controls and support keyboard navigation, typeahead, disabled options and focused dialogs. The Play shortcut ignores held-key repeats and focused buttons, links, fields or menu controls. The table states whether everyone passed or a Joker cleared the pile, so the next lead is distinct from a new dealt round.
 
@@ -60,17 +76,17 @@ The soundboard has **49 actual recordings**: **29** creator-recorded CC0 effects
 
 ## Practical limits
 
-Accounts, global ranking and automatic disconnected-seat takeover are not implemented. Multiplayer uses authenticated polling; an absent manual player can hold up the table, and bots progress while clients poll. Offline solo requires successful caching, and an ordinary HTTP LAN address generally cannot install a service worker. Device output, browser gesture policy and user preferences affect sound playback.
+Accounts and global ranking are not implemented. Multiplayer uses authenticated polling with reserved-seat recovery and temporary AI cover, described below; bots progress while clients poll. Offline solo requires successful caching, and an ordinary HTTP LAN address generally cannot install a service worker. Device output, browser gesture policy and user preferences affect sound playback.
 
-Observed local browser checks include 375-pixel phone and 812×375 landscape effect layouts. Live smoke checks do not establish physical iOS/Android installation, universal accessibility or measured production capacity. Credentials, live room records, model weights and backend source are not included in this public case study.
+Observed local browser checks include 375-pixel phone and 812×375 landscape effect layouts. The separate Android preview 1.0.1 (version code 2) was installed on the paired Android phone; the user confirmed a fresh load and a 40 ms vibration test. These bounded observations do not establish universal device support, accessibility or measured production capacity. Credentials, live room records, model weights and backend source are not included in this public case study.
 
 ## Online continuity and touch audit
 
-The current release baseline passed 323 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
+The 28 November release baseline passed 323 automated tests. Focused MemoryStore and real-SQLite cases cover 20-second AI cover, five-minute away status, restored manual control, acting-host continuity, heartbeat/gameplay races, late actions, waiting-hand privacy, simultaneous last-seat reservations and next-deal/rematch promotion. The main room stress run included 80 waiting reservations and safe cancellations, plus 20 fully reserved denials.
 
 An actual local browser round confirmed Stay at table → Return to table → results → next deal → waiting human receives cards. Reload restored a reserved seat, and expired/revoked recovery returned to setup. A newcomer’s personal recent-round recap excludes prior AI results while table score/rank continuity remains visible. At 375px and 320px, quick navigation and six reaction buttons met 44px touch targets with no horizontal overflow; detailed player stats opened in the scrolling leaderboard. These are browser viewport checks, not physical iOS/Android certification.
 
-Public HTTP checks passed 137/137, including three independent tables and private waiting views. All 1967 public files matched exact bytes/hash. The nine crawler/image/share checks include the new 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
+The 28 November public HTTP checks passed 137/137, including three independent tables and private waiting views. All 1967 public files matched exact bytes/hash. The nine crawler/image/share checks covered that release's 1200×630 JPEG and canonical public metadata. WhatsApp cache refresh for previously sent messages is outside the site’s control.
 
 ## Shared sound audience
 

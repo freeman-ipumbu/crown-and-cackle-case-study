@@ -1,90 +1,90 @@
 [
   {
-    "asset": "assets/card-face-arcade.jpg",
+    "asset": "dist/assets/card-face-arcade.jpg",
     "width": 550,
     "height": 790,
     "bytes": 64278,
     "sha256": "b9f362b7ebc8ee63354e231629042c630cfa191b1146c11fdcf9c642e13c6514"
   },
   {
-    "asset": "assets/card-face-beach.jpg",
+    "asset": "dist/assets/card-face-beach.jpg",
     "width": 550,
     "height": 790,
     "bytes": 199993,
     "sha256": "b97fa7ff8eff6ab585704f78ccb4b94b6036e70b9484bac71981fc33f4d700f0"
   },
   {
-    "asset": "assets/card-face-carnival.jpg",
+    "asset": "dist/assets/card-face-carnival.jpg",
     "width": 550,
     "height": 790,
     "bytes": 211242,
     "sha256": "bf0013b7ee219a7dc3b4a20e39094707d454d1ed1c9bbd89a5a88159fc3e775e"
   },
   {
-    "asset": "assets/card-face-club.jpg",
+    "asset": "dist/assets/card-face-club.jpg",
     "width": 550,
     "height": 790,
     "bytes": 200039,
     "sha256": "71f97bec256cba796e44503f20e705d69bc37a9b51c8db4429b744c1baea9431"
   },
   {
-    "asset": "assets/card-face-cosmic.jpg",
+    "asset": "dist/assets/card-face-cosmic.jpg",
     "width": 550,
     "height": 790,
     "bytes": 79879,
     "sha256": "8f05195dc5b9823055f3c2ad52e908fd84b8f05bf29aed33f666f8948e9cd214"
   },
   {
-    "asset": "assets/card-face-haunted.jpg",
+    "asset": "dist/assets/card-face-haunted.jpg",
     "width": 550,
     "height": 790,
     "bytes": 155573,
     "sha256": "054cfc4b4da256a8417fbb4a585269c44a45b6f1da9e1fc9ca25f51a1c8a7bc4"
   },
   {
-    "asset": "assets/card-face-jungle.jpg",
+    "asset": "dist/assets/card-face-jungle.jpg",
     "width": 550,
     "height": 790,
     "bytes": 128085,
     "sha256": "452f73c2c84d283634e05121c3e1364f8bc1502b3681088fa33f00122d337228"
   },
   {
-    "asset": "assets/card-face-lodge.jpg",
+    "asset": "dist/assets/card-face-lodge.jpg",
     "width": 550,
     "height": 790,
     "bytes": 237224,
     "sha256": "cc631133c92eafe6c360ca8ae47f4b803061afdfcf9a14dcc6ee4367dd1cfb16"
   },
   {
-    "asset": "assets/card-face-penthouse.jpg",
+    "asset": "dist/assets/card-face-penthouse.jpg",
     "width": 550,
     "height": 790,
     "bytes": 47846,
     "sha256": "33d98181781c6acf2b5a73a18420fd758b4d1e32fba9377b8f284bd46647d601"
   },
   {
-    "asset": "assets/card-face-rooftop.jpg",
+    "asset": "dist/assets/card-face-rooftop.jpg",
     "width": 550,
     "height": 790,
     "bytes": 227944,
     "sha256": "15dad61dd5818b6608060c90fb1cc95837f5f2bcf63e1f2cd111cbda3148658b"
   },
   {
-    "asset": "assets/card-face-saloon.jpg",
+    "asset": "dist/assets/card-face-saloon.jpg",
     "width": 550,
     "height": 790,
     "bytes": 203534,
     "sha256": "5a1c9757db7c48837034199c3a7e5ca208c5acbba0fb53db0a086f70ddb06b0f"
   },
   {
-    "asset": "assets/card-face-underwater.jpg",
+    "asset": "dist/assets/card-face-underwater.jpg",
     "width": 550,
     "height": 790,
     "bytes": 139262,
     "sha256": "64dca60457f6021179b6f80129fb15663f557783c9fa4b7d9314cf50fff3af9b"
   },
   {
-    "asset": "assets/rogue-courts-arcade.jpg",
+    "asset": "dist/assets/rogue-courts-arcade.jpg",
     "width": 910,
     "height": 1600,
     "bytes": 704290,
@@ -107,7 +107,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-beach.jpg",
+    "asset": "dist/assets/rogue-courts-beach.jpg",
     "width": 910,
     "height": 1600,
     "bytes": 986358,
@@ -130,7 +130,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-carnival.jpg",
+    "asset": "dist/assets/rogue-courts-carnival.jpg",
     "width": 800,
     "height": 1600,
     "bytes": 728120,
@@ -153,7 +153,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-cosmic.jpg",
+    "asset": "dist/assets/rogue-courts-cosmic.jpg",
     "width": 800,
     "height": 1600,
     "bytes": 703192,
@@ -176,7 +176,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-haunted.jpg",
+    "asset": "dist/assets/rogue-courts-haunted.jpg",
     "width": 910,
     "height": 1600,
     "bytes": 916804,
@@ -199,7 +199,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-jungle.jpg",
+    "asset": "dist/assets/rogue-courts-jungle.jpg",
     "width": 800,
     "height": 1600,
     "bytes": 768008,
@@ -222,7 +222,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-lodge.jpg",
+    "asset": "dist/assets/rogue-courts-lodge.jpg",
     "width": 910,
     "height": 1600,
     "bytes": 1051371,
@@ -245,7 +245,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-painted.jpg",
+    "asset": "dist/assets/rogue-courts-painted.jpg",
     "width": 887,
     "height": 1774,
     "bytes": 749253,
@@ -268,7 +268,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-penthouse.jpg",
+    "asset": "dist/assets/rogue-courts-penthouse.jpg",
     "width": 910,
     "height": 1600,
     "bytes": 475605,
@@ -291,7 +291,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-rooftop.jpg",
+    "asset": "dist/assets/rogue-courts-rooftop.jpg",
     "width": 800,
     "height": 1600,
     "bytes": 915548,
@@ -314,7 +314,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-saloon.jpg",
+    "asset": "dist/assets/rogue-courts-saloon.jpg",
     "width": 1024,
     "height": 1536,
     "bytes": 716182,
@@ -337,7 +337,7 @@
     }
   },
   {
-    "asset": "assets/rogue-courts-underwater.jpg",
+    "asset": "dist/assets/rogue-courts-underwater.jpg",
     "width": 800,
     "height": 1600,
     "bytes": 894256,
@@ -360,21 +360,21 @@
     }
   },
   {
-    "asset": "assets/joker-portrait-black.jpg",
+    "asset": "dist/assets/joker-portrait-black.jpg",
     "width": 768,
     "height": 1152,
     "bytes": 361994,
     "sha256": "045a71c48e7f97c639feec17506772e4f496b69039436ab6a82761eae2912d54"
   },
   {
-    "asset": "assets/joker-portrait-red.jpg",
+    "asset": "dist/assets/joker-portrait-red.jpg",
     "width": 768,
     "height": 1152,
     "bytes": 427587,
     "sha256": "bbd428ef166ec4f56d68cb9a6ba4b03353980e3bf19e7bc9b31d8cc08102daf2"
   },
   {
-    "asset": "assets/joker-worlds.jpg",
+    "asset": "dist/assets/joker-worlds.jpg",
     "width": 836,
     "height": 1881,
     "bytes": 1085443,
@@ -403,5 +403,194 @@
       ],
       "indexRule": "themeIndex * 2 + colorIndex"
     }
+  },
+  {
+    "asset": "dist/assets/rogue-courts-snack.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 635564,
+    "sha256": "e4d0154c7dc3b2acf739b2dd1e7664a02d86283545ecdc07ba53c7a8a46fd807"
+  },
+  {
+    "asset": "dist/assets/joker-snack.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 276361,
+    "sha256": "fdac098902891ff38b544ede19d429a5d7b9525f599c3fa2a376109a43eeea65"
+  },
+  {
+    "asset": "dist/assets/card-face-snack.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 110376,
+    "sha256": "833b3bf4b44d1cce3b1c2c03b89cd533fdbe7a06994ba122e25d8b377b96fe34"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-pixel.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 703991,
+    "sha256": "601ea0d3a171e9d4f4714160256e02bdef575af3fe6370b0052cb6dbcb2ea1c9"
+  },
+  {
+    "asset": "dist/assets/joker-pixel.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 186005,
+    "sha256": "05a729e18762a8d062cd52ebfc1b9f7117225d1e5844f722b9fd1880b6f570b8"
+  },
+  {
+    "asset": "dist/assets/card-face-pixel.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 84399,
+    "sha256": "6707de7c6cfb0e229fdb1250010b6d44a3e9a417ed7304350ef5eae7a1c12294"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-paper.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 560446,
+    "sha256": "e45d98857eb00fcc783ce55c5649ccbe76d09454e1ad67ce187bf4df8ffede54"
+  },
+  {
+    "asset": "dist/assets/joker-paper.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 252714,
+    "sha256": "3fcba2d5c7b5337bf268c84fe5018961362650f481d0f91f1c092cbc59e2e2b9"
+  },
+  {
+    "asset": "dist/assets/card-face-paper.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 139136,
+    "sha256": "cbb25d9eb9ee457fe0cfcc8dd0ff8036c0035b7b8172a91e603c609bc8928b11"
+  },
+  {
+    "asset": "dist/assets/card-face-ember.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 94989,
+    "sha256": "0c815810bece918b69166a7106875f7738cd9f79af5a40cba1b17f07b0a5b9c1"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-ember.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 679314,
+    "sha256": "43d157fb780d7d4743f693f1596660c47c8ae1da1dc89e7bc8110e94071e38f6"
+  },
+  {
+    "asset": "dist/assets/joker-ember.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 333539,
+    "sha256": "f8329da2c1b9af97ab8d3909efd4b046cb1a4e2c14e46eef9e3bfd2235728d32"
+  },
+  {
+    "asset": "dist/assets/card-face-abyss.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 86703,
+    "sha256": "bb25de9490156feda7ccea09a8a72ed076571e7aa1cc99e8c24c2b8d2d37abf3"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-abyss.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 555758,
+    "sha256": "8ff66b4aae22232785dead2714e985fcb63ba22bcd2d4e5a5ac6f1415655f0f5"
+  },
+  {
+    "asset": "dist/assets/joker-abyss.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 289538,
+    "sha256": "6b1f8417ecfedee23f3673cbf5c33664fb3a10b72a04e968842430039eef356e"
+  },
+  {
+    "asset": "dist/assets/card-face-moon.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 86395,
+    "sha256": "3fc0f0460cb150542815295acab1b0be8fff9d1fe50683610ed1dbcdf4f8315b"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-moon.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 697758,
+    "sha256": "9ec0680ff2c9a3b0025e5e158caf92d70f9acdf7c87241994522519fba91c4da"
+  },
+  {
+    "asset": "dist/assets/joker-moon.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 350189,
+    "sha256": "77ac69961e9912fae7857b25b147417c512c6153a47001ed802cf33e06b1d555"
+  },
+  {
+    "asset": "dist/assets/card-face-ransom.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 75620,
+    "sha256": "a71d316007677a92aa3408bcba654e2327081077574f9649970f5339a7cb271c"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-ransom.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 707003,
+    "sha256": "7803a2c9470455264918aaddeb5b82c1a18684effb7397641c84f5791986a6b0"
+  },
+  {
+    "asset": "dist/assets/joker-ransom.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 382654,
+    "sha256": "19addfa056910fe92e7242cb31ce8b7037f4d9810c6f2596ba8751e78b93da78"
+  },
+  {
+    "asset": "dist/assets/card-face-toy.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 48160,
+    "sha256": "4daf1f04255d97b2dec84e7c360afbc241aeba19b00b614ca0ac0633044eb0ca"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-toy.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 534579,
+    "sha256": "54b1c78fa0f1daa77fbce18c605ac0d290569a833f75c353a7cbe7fe9b284934"
+  },
+  {
+    "asset": "dist/assets/joker-toy.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 191563,
+    "sha256": "56c5bf331441eafe2767d15dd02ddf6cc860ff01980a92c44331ad7cd2c56735"
+  },
+  {
+    "asset": "dist/assets/card-face-tidal.jpg",
+    "width": 550,
+    "height": 790,
+    "bytes": 119699,
+    "sha256": "cfadc3449911cff55216ea40a2060ff93e2fac68a438ba6f888467fb626399d6"
+  },
+  {
+    "asset": "dist/assets/rogue-courts-tidal.jpg",
+    "width": 800,
+    "height": 1600,
+    "bytes": 637628,
+    "sha256": "64f38b92e83bb04521a89d27531c5553e1c7901688c092b023fea545dfe6b006"
+  },
+  {
+    "asset": "dist/assets/joker-tidal.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 332437,
+    "sha256": "d7bfd6bb5ec4c42728f15b4806210a3eb0056fd6ae9e823482c13aeabc811267"
   }
 ]
